@@ -8249,7 +8249,7 @@
     "storyContent": "",
     "audio": 0,
     "maskId": 0,
-    "uiOffset": "0#0",
+    "uiOffset": "-102#4",
     "uiInfo": "2#110#110#1#1",
     "goPath": "UIRoot/POPUP_TOP/FightFocusView/fightinfocontainer/#go_infoView/content/info/levelbg",
     "notForce": 0,
