@@ -242,6 +242,7 @@ function SummonStrongOneCustomPickView:_editableInitView()
 	self._characteritem.go = self._gocharacteritem1
 	self._characteritem.imagecareer = gohelper.findChildImage(self._characteritem.go, "image_career")
 	self._characteritem.txtnamecn = gohelper.findChildText(self._characteritem.go, "txt_namecn")
+	self._characteritem.txtnamecn_kr = gohelper.findChildText(self._characteritem.go, "txt_namecn_kr")
 	self._characteritem.btndetail = gohelper.findChildButtonWithAudio(self._characteritem.go, "btn_detail", AudioEnum.UI.play_ui_action_explore)
 	self._characteritem.gorole = gohelper.findChild(self.viewGO, "#go_ui/current/#go_selected/#go_role1")
 	self._characteritem.simagehero = self._simagerole1selected
@@ -408,6 +409,10 @@ function SummonStrongOneCustomPickView:refreshPickHero(pool)
 		UISpriteSetMgr.instance:setCommonSprite(self._characteritem.imagecareer, "lssx_" .. tostring(heroConfig.career))
 
 		self._characteritem.txtnamecn.text = heroConfig.name
+
+		if self._characteritem.txtnamecn_kr then
+			self._characteritem.txtnamecn_kr.text = heroConfig.name
+		end
 
 		for j = 1, 6 do
 			gohelper.setActive(self._characteritem.rares[j], j <= CharacterEnum.Star[heroConfig.rare])

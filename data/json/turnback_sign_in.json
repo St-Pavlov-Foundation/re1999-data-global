@@ -166,5 +166,61 @@
     "characterId": 3007,
     "name": "language_10005337",
     "content": "language_10098681"
+  },
+  {
+    "turnbackId": 4,
+    "day": 1,
+    "bonus": "1#510010#1|1#120013#1",
+    "characterId": 3023,
+    "name": "language_10005348",
+    "content": "language_10098675"
+  },
+  {
+    "turnbackId": 4,
+    "day": 2,
+    "bonus": "2#2#300|10#11#1|1#620102#10",
+    "characterId": 3066,
+    "name": "language_10017972",
+    "content": "language_10098676"
+  },
+  {
+    "turnbackId": 4,
+    "day": 3,
+    "bonus": "2#2#300|1#753201#1|1#753202#1",
+    "characterId": 3087,
+    "name": "language_10037139",
+    "content": "language_10098677"
+  },
+  {
+    "turnbackId": 4,
+    "day": 4,
+    "bonus": "1#620103#1|1#180003#1",
+    "characterId": 3053,
+    "name": "language_10005245",
+    "content": "language_10098678"
+  },
+  {
+    "turnbackId": 4,
+    "day": 5,
+    "bonus": "1#620103#1|10#11#1",
+    "characterId": 3100,
+    "name": "language_10055457",
+    "content": "language_10098679"
+  },
+  {
+    "turnbackId": 4,
+    "day": 6,
+    "bonus": "1#620103#1|1#620102#20",
+    "characterId": 3065,
+    "name": "language_10035464",
+    "content": "language_10098680"
+  },
+  {
+    "turnbackId": 4,
+    "day": 7,
+    "bonus": "10#11#6|1#510010#1",
+    "characterId": 3007,
+    "name": "language_10005337",
+    "content": "language_10098681"
   }
 ]

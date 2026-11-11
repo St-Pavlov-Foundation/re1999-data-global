@@ -215,6 +215,7 @@ end
 
 local _notAllowJumpViewNames = {
 	"PartyGameLobbyMainView",
+	"V2a7_SelfSelectSix_PanelView",
 	"V1a5_HarvestSeason_PanelSignView",
 	"V2a0_SummerSign_PanelView",
 	"V2a1_MoonFestival_PanelView",

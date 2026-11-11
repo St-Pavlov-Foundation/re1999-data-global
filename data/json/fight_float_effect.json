@@ -1,37 +1,26 @@
 [
   {
     "id": 682800,
-    "prefabPath": "fightfloat",
-    "startTime": "",
-    "endTime": "",
-    "priority": 0
+    "prefabPath": "fightfloat"
   },
   {
     "id": 682801,
-    "prefabPath": "fightfloat_skin2",
-    "startTime": "",
-    "endTime": "",
-    "priority": 0
+    "prefabPath": "fightfloat_skin2"
   },
   {
     "id": 682802,
-    "prefabPath": "fightfloat_skin3",
-    "startTime": "",
-    "endTime": "",
-    "priority": 0
+    "prefabPath": "fightfloat_skin3"
   },
   {
     "id": 682803,
-    "prefabPath": "fightfloat_skin4",
-    "startTime": "",
-    "endTime": "",
-    "priority": 0
+    "prefabPath": "fightfloat_skin4"
+  },
+  {
+    "id": 682804,
+    "prefabPath": "fightfloat_skin5"
   },
   {
     "id": 2,
-    "prefabPath": "fightfloat_skin1",
-    "startTime": "2025-1-1 5:00:00",
-    "endTime": "2025-1-1 5:00:00",
-    "priority": 0
+    "prefabPath": "fightfloat_skin1"
   }
 ]

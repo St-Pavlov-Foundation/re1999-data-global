@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "min": 0,
+    "max": 8,
+    "starDesc": "language_10132288",
+    "level": "language_10132289"
+  },
+  {
+    "id": 2,
+    "min": 9,
+    "max": 12,
+    "starDesc": "language_10132290",
+    "level": "language_90016124"
+  },
+  {
+    "id": 3,
+    "min": 13,
+    "max": 15,
+    "starDesc": "language_10132291",
+    "level": "language_10132292"
+  }
+]

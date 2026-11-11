@@ -92,7 +92,7 @@ function FightDeviceLvView:refreshUI()
 
 			local name = luaLang(CounterId2Lang[counterId])
 			local lv = "LV." .. value
-			local str = string.format("%s <color=#C35E2F>%s</color>", name, lv)
+			local str = string.format(luaLang("FightDeviceLvView_goLvItem_txt"), name, lv)
 
 			item.txt.text = str
 

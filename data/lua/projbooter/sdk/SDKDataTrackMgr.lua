@@ -235,10 +235,6 @@ function SDKDataTrackMgr:track(eventName, luaProperties)
 	for propertyName, param in pairs(luaProperties) do
 		local definedType = SDKDataTrackMgr.PropertyTypes[propertyName]
 
-		if not string.nilorempty(definedType) and type(param) ~= SDKDataTrackMgr.DefinedTypeToLuaType[definedType] then
-			logError(string.format("埋点 属性类型不一致, propertyName: %s, param: %s, currentType: %s, definedType: %s", tostring(propertyName), tostring(param), type(param), SDKDataTrackMgr.DefinedTypeToLuaType[definedType]))
-		end
-
 		if definedType == "array" or definedType == "list" and JsonUtil then
 			JsonUtil.markAsArray(param)
 		end

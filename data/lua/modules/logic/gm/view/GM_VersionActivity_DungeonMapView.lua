@@ -9,6 +9,10 @@ local function _defaultBtnGmFunc()
 	ViewMgr.instance:openView(ViewName.GM_VersionActivity_DungeonMapView)
 end
 
+function GM_VersionActivity_DungeonMapView.register(major, minor)
+	return
+end
+
 function GM_VersionActivity_DungeonMapView.VersionActivityX_XDungeonMapView_register(T)
 	GMMinusModel.instance:saveOriginalFunc(T, "_editableInitView")
 	GMMinusModel.instance:saveOriginalFunc(T, "addEvents")

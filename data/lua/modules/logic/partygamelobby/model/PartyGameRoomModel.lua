@@ -5,83 +5,125 @@ module("modules.logic.partygamelobby.model.PartyGameRoomModel", package.seeall)
 local PartyGameRoomModel = class("PartyGameRoomModel", BaseModel)
 
 function PartyGameRoomModel:onReceivePartyServerListReply(msg)
-	self:_clearPingObjList()
+	if tabletool.len(self._partyServers) > 0 or not ActivityModel.instance:isActOnLine(VersionActivity3_9Enum.ActivityId.V3_A9_PartyGame) then
+		return
+	end
 
 	self._partyServers = {}
 
 	local partyServers = msg.partyServers
 
 	if partyServers then
+		local tempAreaMap = {}
+
 		for _, info in ipairs(partyServers) do
 			local mo = ProcessInfoMO.New()
 
 			mo:init(info)
 
-			self._partyServers[info.id] = mo
+			local areaId = mo:areaId()
+
+			if not tempAreaMap[areaId] then
+				self._partyServers[info.id] = mo
+				tempAreaMap[areaId] = true
+			else
+				mo = nil
+			end
 		end
 
 		self:pingServerList()
 	end
 end
 
+function PartyGameRoomModel:getPartyServers()
+	return self._partyServers
+end
+
 function PartyGameRoomModel:pingServerList(pingCompletedCb, pingCompletedObj)
-	if not self._allowPingSvrList then
-		if pingCompletedCb then
-			callWithCatch(pingCompletedCb, pingCompletedObj)
-		end
+	if pingCompletedCb then
+		self._pingCompletedCb = pingCompletedCb
+		self._pingCompletedObj = pingCompletedObj
+	end
+
+	if self._isPingCompleted then
+		self:_callPingCompletedCb()
 
 		return
 	end
 
-	if pingCompletedCb then
-		self._pingCompletedCb = pingCompletedCb
-		self._pingCompletedObj = pingCompletedObj
-		self._runningPingObjList = {}
+	if self._isPinging then
+		return
 	end
+
+	self._isPinging = true
+	self._pingQueue = {}
 
 	for _, mo in pairs(self._partyServers) do
-		local pingObj = LuaPingObj.New()
-
-		if pingCompletedCb then
-			self._runningPingObjList[mo.outerIp] = true
-		end
-
-		mo:startPing(pingObj)
-		table.insert(self._pingObjList, pingObj)
+		table.insert(self._pingQueue, mo)
 	end
+
+	self:_pingNextServer()
 end
 
-function PartyGameRoomModel:onOnePingObjCompleted(pingObj)
+function PartyGameRoomModel:getIsPingCompleted()
+	return self._isPingCompleted == true
+end
+
+function PartyGameRoomModel:_pingNextServer()
+	local mo = table.remove(self._pingQueue, 1)
+
+	if not mo then
+		self._isPinging = false
+		self._isPingCompleted = true
+
+		self:_callPingCompletedCb()
+
+		return
+	end
+
+	local pingObj = LuaKcpPingObjV2.New()
+
+	table.insert(self._pingObjList, pingObj)
+
+	self._curPingObj = pingObj
+
+	mo:startPing(pingObj)
+end
+
+function PartyGameRoomModel:_callPingCompletedCb()
 	if not self._pingCompletedCb then
 		return
 	end
 
-	local key = pingObj:ip()
+	callWithCatch(self._pingCompletedCb, self._pingCompletedObj)
 
-	if not self._runningPingObjList[key] then
+	self._pingCompletedCb = nil
+	self._pingCompletedObj = nil
+end
+
+function PartyGameRoomModel:onOnePingObjCompleted(pingObj)
+	if not self._isPinging or pingObj ~= self._curPingObj then
 		return
 	end
 
-	self._runningPingObjList[key] = nil
+	self._curPingObj = nil
 
-	if not next(self._runningPingObjList) and self._pingCompletedCb then
-		callWithCatch(self._pingCompletedCb, self._pingCompletedObj)
-
-		self._pingCompletedCb = nil
-		self._pingCompletedObj = nil
-	end
+	self:_pingNextServer()
 end
 
 function PartyGameRoomModel:_clearPingObjList()
 	GameUtil.onDestroyViewMemberList(self, "_pingObjList")
 
 	self._pingObjList = {}
-	self._runningPingObjList = {}
+	self._pingQueue = {}
+	self._isPinging = false
+	self._isPingCompleted = false
+	self._curPingObj = nil
 	self._pingCompletedCb = nil
 	self._pingCompletedObj = nil
 end
 
-function PartyGameRoomModel:getFastestPartyServerMOImpl()
+function PartyGameRoomModel:getFastestPartyServerMO()
 	local fastestMO
 
 	for _, mo in pairs(self._partyServers) do
@@ -99,23 +141,14 @@ function PartyGameRoomModel:getFastestPartyServerMOImpl()
 	return fastestMO
 end
 
-function PartyGameRoomModel:getFastestPartyServerMO()
-	local fastestMO = self:getFastestPartyServerMOImpl()
-	local area, ping
+function PartyGameRoomModel:getFastestAreaId()
+	local areaId = 0
 
-	if fastestMO then
-		area = fastestMO:areaId()
-		ping = fastestMO:getMs()
+	if not self:getIsPingCompleted() then
+		return areaId
 	end
 
-	PartyGameStatHelper.instance:partyGamePing(area, ping)
-
-	return fastestMO
-end
-
-function PartyGameRoomModel:getFastestAreaId()
 	local fastestMO = self:getFastestPartyServerMO()
-	local areaId = 0
 
 	if fastestMO then
 		areaId = fastestMO:areaId()
@@ -130,16 +163,11 @@ function PartyGameRoomModel:getFastestAreaId()
 	return areaId
 end
 
-function PartyGameRoomModel:setAllowPingSvrList(bAllow)
-	self._allowPingSvrList = bAllow
-end
-
 function PartyGameRoomModel:onInit()
 	self:reInit()
 end
 
 function PartyGameRoomModel:reInit()
-	self._allowPingSvrList = false
 	self._partyServers = {}
 
 	self:_clearPingObjList()

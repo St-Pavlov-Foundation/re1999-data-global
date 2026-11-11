@@ -3,6 +3,112 @@
 module("modules.logic.login.controller.LoginController", package.seeall)
 
 local LoginController = class("LoginController", BaseController)
+local table_concat = table.concat
+local table_insert = table.insert
+
+function LoginController:_logWarnWithTitle(sender, titleMsg)
+	if not isDebugBuild then
+		return
+	end
+
+	local refStrBuf = string.nilorempty(titleMsg) and {} or {
+		titleMsg
+	}
+
+	sender:_dump__httpsDNSObj(refStrBuf)
+	logWarn(table_concat(refStrBuf, "\n"))
+end
+
+function LoginController:_logNormalWithCurDnsPort(sender, prefixMsg)
+	local dns, port = sender:curDnsPort()
+
+	if string.nilorempty(dns) then
+		-- block empty
+	else
+		logNormal((prefixMsg or "") .. tostring(dns) .. ":" .. tostring(port))
+	end
+end
+
+function LoginController:_onHTTPSDNSCompleted(sender)
+	local ipStr = sender:getNextIP()
+	local bValid = true
+
+	if string.nilorempty(ipStr) then
+		self:_logWarnWithTitle(sender, "ip is empty")
+		self:_logNormalWithCurDnsPort(sender, "[LoginController] runNext and last used: ")
+
+		bValid = false
+
+		sender:runNext()
+	elseif sender:bCurValid() then
+		if sender:bCurExpired() then
+			self:_logWarnWithTitle(sender, "ip is expired")
+			self:_logNormalWithCurDnsPort(sender, "[LoginController] reRunCur expired: ")
+
+			bValid = false
+
+			sender:reRunCur()
+		end
+	else
+		self:_logWarnWithTitle(sender, "ip is invalid")
+		self:_logNormalWithCurDnsPort(sender, "[LoginController] runNext and last invalid: ")
+
+		bValid = false
+
+		sender:runNext()
+	end
+
+	if bValid then
+		self:_logNormalWithCurDnsPort(sender, "Start Try Login valid ip: ")
+
+		local _, port = sender:curDnsPort()
+
+		ConnectAliveMgr.instance:login(ipStr, port, LoginModel.instance.userName, LoginModel.instance.sessionId, self._onLoginFromHttpsDns, self)
+	end
+end
+
+function LoginController:_onLoginFromHttpsDns(isSuccess, resultTable)
+	if isSuccess then
+		self:_onLogin(isSuccess, resultTable)
+
+		return
+	end
+
+	TaskDispatcher.cancelTask(self._onDelayRunHTTPSDNSCompleted, self)
+	TaskDispatcher.runDelay(self._onDelayRunHTTPSDNSCompleted, self, 0.5)
+end
+
+function LoginController:_onDelayRunHTTPSDNSCompleted()
+	self:_onHTTPSDNSCompleted(LoginHttpsDnsModel.instance)
+end
+
+function LoginController:_onHTTPSDNSMaxRetry(sender)
+	local refStrBuf = {
+		[1] = "HTTPSDNS Reach Max Retry"
+	}
+
+	table_insert(refStrBuf, "[LoginHttpsDnsModel:dump] =========== begin")
+	sender:_dump(refStrBuf, 1)
+	table_insert(refStrBuf, "[LoginHttpsDnsModel:dump] =========== end")
+
+	local resultTable = {
+		socketFail = true,
+		msg = table_concat(refStrBuf, "\n")
+	}
+
+	self:_onLogin(false, resultTable)
+end
+
+function LoginController:_stopHttpDnsModeIfRunning()
+	if LoginHttpsDnsModel.instance:bRunning() then
+		TaskDispatcher.cancelTask(self._onDelayRunHTTPSDNSCompleted, self)
+
+		self._useHTTPSDNSCnt = -1
+
+		LoginHttpsDnsModel.instance:clear()
+	end
+end
+
 local loginDomain, session, web, slist, start = GameUrlConfig.getLoginUrls(false)
 local bak_loginDomain, bak_session, bak_web, bak_slist, bak_start = GameUrlConfig.getLoginUrls(true)
 
@@ -26,6 +132,11 @@ function LoginController:get_startGameUrl(useBackupUrl)
 end
 
 function LoginController:onInit()
+	self._useHTTPSDNSCnt = -1
+
+	LoginHttpsDnsModel.instance:setCompletedCb(self._onHTTPSDNSCompleted, self)
+	LoginHttpsDnsModel.instance:setMaxRetryCb(self._onHTTPSDNSMaxRetry, self)
+
 	self.enteredGame = false
 end
 
@@ -74,6 +185,7 @@ function LoginController:dispose()
 end
 
 function LoginController:reInit()
+	self._useHTTPSDNSCnt = -1
 	self.enteredGame = false
 
 	LoginConfig.instance:getEpisodeIdList(true)
@@ -152,9 +264,16 @@ function LoginController:_socketConnectAndLogin()
 	if self._useBak then
 		ip = LoginModel.instance.serverBakIp
 		port = LoginModel.instance.serverBakPort
+		self._useHTTPSDNSCnt = (self._useHTTPSDNSCnt or -1) + 1
 	end
 
 	self._systemLoginStatus = nil
+
+	if isDebugBuild and self._useBak and self._useHTTPSDNSCnt > 0 then
+		assert(false, "[LoginController] logic error")
+
+		return
+	end
 
 	ConnectAliveMgr.instance:login(ip, port, LoginModel.instance.userName, LoginModel.instance.sessionId, self._onLogin, self)
 end
@@ -190,7 +309,11 @@ function LoginController:_onLogin(isSuccess, resultTable)
 
 			LoginModel.instance:notLogin()
 			logNormal("业务层 登录失败，切换备用节点")
+			TaskDispatcher.cancelTask(self._socketConnectAndLogin, self)
 			TaskDispatcher.runDelay(self._socketConnectAndLogin, self, 0.5)
+			self:_removeSystemLoginCallback()
+
+			self._useHTTPSDNSCnt = -1
 
 			return
 		end
@@ -212,6 +335,25 @@ function LoginController:_onLogin(isSuccess, resultTable)
 		self:_moduleLogin()
 	elseif not self._systemLoginStatus then
 		LoginModel.instance:notLogin()
+
+		if LoginHttpsDnsModel.instance:bValid() and not LoginHttpsDnsModel.instance:bRunning() then
+			if self._useBak and self._useHTTPSDNSCnt == 0 then
+				logError("Login Failed, Try HTTPDNS Mode [Start]")
+				LoginHttpsDnsModel.instance:run()
+
+				return
+			elseif not isSuccess and not self._useBak and string.nilorempty(LoginModel.instance.serverBakIp) then
+				logError("Login Failed, Try HTTPDNS Mode [Start]")
+
+				self._useBak = true
+				self._useHTTPSDNSCnt = 0
+
+				LoginHttpsDnsModel.instance:run()
+
+				return
+			end
+		end
+
 		logNormal("<color=#FFA500>业务层 socket连接失败，请选择重连or取消</color>")
 		LoginController.instance:dispatchEvent(LoginEvent.SystemLoginFail)
 		MessageBoxController.instance:showSystemMsgBox(MessageBoxIdDefine.LoginFail, MsgBoxEnum.BoxType.Yes_No, function()
@@ -222,6 +364,12 @@ function LoginController:_onLogin(isSuccess, resultTable)
 
 		if self._useBak then
 			logError("业务层 登录失败，备用节点都不行")
+		end
+
+		if self._useBak and LoginHttpsDnsModel.instance:bRunning() then
+			local msg = resultTable and resultTable.msg or ""
+
+			logError("Login Failed, Try HTTPDNS Mode [End]\n" .. tostring(msg))
 		end
 	elseif self._systemLoginStatus ~= 0 then
 		LoginModel.instance:notLogin()
@@ -239,6 +387,10 @@ function LoginController:_onLogin(isSuccess, resultTable)
 		LoginController.instance:dispatchEvent(LoginEvent.SystemLoginFail)
 		self:logout()
 	end
+
+	TaskDispatcher.cancelTask(self._onDelayRunHTTPSDNSCompleted, self)
+	TaskDispatcher.cancelTask(self._socketConnectAndLogin, self)
+	self:_stopHttpDnsModeIfRunning()
 
 	self._useBak = nil
 end
@@ -371,6 +523,8 @@ function LoginController:_onModuleLoginDone(isSuccess)
 end
 
 function LoginController:_moduleLogout(isConnected, isSdkLogout, isVoicePackageDonwload)
+	TaskDispatcher.cancelTask(self._onDelayRunHTTPSDNSCompleted, self)
+
 	self.enteredGame = false
 
 	TaskDispatcher.cancelTask(self._socketConnectAndLogin, self)

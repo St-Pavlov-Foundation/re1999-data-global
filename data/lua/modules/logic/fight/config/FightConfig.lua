@@ -155,7 +155,9 @@ function FightConfig:reqConfigNames()
 		"fight_direct_switch_battle_when_end",
 		"fight_dian_ji_shi_buff_effect",
 		"fight_effect_follow_entity_visible",
-		"fight_effect_group"
+		"fight_effect_group",
+		"fight_skin_entity_enter_timeline",
+		"fight_na_xi_suo_si_immunity_effect"
 	}
 
 	if SLFramework.FrameworkSettings.IsEditor then
@@ -990,8 +992,16 @@ function FightConfig:getEntitySkillDesc(entityId, skillConfig, skillId)
 	end
 
 	local entityName = self:getEntityName(entityId)
+	local desc = self:getSkillEffectDesc(entityName, skillConfig)
 
-	return self:getSkillEffectDesc(entityName, skillConfig)
+	if FightHelper.isHeDuoNieSkill(skillConfig.id) then
+		local entityMo = FightDataHelper.entityMgr:getById(entityId)
+		local curCount = entityMo and entityMo:getHeDuoNieBuffData() or 0
+
+		desc = GameUtil.getSubPlaceholderLuaLangOneParam(desc, curCount)
+	end
+
+	return desc
 end
 
 function FightConfig:getEntityName(entityId)

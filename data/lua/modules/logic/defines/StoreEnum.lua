@@ -151,7 +151,8 @@ StoreEnum.StoreChargeType = {
 	DailyReleasePackage = 4,
 	NationalGift = 9,
 	MonthCard = 2,
-	Optional = 5
+	Optional = 5,
+	FightUIPackage = 22
 }
 StoreEnum.Prefab = {
 	RoomStore = 6,

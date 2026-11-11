@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1001,
+    "group": 1,
+    "type": 1,
+    "itemName": "language_10132256",
+    "itemDesc1": "language_10132257",
+    "unlock": "305401024",
+    "sourceDesc": "language_10132258",
+    "storyPic": "rolestory_3054_level_4"
+  },
+  {
+    "id": 1002,
+    "group": 1,
+    "type": 2,
+    "itemName": "language_10132256",
+    "itemDesc1": "language_10132259",
+    "unlock": "305401024",
+    "sourceDesc": "language_10132258",
+    "storyPic": "rolestory_3054_level_4"
+  },
+  {
+    "id": 2001,
+    "group": 2,
+    "type": 1,
+    "itemName": "language_10132260",
+    "itemDesc1": "language_10132261",
+    "unlock": "305401029",
+    "sourceDesc": "language_10132258",
+    "storyPic": "rolestory_3054_level_9"
+  },
+  {
+    "id": 2002,
+    "group": 2,
+    "type": 2,
+    "itemName": "language_10132260",
+    "itemDesc1": "language_10132262",
+    "unlock": "305401029",
+    "sourceDesc": "language_10132258",
+    "storyPic": "rolestory_3054_level_9"
+  },
+  {
+    "id": 3001,
+    "group": 3,
+    "type": 1,
+    "itemName": "language_10132263",
+    "itemDesc1": "language_10132264",
+    "unlock": "305401034",
+    "sourceDesc": "language_10132265",
+    "storyPic": "rolestory_3054_level_8"
+  },
+  {
+    "id": 3002,
+    "group": 3,
+    "type": 2,
+    "itemName": "language_10132263",
+    "itemDesc1": "language_10132266",
+    "unlock": "305401034",
+    "sourceDesc": "language_10132265",
+    "storyPic": "rolestory_3054_level_8"
+  },
+  {
+    "id": 4001,
+    "group": 4,
+    "type": 1,
+    "itemName": "language_10132267",
+    "itemDesc1": "language_10132268",
+    "unlock": "305401039",
+    "sourceDesc": "language_10132265",
+    "storyPic": "rolestory_3054_level_1"
+  },
+  {
+    "id": 4002,
+    "group": 4,
+    "type": 2,
+    "itemName": "language_10132267",
+    "itemDesc1": "language_10132269",
+    "unlock": "305401039",
+    "sourceDesc": "language_10132265",
+    "storyPic": "rolestory_3054_level_1"
+  },
+  {
+    "id": 5001,
+    "group": 5,
+    "type": 1,
+    "itemName": "language_10132270",
+    "itemDesc1": "language_10132271",
+    "unlock": "305401044",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_2"
+  },
+  {
+    "id": 5002,
+    "group": 5,
+    "type": 2,
+    "itemName": "language_10132270",
+    "itemDesc1": "language_10132273",
+    "unlock": "305401044",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_2"
+  },
+  {
+    "id": 6001,
+    "group": 6,
+    "type": 1,
+    "itemName": "language_10132274",
+    "itemDesc1": "language_10132275",
+    "unlock": "305401049",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_10"
+  },
+  {
+    "id": 6002,
+    "group": 6,
+    "type": 2,
+    "itemName": "language_10132274",
+    "itemDesc1": "language_10132276",
+    "unlock": "305401049",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_10"
+  },
+  {
+    "id": 7001,
+    "group": 7,
+    "type": 1,
+    "itemName": "language_10132277",
+    "itemDesc1": "language_10132278",
+    "unlock": "305401054",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_7"
+  },
+  {
+    "id": 7002,
+    "group": 7,
+    "type": 2,
+    "itemName": "language_10132277",
+    "itemDesc1": "language_10132279",
+    "unlock": "305401054",
+    "sourceDesc": "language_10132272",
+    "storyPic": "rolestory_3054_level_7"
+  },
+  {
+    "id": 8001,
+    "group": 8,
+    "type": 1,
+    "itemName": "language_10132280",
+    "itemDesc1": "language_10132281",
+    "unlock": "305401059",
+    "sourceDesc": "language_10132282",
+    "storyPic": "rolestory_3054_level_3"
+  },
+  {
+    "id": 8002,
+    "group": 8,
+    "type": 2,
+    "itemName": "language_10132280",
+    "itemDesc1": "language_10132283",
+    "unlock": "305401059",
+    "sourceDesc": "language_10132282",
+    "storyPic": "rolestory_3054_level_3"
+  }
+]

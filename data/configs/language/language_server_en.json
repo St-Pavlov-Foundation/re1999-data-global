@@ -28601,7 +28601,7 @@
   },
   {
     "key": "language_10007153",
-    "content": "When the caster's HP is below 50%, Critical Resist Rate and Critical DEF +20%."
+    "content": "When HP is below 50%, Critical Resist Rate and Critical DEF +20%."
   },
   {
     "key": "language_10007154",
@@ -33429,19 +33429,19 @@
   },
   {
     "key": "language_10008360",
-    "content": "<nobr>1-target</nobr> attack. Deals 250% Reality DMG and grants the caster 1 stack of [Nature's Blessing]."
+    "content": "<nobr>1-target</nobr> attack. Deals 250% Reality DMG and gains 1 stack of [Nature's Blessing]."
   },
   {
     "key": "language_10008361",
-    "content": "<nobr>1-target</nobr> attack. Deals 450% Reality DMG and grants the caster 1 stack of [Nature's Blessing]."
+    "content": "<nobr>1-target</nobr> attack. Deals 450% Reality DMG and gains 1 stack of [Nature's Blessing]."
   },
   {
     "key": "language_10008362",
-    "content": "<nobr>1-target</nobr> attack. Deals 280% Reality DMG and grants the caster 1 stack of [Nature's Blessing]."
+    "content": "<nobr>1-target</nobr> attack. Deals 280% Reality DMG and gains 1 stack of [Nature's Blessing]."
   },
   {
     "key": "language_10008363",
-    "content": "<nobr>1-target</nobr> attack. Deals 500% Reality DMG and grants the caster 1 stack of [Nature's Blessing]."
+    "content": "<nobr>1-target</nobr> attack. Deals 500% Reality DMG and gains 1 stack of [Nature's Blessing]."
   },
   {
     "key": "language_10008364",
@@ -33625,7 +33625,7 @@
   },
   {
     "key": "language_10008409",
-    "content": "<nobr>1-target</nobr> attack. Deals 200% Reality DMG and grants the caster Moxie +1."
+    "content": "<nobr>1-target</nobr> attack. Deals 200% Reality DMG and gains Moxie +1."
   },
   {
     "key": "language_10008410",
@@ -33637,7 +33637,7 @@
   },
   {
     "key": "language_10008412",
-    "content": "<nobr>1-target</nobr> attack. Deals 200% Reality DMG and grants the caster Moxie +1."
+    "content": "<nobr>1-target</nobr> attack. Deals 200% Reality DMG and gains Moxie +1."
   },
   {
     "key": "language_10008413",
@@ -80373,51 +80373,51 @@
   },
   {
     "key": "language_10020096",
-    "content": "<nobr>1-target</nobr> attack. Deals 200% Mental DMG, then shifts self 1 position forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 200% Mental DMG, then shifts 1 position forward."
   },
   {
     "key": "language_10020097",
-    "content": "<nobr>1-target</nobr> attack. Deals 300% Mental DMG, then shifts self 2 positions forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 300% Mental DMG, then shifts 2 positions forward."
   },
   {
     "key": "language_10020098",
-    "content": "<nobr>1-target</nobr> attack. Deals 500% Mental DMG, then shifts self 3 positions forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 500% Mental DMG, then shifts 3 positions forward."
   },
   {
     "key": "language_10020099",
-    "content": "1-target attack. Deals 230% Mental DMG, then shifts self 1 position forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 230% Mental DMG, then shifts 1 position forward."
   },
   {
     "key": "language_10020100",
-    "content": "<nobr>1-target</nobr> attack. Deals 350% Mental DMG, then shifts self 2 positions forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 350% Mental DMG, then shifts 2 positions forward."
   },
   {
     "key": "language_10020101",
-    "content": "<nobr>1-target</nobr> attack. Deals 570% Mental DMG, then shifts self 3 positions forward."
+    "content": "<nobr>1-target</nobr> attack. Deals 570% Mental DMG, then shifts 3 positions forward."
   },
   {
     "key": "language_10020102",
-    "content": "Self counter. Grants [Taunt], Reality DEF +25%, and Mental DEF +25% to self for 2 rounds, then shifts self 1 position backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +25%, and Mental DEF +25% for 2 rounds, then shifts 1 position backward."
   },
   {
     "key": "language_10020103",
-    "content": "Self counter. Grants [Taunt], Reality DEF +30%, and Mental DEF +30% to self for 2 rounds, then shifts self 2 positions backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +30%, and Mental DEF +30% for 2 rounds, then shifts 2 positions backward."
   },
   {
     "key": "language_10020104",
-    "content": "Self counter. Grants [Taunt], Reality DEF +35%, and Mental DEF +35% to self for 3 rounds, then shifts self 3 position backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +35%, and Mental DEF +35% for 3 rounds, then shifts 3 positions backward."
   },
   {
     "key": "language_10020105",
-    "content": "Self counter. Grants [Taunt], Reality DEF +30%, and Mental DEF +30% to self for 2 rounds, then shifts self 1 position backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +30%, and Mental DEF +30% for 2 rounds, then shifts 1 position backward."
   },
   {
     "key": "language_10020106",
-    "content": "Self counter. Grants [Taunt], Reality DEF +35%, and Mental DEF +35% to self for 2 rounds, then shifts self 2 positions backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +35%, and Mental DEF +35% for 2 rounds, then shifts 2 positions backward."
   },
   {
     "key": "language_10020107",
-    "content": "Self counter. Grants [Taunt], Reality DEF +40%, and Mental DEF +40% to self for 3 rounds, then shifts self 3 positions backward."
+    "content": "Self counter. Gains [Taunt], Reality DEF +40%, and Mental DEF +40% for 3 rounds, then shifts 3 positions backward."
   },
   {
     "key": "language_10020108",
@@ -93377,27 +93377,27 @@
   },
   {
     "key": "language_10023347",
-    "content": "Deals 80% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 80% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023348",
-    "content": "Deals 120% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 120% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023349",
-    "content": "Deals 200% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 200% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023350",
-    "content": "Deals 100% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 100% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023351",
-    "content": "Deals 150% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 150% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023352",
-    "content": "Deals 250% Reality DMG to all enemies, then shifts self 1 position backward."
+    "content": "Deals 250% Reality DMG to all enemies, then shifts 1 position backward."
   },
   {
     "key": "language_10023353",
@@ -93421,11 +93421,11 @@
   },
   {
     "key": "language_10023358",
-    "content": "When receiving a shift effect, for every position shifted backward, gain 1 stack of [Rousing Morale], for every position shifted forward, gain 1 stack of [Sturdiness]."
+    "content": "When shifting, for each position shifted backward, gains 1 stack of [Rousing Morale], and for each position shifted forward, gains 1 stack of [Sturdiness]."
   },
   {
     "key": "language_10023359",
-    "content": "When receiving a shift effect, for every position shifted backward, gain 2 stack of [Rousing Morale], for every position shifted forward, gain 2 stack of [Sturdiness]."
+    "content": "When shifting, for each position shifted backward, gains 2 stacks of [Rousing Morale], and for each position shifted forward, gains 2 stacks of [Sturdiness]."
   },
   {
     "key": "language_10023360",
@@ -103589,7 +103589,7 @@
   },
   {
     "key": "language_10025900",
-    "content": "After being attacked, the attacker gains Moxie +1 (removed after trigger)."
+    "content": "After the holder is attacked, the attacker gains Moxie +1 (removed after trigger)."
   },
   {
     "key": "language_10025901",
@@ -109857,7 +109857,7 @@
   },
   {
     "key": "language_10027467",
-    "content": "Dodough"
+    "content": "Dodo"
   },
   {
     "key": "language_10027468",
@@ -120065,7 +120065,7 @@
   },
   {
     "key": "language_10030019",
-    "content": "After being attacked, the attacker gains Moxie +1, and 1 stack is removed."
+    "content": "After the holder is attacked, the attacker gains Moxie +1, and 1 stack is removed."
   },
   {
     "key": "language_10030020",
@@ -120073,7 +120073,7 @@
   },
   {
     "key": "language_10030021",
-    "content": "After being attacked, the attacker gains Moxie +1 (-1 stack after trigger)."
+    "content": "After the holder is attacked, the attacker gains Moxie +1 (-1 stack after trigger)."
   },
   {
     "key": "language_10030022",
@@ -124317,7 +124317,7 @@
   },
   {
     "key": "language_10031082",
-    "content": "DMG Heal +50%. After being attacked, the attacker gets Moxie -1 and this unit gets Moxie +1."
+    "content": "DMG Heal +50%. After the holder is attacked, the attacker gets Moxie -1 and the holder gets Moxie +1."
   },
   {
     "key": "language_10031083",
@@ -132497,87 +132497,87 @@
   },
   {
     "key": "language_10033127",
-    "content": "Udimo Sticker: Getian"
+    "content": "Udimo Sticker · Getian"
   },
   {
     "key": "language_10033128",
-    "content": "Udimo Sticker: Noire"
+    "content": "Udimo Sticker · Noire"
   },
   {
     "key": "language_10033129",
-    "content": "Udimo Sticker: Marcus"
+    "content": "Udimo Sticker · Marcus"
   },
   {
     "key": "language_10033130",
-    "content": "Udimo Sticker: Liang Yue"
+    "content": "Udimo Sticker · Liang Yue"
   },
   {
     "key": "language_10033131",
-    "content": "Udimo Sticker: Ulrich"
+    "content": "Udimo Sticker · Ulrich"
   },
   {
     "key": "language_10033132",
-    "content": "Udimo Sticker: Tuesday"
+    "content": "Udimo Sticker · Tuesday"
   },
   {
     "key": "language_10033133",
-    "content": "Udimo Sticker: Shamane"
+    "content": "Udimo Sticker · Shamane"
   },
   {
     "key": "language_10033134",
-    "content": "Udimo Sticker: Yenisei"
+    "content": "Udimo Sticker · Yenisei"
   },
   {
     "key": "language_10033135",
-    "content": "Udimo Sticker: Spathodea"
+    "content": "Udimo Sticker · Spathodea"
   },
   {
     "key": "language_10033136",
-    "content": "Udimo Sticker: Peace Uluru"
+    "content": "Udimo Sticker · Ulu"
   },
   {
     "key": "language_10033137",
-    "content": "Udimo Sticker: Kiperina"
+    "content": "Udimo Sticker · Kiperina"
   },
   {
     "key": "language_10033138",
-    "content": "Udimo Sticker: Willow"
+    "content": "Udimo Sticker · Willow"
   },
   {
     "key": "language_10033139",
-    "content": "Udimo Sticker: Jessica"
+    "content": "Udimo Sticker · Jessica"
   },
   {
     "key": "language_10033140",
-    "content": "Udimo Sticker: Nautika"
+    "content": "Udimo Sticker · Nautika"
   },
   {
     "key": "language_10033141",
-    "content": "Udimo Sticker: Moldir"
+    "content": "Udimo Sticker · Moldir"
   },
   {
     "key": "language_10033142",
-    "content": "Udimo Sticker: La Source"
+    "content": "Udimo Sticker · La Source"
   },
   {
     "key": "language_10033143",
-    "content": "Udimo Sticker: Bkornblume"
+    "content": "Udimo Sticker · Bkornblume"
   },
   {
     "key": "language_10033144",
-    "content": "Udimo Sticker: Recoleta"
+    "content": "Udimo Sticker · Recoleta"
   },
   {
     "key": "language_10033145",
-    "content": "Udimo Sticker: Eternity"
+    "content": "Udimo Sticker · Eternity"
   },
   {
     "key": "language_10033146",
-    "content": "Udimo Sticker: Buddy Fairchild"
+    "content": "Udimo Sticker · Buddy Fairchild"
   },
   {
     "key": "language_10033147",
-    "content": "Udimo Sticker: Necrologist"
+    "content": "Udimo Sticker · Necrologist"
   },
   {
     "key": "language_10033148",
@@ -134861,7 +134861,7 @@
   },
   {
     "key": "language_10033718",
-    "content": "Mass attack. Deals 400% Reality DMG to all enemies. Grants 6 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively launched, this attack deals 300% additional Reality DMG to all enemies.\nWhen launched as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stacks of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:0>] to self for 2 rounds."
+    "content": "Mass attack. Deals 400% Reality DMG to all enemies. Grants 6 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively cast, this attack deals 300% additional Reality DMG to all enemies.\nWhen cast as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stacks of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:0>] to self for 2 rounds."
   },
   {
     "key": "language_10033719",
@@ -134913,11 +134913,11 @@
   },
   {
     "key": "language_10033731",
-    "content": "Mass attack. Deals 500% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively launched, this attack deals 300% additional Reality DMG to all enemies.\nWhen launched as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stacks of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:0>] to self for 2 rounds."
+    "content": "Mass attack. Deals 500% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively cast, this attack deals 300% additional Reality DMG to all enemies.\nWhen cast as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stacks of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:0>] to self for 2 rounds."
   },
   {
     "key": "language_10033732",
-    "content": "Mass attack. Deals 500% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively launched, this attack deals 600% additional Reality DMG to all enemies.\nWhen launched as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stack of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:5>] to self for 2 rounds."
+    "content": "Mass attack. Deals 500% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nWhen actively cast, this attack deals 600% additional Reality DMG to all enemies.\nWhen cast as a riposte, for every 4 stacks of [Readiness<id:0>], grants 1 additional stack of [Ceremonious: Critical DMG] to all allies; gains [Doctrine<id:5>] to self for 2 rounds."
   },
   {
     "key": "language_10033733",
@@ -136713,19 +136713,19 @@
   },
   {
     "key": "language_10034181",
-    "content": "When an ally is attacked, Moldir counters with her Ultimate. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with her Ultimate. Removes upon trigger."
   },
   {
     "key": "language_10034182",
-    "content": "When an ally is attacked, Moldir counters with rank 1 [The Past Shattered<id:01>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:01>]. Removes upon trigger."
   },
   {
     "key": "language_10034183",
-    "content": "When an ally is attacked, Moldir counters with rank 2 [The Past Shattered<id:02>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:02>]. Removes upon trigger."
   },
   {
     "key": "language_10034184",
-    "content": "When an ally is attacked, Moldir counters with rank 3 [The Past Shattered<id:03>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:03>]. Removes upon trigger."
   },
   {
     "key": "language_10034185",
@@ -136753,15 +136753,15 @@
   },
   {
     "key": "language_10034191",
-    "content": "When an ally is attacked, Moldir counters with rank 1 [The Past Shattered<id:11>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:11>]. Removes upon trigger."
   },
   {
     "key": "language_10034192",
-    "content": "When an ally is attacked, Moldir counters with rank 2 [The Past Shattered<id:12>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:12>]. Removes upon trigger."
   },
   {
     "key": "language_10034193",
-    "content": "When an ally is attacked, Moldir counters with rank 3 [The Past Shattered<id:13>]. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:13>]. Removes upon trigger."
   },
   {
     "key": "language_10034194",
@@ -136773,7 +136773,7 @@
   },
   {
     "key": "language_10034196",
-    "content": "When an ally is attacked, Moldir counters with rank 1 incantation 1. Removes upon trigger."
+    "content": "When an ally is attacked, Moldir ripostes with rank 1 incantation 1. Removes upon trigger."
   },
   {
     "key": "language_10034197",
@@ -147217,7 +147217,7 @@
   },
   {
     "key": "language_10036807",
-    "content": "Dodough Dreamdust"
+    "content": "Dodo Dreamdust"
   },
   {
     "key": "language_10036808",
@@ -163193,7 +163193,7 @@
   },
   {
     "key": "language_10040801",
-    "content": "When entering battle, gains 20 stacks of [Weal] (only triggers 1 time). After being attacked, the attacker gains 1 stack of [Unsparing]."
+    "content": "When entering battle, gains 20 stacks of [Weal] (only triggers 1 time). After the holder is attacked, the attacker gains 1 stack of [Unsparing]."
   },
   {
     "key": "language_10040802",
@@ -164585,7 +164585,7 @@
   },
   {
     "key": "language_10041149",
-    "content": "Viewable after completing all Subconscious Tests."
+    "content": "Complete all Subconscious Tests to view"
   },
   {
     "key": "language_10041150",
@@ -168765,7 +168765,7 @@
   },
   {
     "key": "language_10042194",
-    "content": "After an ally casts an Ultimate, they gain 1 stack of [Rousing Morale] and [Inspire]."
+    "content": "After an ally casts an Ultimate, gains 1 stack of [Rousing Morale] and [Inspire]."
   },
   {
     "key": "language_10042195",
@@ -198485,7 +198485,7 @@
   },
   {
     "key": "language_10049624",
-    "content": "Complete TTS-22 of \"The Temporal Scale [Crisis]\" on Hard Mode."
+    "content": "Complete TTS-20 of \"The Temporal Scale [Crisis]\" on Hard Mode."
   },
   {
     "key": "language_10049625",
@@ -199273,47 +199273,2619 @@
   },
   {
     "key": "language_10049821",
-    "content": ""
+    "content": "Rekindled! Games of the Summer-Gold Sea"
   },
   {
     "key": "language_10049822",
-    "content": ""
+    "content": "[Rules]\n1. During the event, purchase the [Quack-in-a-Box] pack to obtain the [Splashy Spellduck] B.Duck collaboration Incantation Flair, the [Ducky Digits] Incantation Textfloat, the [To a Quack-Tastic Journey] Travel Scrapbook, and Clear Drop x880.\n2. Log in during the event to claim sign-in rewards."
   },
   {
     "key": "language_10049823",
-    "content": ""
+    "content": "Ducks in the Suitcase"
   },
   {
     "key": "language_10049824",
-    "content": ""
+    "content": "A Classical Narrative"
   },
   {
     "key": "language_10049825",
-    "content": ""
+    "content": "The Necessity of a Toast"
   },
   {
     "key": "language_10049826",
-    "content": ""
+    "content": "Thus Spoke the Tide-Racer"
   },
   {
     "key": "language_10049827",
-    "content": ""
+    "content": "The Open Throne Room"
   },
   {
     "key": "language_10049828",
-    "content": ""
+    "content": "A Heart in Migration"
   },
   {
     "key": "language_10049829",
-    "content": ""
+    "content": "Glory of the Golden Mane"
   },
   {
     "key": "language_10049830",
-    "content": ""
+    "content": "A Study in Bumping"
   },
   {
     "key": "language_10049831",
+    "content": "To Sleep and Sleep Again"
+  },
+  {
+    "key": "language_10049832",
+    "content": "How Truth Comes to Light"
+  },
+  {
+    "key": "language_10049833",
+    "content": "Amor Fati"
+  },
+  {
+    "key": "language_10049834",
+    "content": "Ode to Summer"
+  },
+  {
+    "key": "language_10049835",
+    "content": "Exchange for rare rewards at the <color=#AC5320>Latent Gallery</color>, available in a future update."
+  },
+  {
+    "key": "language_10049836",
+    "content": "Immaterial Photoscope · RGS"
+  },
+  {
+    "key": "language_10049837",
+    "content": "Sincere Gratitude Chest: Unique"
+  },
+  {
+    "key": "language_10049838",
+    "content": "Automatically used upon acquisition to grant 1 unowned Unique Garment at random from the designated [Garment Chest: Sincere Gratitude] selection. If you already own every Unique Garment in the selection, this item will instead be converted into <color=#AC5320>Crystal Drop x1,680</color>."
+  },
+  {
+    "key": "language_10049839",
+    "content": "To a Quack-Tastic Journey"
+  },
+  {
+    "key": "language_10049840",
+    "content": "Splashy Spellduck"
+  },
+  {
+    "key": "language_10049841",
+    "content": "Ducky Digits"
+  },
+  {
+    "key": "language_10049842",
+    "content": "Ode to Fire and Sea"
+  },
+  {
+    "key": "language_10049843",
+    "content": "Triumphant Tides"
+  },
+  {
+    "key": "language_10049844",
+    "content": "Resonant Remnants"
+  },
+  {
+    "key": "language_10049845",
+    "content": "Let's Get Quacking"
+  },
+  {
+    "key": "language_10049846",
+    "content": "A Swaying Fragrance"
+  },
+  {
+    "key": "language_10049847",
+    "content": "Delectable Service"
+  },
+  {
+    "key": "language_10049848",
+    "content": "A Pristine Promenade"
+  },
+  {
+    "key": "language_10049849",
+    "content": "A magnetic medium with a recorded memory. Rekindled! Games of the Summer-Gold Sea has been added to the Mood Switch."
+  },
+  {
+    "key": "language_10049850",
+    "content": "Artifice of Hedone"
+  },
+  {
+    "key": "language_10049851",
+    "content": "Artifice of Narcissus"
+  },
+  {
+    "key": "language_10049852",
+    "content": "Perpetual Clef"
+  },
+  {
+    "key": "language_10049853",
+    "content": "Confetti Strip"
+  },
+  {
+    "key": "language_10049854",
+    "content": "Rough-edged pieces of colored paper, cut in the shape of laurel leaves. Thanks to them, the island's laurel trees needn't lose their precious branches to one competition and celebration after another. Can be exchanged at special counters."
+  },
+  {
+    "key": "language_10049855",
+    "content": "Tamer Badge"
+  },
+  {
+    "key": "language_10049856",
+    "content": "Use to unlock Skills and Racers in Beast Taming Guide. Complete and earn stars from Whitewater Racing to get Tamer Badges."
+  },
+  {
+    "key": "language_10049857",
+    "content": "Colorful marbles that never stop bouncing—fast favorites at any party. Can be exchanged at Musae's Store."
+  },
+  {
+    "key": "language_10049858",
+    "content": "Setting Out Anew Points"
+  },
+  {
+    "key": "language_10049859",
+    "content": "Rekindled! Games of the Summer-Gold Sea"
+  },
+  {
+    "key": "language_10049860",
+    "content": "Of Mortals and Immortality"
+  },
+  {
+    "key": "language_10049861",
+    "content": "New Mane's Bulletin"
+  },
+  {
+    "key": "language_10049862",
+    "content": "Of All Ripples, the Quietest"
+  },
+  {
+    "key": "language_10049863",
+    "content": "A Holiday Incident"
+  },
+  {
+    "key": "language_10049864",
+    "content": "Ariadne's Thread"
+  },
+  {
+    "key": "language_10049865",
+    "content": "Local Festivities"
+  },
+  {
+    "key": "language_10049866",
+    "content": "Pythian Ode"
+  },
+  {
+    "key": "language_10049867",
+    "content": "Life in Games"
+  },
+  {
+    "key": "language_10049868",
+    "content": "The Weight of Prophecy"
+  },
+  {
+    "key": "language_10049869",
+    "content": "One-Way Trip"
+  },
+  {
+    "key": "language_10049870",
+    "content": "The Power of Teamwork"
+  },
+  {
+    "key": "language_10049871",
+    "content": "A Little Help from Nature"
+  },
+  {
+    "key": "language_10049872",
+    "content": "A Taste of Victory"
+  },
+  {
+    "key": "language_10049873",
+    "content": "Point of Divergence"
+  },
+  {
+    "key": "language_10049874",
+    "content": "The Quiet Turn of Years"
+  },
+  {
+    "key": "language_10049875",
+    "content": "Into Overtime"
+  },
+  {
+    "key": "language_10049876",
+    "content": "A Second Departure"
+  },
+  {
+    "key": "language_10049877",
+    "content": "With Best Wishes"
+  },
+  {
+    "key": "language_10049878",
     "content": ""
+  },
+  {
+    "key": "language_10049879",
+    "content": ""
+  },
+  {
+    "key": "language_10049880",
+    "content": ""
+  },
+  {
+    "key": "language_10049881",
+    "content": "Mane's Bulletin New Mode"
+  },
+  {
+    "key": "language_10049882",
+    "content": "Typhon, the Unquenchable Flame"
+  },
+  {
+    "key": "language_10049883",
+    "content": "A monster born alongside the volcano, found in myth, legend, and every tale told to keep children obedient. Pen and tongue alike fear its name.\nA hero's bloodstained garb, a wanderer's ideals, the solitude of recurrence—it seizes all that might feed its flame, inexhaustible and unending."
+  },
+  {
+    "key": "language_10049884",
+    "content": "Hippocampus"
+  },
+  {
+    "key": "language_10049885",
+    "content": "A horse's head, a fish's tail—a sea beast true to its ancient name.\nIt scoffs that order is nothing more than a collective illusion, then raises its hooves, lashes its tail, and sets off for distant shores."
+  },
+  {
+    "key": "language_10049886",
+    "content": "A woman's form, a serpent's body, tentacles treading the waves—the sea-fiend rises from the deep.\nWith six tongues she sings a sorrowful song; on twelve tentacles she traverses the sea."
+  },
+  {
+    "key": "language_10049887",
+    "content": "Wild Scylla"
+  },
+  {
+    "key": "language_10049888",
+    "content": "A wild Scylla, active in the waters surrounding Ephaistonos.\nWith six tongues she sings a furious song; on twelve tentacles she traverses a scalding sea."
+  },
+  {
+    "key": "language_10049889",
+    "content": "Charybdis"
+  },
+  {
+    "key": "language_10049890",
+    "content": "The whirlpool incarnate, a child of the deep.\nAvoid the narrow strait. It waits for you on one side."
+  },
+  {
+    "key": "language_10049891",
+    "content": "Golden-Fleeced Ram"
+  },
+  {
+    "key": "language_10049892",
+    "content": "A sheep with golden wool, true to its name.\nGolden fleece must, logically, come from a golden sheep."
+  },
+  {
+    "key": "language_10049893",
+    "content": "Eclipse Bat"
+  },
+  {
+    "key": "language_10049894",
+    "content": "A bat-like Critter draped in the patterns of night.\nThey spread their wings, unfurling a darkness wider than the midnight sky."
+  },
+  {
+    "key": "language_10049895",
+    "content": "\"An uncle I have not seen in years has sent me an invitation to a ball, along with a bloodstained fang. Should I visit his secluded estate?\"\nAfter wading so long through the mire of ideals, you discover that you took the wrong fork long ago."
+  },
+  {
+    "key": "language_10049896",
+    "content": "Bloodthirsty Thrall Type II"
+  },
+  {
+    "key": "language_10049897",
+    "content": "An earnest invitation. Attendance costs only a moment's sting."
+  },
+  {
+    "key": "language_10049898",
+    "content": "ONiON Anecdote"
+  },
+  {
+    "key": "language_10049899",
+    "content": "Recurring Tasks"
+  },
+  {
+    "key": "language_10049900",
+    "content": "Special Tasks"
+  },
+  {
+    "key": "language_10049901",
+    "content": "Setting Out Anew"
+  },
+  {
+    "key": "language_10049902",
+    "content": "Setting Out Anew"
+  },
+  {
+    "key": "language_10049903",
+    "content": "Hedone's Hoard"
+  },
+  {
+    "key": "language_10049904",
+    "content": "Rekindled! Games of the Summer-Gold Sea I"
+  },
+  {
+    "key": "language_10049905",
+    "content": "Rekindled! Games of the Summer-Gold Sea II"
+  },
+  {
+    "key": "language_10049906",
+    "content": "The Gatekeeper's Footnotes"
+  },
+  {
+    "key": "language_10049907",
+    "content": "Chamber of Sounds"
+  },
+  {
+    "key": "language_10049908",
+    "content": "Musae's Store"
+  },
+  {
+    "key": "language_10049909",
+    "content": "Mane's Bulletin Event Mode"
+  },
+  {
+    "key": "language_10049910",
+    "content": "Whitewater Racing"
+  },
+  {
+    "key": "language_10049911",
+    "content": "Flappy Steeplechase"
+  },
+  {
+    "key": "language_10049912",
+    "content": "A Glimpse of the Legend"
+  },
+  {
+    "key": "language_10049913",
+    "content": "Fists and Fins"
+  },
+  {
+    "key": "language_10049914",
+    "content": "Go Go Daffodil"
+  },
+  {
+    "key": "language_10049915",
+    "content": "Her Odyssean Quest"
+  },
+  {
+    "key": "language_10049916",
+    "content": "Trumpet of Victory"
+  },
+  {
+    "key": "language_10049917",
+    "content": "Trumpet of Victory II"
+  },
+  {
+    "key": "language_10049918",
+    "content": "Trumpet of Victory III"
+  },
+  {
+    "key": "language_10049919",
+    "content": ""
+  },
+  {
+    "key": "language_10049920",
+    "content": ""
+  },
+  {
+    "key": "language_10049921",
+    "content": ""
+  },
+  {
+    "key": "language_10049922",
+    "content": ""
+  },
+  {
+    "key": "language_10049923",
+    "content": ""
+  },
+  {
+    "key": "language_10049924",
+    "content": ""
+  },
+  {
+    "key": "language_10049925",
+    "content": ""
+  },
+  {
+    "key": "language_10049926",
+    "content": ""
+  },
+  {
+    "key": "language_10049927",
+    "content": ""
+  },
+  {
+    "key": "language_10049928",
+    "content": "Crimson Seep"
+  },
+  {
+    "key": "language_10049929",
+    "content": "Vampiric Embrace"
+  },
+  {
+    "key": "language_10049930",
+    "content": "The Banquet Commences"
+  },
+  {
+    "key": "language_10049931",
+    "content": "Midnight Banquet"
+  },
+  {
+    "key": "language_10049932",
+    "content": "Endless Thralls"
+  },
+  {
+    "key": "language_10049933",
+    "content": "Siphon"
+  },
+  {
+    "key": "language_10049934",
+    "content": "Scarlet Sacrifice"
+  },
+  {
+    "key": "language_10049935",
+    "content": "Repaid in Blood"
+  },
+  {
+    "key": "language_10049936",
+    "content": "Crimson Echo"
+  },
+  {
+    "key": "language_10049937",
+    "content": "Total Onslaught"
+  },
+  {
+    "key": "language_10049938",
+    "content": "Burning Brighter"
+  },
+  {
+    "key": "language_10049939",
+    "content": "Tongues of Flame"
+  },
+  {
+    "key": "language_10049940",
+    "content": "Pulsing Hearth"
+  },
+  {
+    "key": "language_10049941",
+    "content": "Calamitous Flames"
+  },
+  {
+    "key": "language_10049942",
+    "content": "Rhythm of the Tides"
+  },
+  {
+    "key": "language_10049943",
+    "content": "Thumping Fins"
+  },
+  {
+    "key": "language_10049944",
+    "content": "Clattering Hooves"
+  },
+  {
+    "key": "language_10049945",
+    "content": "Sea Beast's Philosophy"
+  },
+  {
+    "key": "language_10049946",
+    "content": "Guttural Screech"
+  },
+  {
+    "key": "language_10049947",
+    "content": "Abyssal Slither"
+  },
+  {
+    "key": "language_10049948",
+    "content": "Choking Coil"
+  },
+  {
+    "key": "language_10049949",
+    "content": "Fathomless Slither"
+  },
+  {
+    "key": "language_10049950",
+    "content": "Strangling Coil"
+  },
+  {
+    "key": "language_10049951",
+    "content": "Deep as the Abyss"
+  },
+  {
+    "key": "language_10049952",
+    "content": "Mesmerizing as the Vortex"
+  },
+  {
+    "key": "language_10049953",
+    "content": "All-Consuming Maw"
+  },
+  {
+    "key": "language_10049954",
+    "content": "A Fleece's Duty"
+  },
+  {
+    "key": "language_10049955",
+    "content": "Glittering Temper"
+  },
+  {
+    "key": "language_10049956",
+    "content": "Fluffy Comfort"
+  },
+  {
+    "key": "language_10049957",
+    "content": "Untouchable Golden Fleece"
+  },
+  {
+    "key": "language_10049958",
+    "content": "Bloodthirsty Nature"
+  },
+  {
+    "key": "language_10049959",
+    "content": "Bloody Scent in the Dark"
+  },
+  {
+    "key": "language_10049960",
+    "content": "Toxic Spots in the Dark"
+  },
+  {
+    "key": "language_10049961",
+    "content": "Ambush in Endless Night"
+  },
+  {
+    "key": "language_10049962",
+    "content": "As the Oracle Foretold"
+  },
+  {
+    "key": "language_10049963",
+    "content": "Rendered Judgment"
+  },
+  {
+    "key": "language_10049964",
+    "content": "Caduceus Command"
+  },
+  {
+    "key": "language_10049965",
+    "content": ""
+  },
+  {
+    "key": "language_10049966",
+    "content": ""
+  },
+  {
+    "key": "language_10049967",
+    "content": ""
+  },
+  {
+    "key": "language_10049968",
+    "content": ""
+  },
+  {
+    "key": "language_10049969",
+    "content": ""
+  },
+  {
+    "key": "language_10049970",
+    "content": ""
+  },
+  {
+    "key": "language_10049971",
+    "content": ""
+  },
+  {
+    "key": "language_10049972",
+    "content": "Forged in Glory"
+  },
+  {
+    "key": "language_10049973",
+    "content": "At Full Draw"
+  },
+  {
+    "key": "language_10049974",
+    "content": "The Thirteenth Labor"
+  },
+  {
+    "key": "language_10049975",
+    "content": "Victory Incarnate"
+  },
+  {
+    "key": "language_10049976",
+    "content": "Victory Incarnate II"
+  },
+  {
+    "key": "language_10049977",
+    "content": "Victory Incarnate III"
+  },
+  {
+    "key": "language_10049978",
+    "content": "Flame Undying"
+  },
+  {
+    "key": "language_10049979",
+    "content": "Euphoria 1"
+  },
+  {
+    "key": "language_10049980",
+    "content": "Euphoria 2"
+  },
+  {
+    "key": "language_10049981",
+    "content": ""
+  },
+  {
+    "key": "language_10049982",
+    "content": ""
+  },
+  {
+    "key": "language_10049983",
+    "content": "1-target attack. Deals 200% Mental DMG. Inflicts 2 stacks of [Tidal Tempo] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10049984",
+    "content": "1-target attack. Deals 300% Mental DMG. Inflicts 3 stacks of [Tidal Tempo] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10049985",
+    "content": "1-target attack. Deals 500% Mental DMG. Inflicts 5 stacks of [Tidal Tempo] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10049986",
+    "content": ""
+  },
+  {
+    "key": "language_10049987",
+    "content": "Mass heal. Recovers (the user's ATK x160%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049988",
+    "content": "Mass heal. Recovers (the user's ATK x200%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049989",
+    "content": "Mass heal. Recovers (the user's ATK x360%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049990",
+    "content": ""
+  },
+  {
+    "key": "language_10049991",
+    "content": "Self buff. Enters the [Zero-Proof Revelry] status for 3 rounds."
+  },
+  {
+    "key": "language_10049992",
+    "content": "After Narcissus heals any target, she additionally grants (HP healed x20%) [Ripple] value to the target. The maximum value of [Ripple] is equal to Narcissus's ATK when entering battle x150%.\nWhenever an ally with [Ripple] attacks with an Ultimate, their attack gains Critical Rate +20% and Critical DMG +60%."
+  },
+  {
+    "key": "language_10049993",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x20%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit).\nWhile Narcissus is in the [Zero-Proof Revelry] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle] and Moxie +1."
+  },
+  {
+    "key": "language_10049994",
+    "content": "When entering battle, Narcissus gains Moxie +4.\nWhile Narcissus is present, all allied Ultimates do not take up the allied Incantation Limit, all allies gain DMG Taken Reduction +30%, and all allies can reserve up to 5 excess Moxie (replenished at the end of the round if applicable)."
+  },
+  {
+    "key": "language_10049995",
+    "content": "Self buff. Enters the [Zero-Proof Revelry<id:1>] status for 4 rounds."
+  },
+  {
+    "key": "language_10049996",
+    "content": "Mass heal. Recovers (the user's ATK x160%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049997",
+    "content": "Mass heal. Recovers (the user's ATK x200%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049998",
+    "content": "Mass heal. Recovers (the user's ATK x360%) HP for all allies. This instance of healing grants an additional 20% [Ripple] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10049999",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x20%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit).\nWhile Narcissus is in the [Zero-Proof Revelry<id:1>] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle] and Moxie +1."
+  },
+  {
+    "key": "language_10050000",
+    "content": "When entering battle, Narcissus gains Moxie +5.\nWhile Narcissus is present, all allied Ultimates do not take up the allied Incantation Limit, all allies gain DMG Taken Reduction +30%, and all allies can reserve up to 5 excess Moxie (replenished at the end of the round if applicable)."
+  },
+  {
+    "key": "language_10050001",
+    "content": "After Narcissus heals any target, she additionally grants (HP healed x20%) [Ripple] value to the target. The maximum value of [Ripple] is equal to Narcissus's ATK when entering battle x150%.\nWhenever an ally with [Ripple] attacks with an Ultimate, their attack gains Critical Rate +30% and Critical DMG +80%."
+  },
+  {
+    "key": "language_10050002",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x30%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit).\nWhile Narcissus is in the [Zero-Proof Revelry] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle] and Moxie +1."
+  },
+  {
+    "key": "language_10050003",
+    "content": "After Narcissus heals any target, she additionally grants (HP healed x30%) [Ripple<id:1>] value to the target. The maximum value of [Ripple<id:1>] is equal to Narcissus's ATK when entering battle x200%.\nWhenever an ally with [Ripple<id:1>] attacks with an Ultimate, their attack gains Critical Rate +30% and Critical DMG +80%."
+  },
+  {
+    "key": "language_10050004",
+    "content": "Mass heal. Recovers (the user's ATK x160%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050005",
+    "content": "Mass heal. Recovers (the user's ATK x200%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050006",
+    "content": "Mass heal. Recovers (the user's ATK x360%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050007",
+    "content": "1-target attack. Deals 200% Mental DMG. Inflicts 2 stacks of [Tidal Tempo<id:1>] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10050008",
+    "content": "1-target attack. Deals 300% Mental DMG. Inflicts 3 stacks of [Tidal Tempo<id:1>] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10050009",
+    "content": "1-target attack. Deals 500% Mental DMG. Inflicts 5 stacks of [Tidal Tempo<id:1>] on the target for 2 rounds.\nWhen actively cast, inflicts 1 stack of [Passion Drain] on the target."
+  },
+  {
+    "key": "language_10050010",
+    "content": "Mass heal. Recovers (the user's ATK x250%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050011",
+    "content": "Mass heal. Recovers (the user's ATK x450%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:1>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050012",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x30%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit).\nWhile Narcissus is in the [Zero-Proof Revelry<id:1>] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle<id:1>] and Moxie +1."
+  },
+  {
+    "key": "language_10050013",
+    "content": "Self buff. Enters the [Zero-Proof Revelry<id:2>] status for 4 rounds."
+  },
+  {
+    "key": "language_10050014",
+    "content": "Mass heal. Recovers (the user's ATK x200%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:2>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050015",
+    "content": "Mass heal. Recovers (the user's ATK x250%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:2>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050016",
+    "content": "Mass heal. Recovers (the user's ATK x450%) HP for all allies. This instance of healing grants an additional 20% [Ripple<id:1>] value.\nIf in the [Zero-Proof Revelry<id:2>] status, dispels 1 type of [Neg Status] or [Stats Down] effect from all allies."
+  },
+  {
+    "key": "language_10050017",
+    "content": "After Narcissus heals any target, she additionally grants (HP healed x30%) [Ripple<id:1>] value to the target. The maximum value of [Ripple<id:1>] is equal to Narcissus's ATK when entering battle x200%.\nWhenever an ally with [Ripple<id:1>] attacks with an Ultimate, their attack gains Critical Rate +40% and Critical DMG +100%."
+  },
+  {
+    "key": "language_10050018",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x30%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit.)\nWhile Narcissus is in the [Zero-Proof Revelry<id:2>] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle<id:1>] and Moxie +1."
+  },
+  {
+    "key": "language_10050019",
+    "content": "When entering battle, if Ally #1 is a Mineral character, at the start of round 2 and every other round thereafter, generate 1 Precast - Star Energy I. At the start of round 3 and every other round thereafter, generate 1 Precast - Mineral Energy I."
+  },
+  {
+    "key": "language_10050020",
+    "content": "When entering battle, if Ally #1 is a [Spirit] character, all allies gain Max HP +5%, and at the start of the round, all allies lose (Current HP x10%) HP."
+  },
+  {
+    "key": "language_10050021",
+    "content": "Whenever an enemy is attacked by an Ultimate, gains 1 random effect from [Collection of Neg Status<id:116380010>] for 1 round (triggers up to 3 times per round)."
+  },
+  {
+    "key": "language_10050022",
+    "content": "When entering battle, if Ally #1 is a [Mineral] character, Ally #1 gains Ultimate Might and Incantation Might +10%."
+  },
+  {
+    "key": "language_10050023",
+    "content": "When an ally casts an attack incantation, grants 1 stack of [Individual Force] to the ally with the highest ATK; if the incantation is that ally's incantation 1, grants 1 additional stack of [Individual Force]."
+  },
+  {
+    "key": "language_10050024",
+    "content": "1-target attack. Deals 200% Mental DMG. Inflicts 2 stacks of [Hemolysis] on the target. When abilities have been strengthened, this attack gains DMG Multiplier +100%."
+  },
+  {
+    "key": "language_10050025",
+    "content": "Mass attack. Deals 150% Mental DMG to all enemies. Inflicts 1 stack of [Hemolysis] on the targets. When abilities have been strengthened, this attack gains DMG Multiplier +50%."
+  },
+  {
+    "key": "language_10050026",
+    "content": "Mass attack. Deals 200% Mental DMG to all enemies. For each other allied unit, gains 1 stack of [Blood Production]. Inflicts Reality DEF and Mental DEF -40% on self for 1 round. When abilities have been strengthened 2 times, DMG Multiplier +100%."
+  },
+  {
+    "key": "language_10050027",
+    "content": "At the start of the round, removes all [Crimson Protection] held and inflicts an equivalent number of [Poison] instances on all enemies for 2 rounds: at the end of the round, takes (the user's ATK x30%) Genesis DMG. Afterward, gains 3 stacks of [Crimson Protection]; when abilities have been strengthened 1/2 times, gains an additional 1/3 stacks of [Crimson Protection]. After being attacked, removes 1 stack of [Crimson Protection]."
+  },
+  {
+    "key": "language_10050028",
+    "content": "After casting an Ultimate, summons 2 Bloodthirsty Thralls Type II (up to 2). When abilities have been strengthened 2 times, summons more powerful Bloodthirsty Thralls Type II. At the start of the round, for each other allied unit, gains 1 stack of [Stabilize]."
+  },
+  {
+    "key": "language_10050029",
+    "content": "1-target attack. Deals 150% Mental DMG. Inflicts [Hemolysis] on the target and self."
+  },
+  {
+    "key": "language_10050030",
+    "content": "Mass attack. Deals 300% Mental DMG to all enemies. For each stack of [Hemolysis] held, inflicts 1 stack of [Hemolysis] on all enemies, then gets defeated."
+  },
+  {
+    "key": "language_10050031",
+    "content": "After being attacked, inflicts [Corrode] on the attacker for 2 rounds (triggers up to 2 times per round)."
+  },
+  {
+    "key": "language_10050032",
+    "content": "When defeated, removes 1 stack of [Hemolysis] and all [Corrode] from all enemies and grants Observation Point +1 to Insatiable Bloodsucker Type II."
+  },
+  {
+    "key": "language_10050033",
+    "content": ""
+  },
+  {
+    "key": "language_10050034",
+    "content": ""
+  },
+  {
+    "key": "language_10050035",
+    "content": ""
+  },
+  {
+    "key": "language_10050036",
+    "content": ""
+  },
+  {
+    "key": "language_10050037",
+    "content": ""
+  },
+  {
+    "key": "language_10050038",
+    "content": ""
+  },
+  {
+    "key": "language_10050039",
+    "content": ""
+  },
+  {
+    "key": "language_10050040",
+    "content": ""
+  },
+  {
+    "key": "language_10050041",
+    "content": ""
+  },
+  {
+    "key": "language_10050042",
+    "content": ""
+  },
+  {
+    "key": "language_10050043",
+    "content": ""
+  },
+  {
+    "key": "language_10050044",
+    "content": ""
+  },
+  {
+    "key": "language_10050045",
+    "content": ""
+  },
+  {
+    "key": "language_10050046",
+    "content": ""
+  },
+  {
+    "key": "language_10050047",
+    "content": ""
+  },
+  {
+    "key": "language_10050048",
+    "content": ""
+  },
+  {
+    "key": "language_10050049",
+    "content": ""
+  },
+  {
+    "key": "language_10050050",
+    "content": "For each Moxie consumed by allies, Moldir gains 1 stack of [Readiness<id:0>] for 3 rounds.\nAt the start of the round:\nIf Moldir has at least 10 stacks of [Readiness<id:0>], grants [Assertiveness<id:0>] to all allies for 1 round.\nIf Moldir has at least 20 stacks of [Readiness<id:0>], grants [Tactical Coordination<id:0>] to all allies for 1 round: for each stack of [Readiness<id:0>], Ultimate DMG Dealt +2%.\nIf Moldir has at least 30 stacks of [Readiness<id:0>], grants [Armament Enhancement<id:0>] to all allies for 1 round."
+  },
+  {
+    "key": "language_10050051",
+    "content": "For each Moxie consumed by allies, Moldir gains 1 stack of [Readiness<id:0>] for 3 rounds.\nAt the start of the round:\nIf Moldir has at least 10 stacks of [Readiness<id:0>], grants [Assertiveness<id:0>] to all allies for 1 round.\nIf Moldir has at least 20 stacks of [Readiness<id:0>], grants [Tactical Coordination<id:2>] to all allies for 1 round: for each stack of [Readiness<id:0>], Ultimate DMG Dealt +2.5%.\nIf Moldir has at least 30 stacks of [Readiness<id:0>], grants [Armament Enhancement<id:2>] to all allies for 1 round."
+  },
+  {
+    "key": "language_10050052",
+    "content": "For each Moxie consumed by allies, Moldir gains 1 stack of [Readiness<id:0>] for 3 rounds.\nAt the start of the round:\nIf Moldir has at least 10 stacks of [Readiness<id:0>], grants [Assertiveness<id:0>] to all allies for 1 round.\nIf Moldir has at least 20 stacks of [Readiness<id:0>], grants [Tactical Coordination<id:02>] to all allies for 1 round: for each stack of [Readiness<id:0>], Ultimate DMG Dealt +2.4%.\nIf Moldir has at least 30 stacks of [Readiness<id:0>], grants [Armament Enhancement<id:02>] to all allies for 1 round."
+  },
+  {
+    "key": "language_10050053",
+    "content": "For each Moxie consumed by allies, Moldir gains 1 stack of [Readiness<id:0>] for 3 rounds.\nAt the start of the round:\nIf Moldir has at least 10 stacks of [Readiness<id:0>], grants [Assertiveness<id:0>] to all allies for 1 round.\nIf Moldir has at least 20 stacks of [Readiness<id:0>], grants [Tactical Coordination<id:22>] to all allies for 1 round: for each stack of [Readiness<id:0>], Ultimate DMG Dealt +3%.\nIf Moldir has at least 30 stacks of [Readiness<id:0>], grants [Armament Enhancement<id:22>] to all allies for 1 round."
+  },
+  {
+    "key": "language_10050054",
+    "content": "1-target attack. Deals 100% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 100% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 1 round."
+  },
+  {
+    "key": "language_10050055",
+    "content": "1-target attack. Deals 150% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 150% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 1 round."
+  },
+  {
+    "key": "language_10050056",
+    "content": "1-target attack. Deals 250% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 250% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 1 round."
+  },
+  {
+    "key": "language_10050057",
+    "content": "1-target attack. Deals 150% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 150% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 2 rounds."
+  },
+  {
+    "key": "language_10050058",
+    "content": "1-target attack. Deals 225% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 225% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 2 rounds."
+  },
+  {
+    "key": "language_10050059",
+    "content": "1-target attack. Deals 375% Reality DMG. Before attacking, if in the [Continuous Action I] status, deals an additional 375% Reality DMG. After attacking, inflicts 2 stacks of [Passion Drain] on the target. Gains [Continuous Action I] for 2 rounds."
+  },
+  {
+    "key": "language_10050060",
+    "content": "Mass attack. Deals 1400% Reality DMG to all enemies. Grants 6 stacks of [Ceremonious: Critical DMG] to all allies.\nFor every 4 stacks of [Readiness<id:0>], grants 1 additional stack of [Ceremonious: Critical DMG] to all allies.\nWhen cast as a riposte, gains [Doctrine<id:0>] for 2 rounds."
+  },
+  {
+    "key": "language_10050061",
+    "content": "Mass attack. Deals 1600% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nFor every 4 stacks of [Readiness<id:0>], grants 1 additional stack of [Ceremonious: Critical DMG] to all allies.\nWhen cast as a riposte, gains [Doctrine<id:0>] for 2 rounds."
+  },
+  {
+    "key": "language_10050062",
+    "content": "Mass attack. Deals 2200% Reality DMG to all enemies. Grants 8 stacks of [Ceremonious: Critical DMG] to all allies.\nFor every 4 stacks of [Readiness<id:0>], grants 1 additional stack of [Ceremonious: Critical DMG] to all allies.\nWhen cast as a riposte, gains [Doctrine<id:5>] for 2 rounds."
+  },
+  {
+    "key": "language_10050063",
+    "content": "Self counter. Gains 2 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:013>] instead."
+  },
+  {
+    "key": "language_10050064",
+    "content": "Self counter. Gains 3 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:023>] instead."
+  },
+  {
+    "key": "language_10050065",
+    "content": "Self counter. Gains 5 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:033>] instead."
+  },
+  {
+    "key": "language_10050066",
+    "content": "Self counter. Gains 2 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:113>] instead."
+  },
+  {
+    "key": "language_10050067",
+    "content": "Self counter. Gains 3 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:123>] instead."
+  },
+  {
+    "key": "language_10050068",
+    "content": "Self counter. Gains 5 stacks of [Readiness<id:0>]. If in the [Assertiveness<id:0>] status, gains [Total Onslaught<id:0>] for 1 round; otherwise, gains [Lightning Trigger<id:133>] instead."
+  },
+  {
+    "key": "language_10050069",
+    "content": "Self counter. Gains 2 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:014>] for 2 rounds."
+  },
+  {
+    "key": "language_10050070",
+    "content": "Self counter. Gains 3 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:024>] for 2 rounds."
+  },
+  {
+    "key": "language_10050071",
+    "content": "Self counter. Gains 5 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:034>] for 2 rounds."
+  },
+  {
+    "key": "language_10050072",
+    "content": "Self counter. Gains 2 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:114>] for 2 rounds."
+  },
+  {
+    "key": "language_10050073",
+    "content": "Self counter. Gains 3 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:124>] for 2 rounds."
+  },
+  {
+    "key": "language_10050074",
+    "content": "Self counter. Gains 5 stacks of [Readiness<id:0>]. Gains [Lightning Trigger<id:134>] for 2 rounds."
+  },
+  {
+    "key": "language_10050075",
+    "content": ""
+  },
+  {
+    "key": "language_10050076",
+    "content": "At the start of the round, all allies gain Harmonization +20. All allies gain Ultimate Critical Rate +40%."
+  },
+  {
+    "key": "language_10050077",
+    "content": "After an ally casts an Ultimate, gains Moxie +1. All allies gain Reality DMG Dealt +20%."
+  },
+  {
+    "key": "language_10050078",
+    "content": "In Lucid Domain, all allies gain Conduit Might +50%."
+  },
+  {
+    "key": "language_10050079",
+    "content": "Whenever an ally casts an Ultimate, Lucidness +20%."
+  },
+  {
+    "key": "language_10050080",
+    "content": "In Lucid Domain, all allies gain Moxie +2 at the start of the round."
+  },
+  {
+    "key": "language_10050081",
+    "content": "Allied DMG Bonus +8%."
+  },
+  {
+    "key": "language_10050082",
+    "content": "Allied DMG Bonus +16%."
+  },
+  {
+    "key": "language_10050083",
+    "content": "Allied DMG Bonus +32%."
+  },
+  {
+    "key": "language_10050084",
+    "content": "For each type of [Neg Status] on an enemy target, allied attacks gain DMG Bonus +6% against that target (up to 18%). After an ally performs an extra action, Lingering Glow +2."
+  },
+  {
+    "key": "language_10050085",
+    "content": "For each type of [Neg Status] on an enemy target, allied attacks gain DMG Bonus +12% against that target (up to 36%). After an ally performs an extra action, Lingering Glow +3."
+  },
+  {
+    "key": "language_10050086",
+    "content": "For each type of [Neg Status] on an enemy target, allied attacks gain DMG Bonus +20% against that target (up to 60%). After an ally performs an extra action, Lingering Glow +5."
+  },
+  {
+    "key": "language_10050087",
+    "content": "Allies gain DMG Bonus and DMG Taken Reduction +2% for every 10% Missing HP. Whenever an ally attacks, consumes (Current HP x4%) HP from all allies; at the end of the round, recovers (Max HP x10%) HP for all allies."
+  },
+  {
+    "key": "language_10050088",
+    "content": "Allies gain DMG Bonus and DMG Taken Reduction +3% for every 10% Missing HP. Whenever an ally attacks, consumes (Current HP x6%) HP from all allies; at the end of the round, recovers (Max HP x15%) HP for all allies."
+  },
+  {
+    "key": "language_10050089",
+    "content": "Allies gain DMG Bonus and DMG Taken Reduction +5% for every 10% Missing HP. Whenever an ally attacks, consumes (Current HP x10%) HP from all allies; at the end of the round, recovers (Max HP x25%) HP for all allies."
+  },
+  {
+    "key": "language_10050090",
+    "content": "Whenever an ally creates an array, Critical Rate and Critical DMG +12% for 2 rounds. While under Pulsing Field Lv.1/2/3, all allies gain DMG Bonus +6%/12%/18%."
+  },
+  {
+    "key": "language_10050091",
+    "content": "Whenever an ally creates an array, Critical Rate and Critical DMG +18% for 2 rounds. While under Pulsing Field Lv.1/2/3, all allies gain DMG Bonus +9%/18%/27%."
+  },
+  {
+    "key": "language_10050092",
+    "content": "Whenever an ally creates an array, Critical Rate and Critical DMG +30% for 2 rounds. While under Pulsing Field Lv.1/2/3, all allies gain DMG Bonus +15%/30%/45%."
+  },
+  {
+    "key": "language_10050093",
+    "content": "Allies gain Incantation Might +16% when they have a Pos Status effect."
+  },
+  {
+    "key": "language_10050094",
+    "content": "Allies gain Incantation Might +24% when they have a Pos Status effect."
+  },
+  {
+    "key": "language_10050095",
+    "content": "Allies gain Incantation Might +40% when they have a Pos Status effect."
+  },
+  {
+    "key": "language_10050096",
+    "content": "Allied Impromptu Incantation DMG Bonus +16%."
+  },
+  {
+    "key": "language_10050097",
+    "content": "Allied Impromptu Incantation DMG Bonus +24%."
+  },
+  {
+    "key": "language_10050098",
+    "content": "Allied Impromptu Incantation DMG Bonus +40%."
+  },
+  {
+    "key": "language_10050099",
+    "content": "Allied Ultimates inflict 2 stacks of [Burn] on all enemies. For each stack of [Burn] on an enemy, they gain DMG Taken Reduction -1% (up to -20%)."
+  },
+  {
+    "key": "language_10050100",
+    "content": "Allied Ultimates inflict 3 stacks of [Burn] on all enemies. For each stack of [Burn] on an enemy, they gain DMG Taken Reduction -1.5% (up to -30%)."
+  },
+  {
+    "key": "language_10050101",
+    "content": "Allied Ultimates inflict 4 stacks of [Burn] on all enemies. For each stack of [Burn] on an enemy, they gain DMG Taken Reduction -2% (up to -40%)."
+  },
+  {
+    "key": "language_10050102",
+    "content": "For each type of [Neg Status] on an enemy, their Critical Resist Rate and Critical DEF -4% (up to -16%). Whenever an ally inflicts a [Neg Status] effect, all allies gain Poison DMG +1% permanently (up to 12%)."
+  },
+  {
+    "key": "language_10050103",
+    "content": "For each type of [Neg Status] on an enemy, their Critical Resist Rate and Critical DEF -6% (up to -24%). Whenever an ally inflicts a [Neg Status] effect, all allies gain Poison DMG +1.5% permanently (up to 18%)."
+  },
+  {
+    "key": "language_10050104",
+    "content": "For each type of [Neg Status] on an enemy, their Critical Resist Rate and Critical DEF -10% (up to -40%). Whenever an ally inflicts a [Neg Status] effect, all allies gain Poison DMG +2.5% permanently (up to 30%)."
+  },
+  {
+    "key": "language_10050105",
+    "content": "Allies gain Ultimate Might +16% when they have a Pos Status effect. At the start of odd-numbered rounds, all allies gain Moxie +1."
+  },
+  {
+    "key": "language_10050106",
+    "content": "Allies gain Ultimate Might +24% when they have a Pos Status effect. At the start of odd-numbered rounds, all allies gain Moxie +2."
+  },
+  {
+    "key": "language_10050107",
+    "content": "Allies gain Ultimate Might +40% when they have a Pos Status effect. At the start of odd-numbered rounds, all allies gain Moxie +3."
+  },
+  {
+    "key": "language_10050108",
+    "content": "At the start of the round, each ally gains rank +1 for a random incantation. When casting a rank 2/3 incantation, all allies gain DMG Bonus +1% permanently (up to 18%)."
+  },
+  {
+    "key": "language_10050109",
+    "content": "At the start of the round, each ally gains rank +1 for a random incantation. When casting a rank 2/3 incantation, all allies gain DMG Bonus +2% permanently (up to 36%)."
+  },
+  {
+    "key": "language_10050110",
+    "content": "At the start of the round, each ally gains rank +1 for 2 random incantations. When casting a rank 2/3 incantation, all allies gain DMG Bonus +3% permanently (up to 54%)."
+  },
+  {
+    "key": "language_10050111",
+    "content": "At the start of odd-numbered rounds, all allies gain Harmonization +24. For each Energy consumed, all allies gain Conduit Might +1% permanently (up to 16%)."
+  },
+  {
+    "key": "language_10050112",
+    "content": "At the start of odd-numbered rounds, all allies gain Harmonization +36. For each Energy consumed, all allies gain Conduit Might +1.5% permanently (up to 24%)."
+  },
+  {
+    "key": "language_10050113",
+    "content": "At the start of odd-numbered rounds, all allies gain Harmonization +48. For each Energy consumed, all allies gain Conduit Might +2% permanently (up to 32%)."
+  },
+  {
+    "key": "language_10050114",
+    "content": "Allied Extra Action DMG Bonus +16%. After an ally performs an extra action attack, inflicts 1 stack of [Confusion] on the target for 1 round."
+  },
+  {
+    "key": "language_10050115",
+    "content": "Allied Extra Action DMG Bonus +30%. After an ally performs an extra action attack, inflicts 1 stack of [Confusion] on the target for 1 round."
+  },
+  {
+    "key": "language_10050116",
+    "content": "Allied Extra Action DMG Bonus +45%. After an ally performs an extra action attack, inflicts 2 stacks of [Confusion] on the target for 1 round."
+  },
+  {
+    "key": "language_10050117",
+    "content": "Whenever an ally is attacked, all allies gain DMG Bonus +1% and DMG Taken Reduction +0.5% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050118",
+    "content": "Whenever an ally is attacked, all allies gain DMG Bonus +2% and DMG Taken Reduction +1% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050119",
+    "content": "Whenever an ally is attacked, all allies gain DMG Bonus +3% and DMG Taken Reduction +1.5% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050120",
+    "content": "Whenever an ally's attack crits, the attack gains Penetration Rate +15%."
+  },
+  {
+    "key": "language_10050121",
+    "content": "Whenever an ally's attack crits, the attack gains Penetration Rate +25%."
+  },
+  {
+    "key": "language_10050122",
+    "content": "Allied ATK +6%."
+  },
+  {
+    "key": "language_10050123",
+    "content": "Allied ATK +12%."
+  },
+  {
+    "key": "language_10050124",
+    "content": "Allied ATK +18%."
+  },
+  {
+    "key": "language_10050125",
+    "content": "Allied Max HP +6%."
+  },
+  {
+    "key": "language_10050126",
+    "content": "Allied Max HP +12%."
+  },
+  {
+    "key": "language_10050127",
+    "content": "Allied Max HP +18%."
+  },
+  {
+    "key": "language_10050128",
+    "content": "While under an array, allied DMG Bonus +15%."
+  },
+  {
+    "key": "language_10050129",
+    "content": "While under an array, allied DMG Bonus +30%."
+  },
+  {
+    "key": "language_10050130",
+    "content": "While under an array, allied DMG Bonus +45%."
+  },
+  {
+    "key": "language_10050131",
+    "content": "At the start of every 3 rounds, dispels all [Stats Down], [Neg Status], and [Control] effects from all allies."
+  },
+  {
+    "key": "language_10050132",
+    "content": "At the start of every 2 rounds, dispels all [Stats Down], [Neg Status], and [Control] effects from all allies."
+  },
+  {
+    "key": "language_10050133",
+    "content": "At the start of each round, dispels all [Stats Down], [Neg Status], and [Control] effects from all allies."
+  },
+  {
+    "key": "language_10050134",
+    "content": "Whenever an ally consumes Eureka, all allies gain Critical Rate and Critical DMG +0.5% (stackable up to 20 times)."
+  },
+  {
+    "key": "language_10050135",
+    "content": "Whenever an ally consumes Eureka, all allies gain Critical Rate and Critical DMG +1% (stackable up to 20 times)."
+  },
+  {
+    "key": "language_10050136",
+    "content": "Whenever an ally consumes Eureka, all allies gain Critical Rate and Critical DMG +1.5% (stackable up to 20 times)."
+  },
+  {
+    "key": "language_10050137",
+    "content": "After an ally casts a [Channel], [Counter], or [Buff] incantation, inflicts 2 stacks of [Vulnerability] on all enemies (triggers up to 1 time per character per round)."
+  },
+  {
+    "key": "language_10050138",
+    "content": "After an ally casts a [Channel], [Counter], or [Buff] incantation, inflicts 2 stacks of [Vulnerability] and [Weakness] on all enemies (triggers up to 1 time per character per round)."
+  },
+  {
+    "key": "language_10050139",
+    "content": "Allied Healing Done +10%. Whenever an ally is healed, the ally gains DMG Bonus +8% for 1 round."
+  },
+  {
+    "key": "language_10050140",
+    "content": "Allied Healing Done +20%. Whenever an ally is healed, the ally gains DMG Bonus +16% for 1 round."
+  },
+  {
+    "key": "language_10050141",
+    "content": "Allied Healing Done +30%. Whenever an ally is healed, the ally gains DMG Bonus +24% for 1 round."
+  },
+  {
+    "key": "language_10050142",
+    "content": "After being healed, DMG Bonus +8% for 1 round."
+  },
+  {
+    "key": "language_10050143",
+    "content": "After being healed, DMG Bonus +16% for 1 round."
+  },
+  {
+    "key": "language_10050144",
+    "content": "After being healed, DMG Bonus +24% for 1 round."
+  },
+  {
+    "key": "language_10050145",
+    "content": "When allies are holding a Shield or [Bastion], DMG Bonus and DMG Taken Reduction +8%."
+  },
+  {
+    "key": "language_10050146",
+    "content": "When allies are holding a Shield or [Bastion], DMG Bonus and DMG Taken Reduction +16%."
+  },
+  {
+    "key": "language_10050147",
+    "content": "When allies are holding a Shield or [Bastion], DMG Bonus and DMG Taken Reduction +24%."
+  },
+  {
+    "key": "language_10050148",
+    "content": "At the start of odd-numbered rounds, all allies gain 2 stacks of [Incantation Bullet] and [Ritual Bullet]."
+  },
+  {
+    "key": "language_10050149",
+    "content": "At the start of each round, all allies gain 2 stacks of [Incantation Bullet] and [Ritual Bullet]."
+  },
+  {
+    "key": "language_10050150",
+    "content": "Whenever an enemy is inflicted with a [Control] or [Neg Status] effect, all allies gain Critical Rate and Critical DMG +1% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050151",
+    "content": "Whenever an enemy is inflicted with a [Control] or [Neg Status] effect, all allies gain Critical Rate and Critical DMG +2% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050152",
+    "content": "Whenever an enemy is inflicted with a [Control] or [Neg Status] effect, all allies gain Critical Rate and Critical DMG +3% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050153",
+    "content": "After an ally attacks, inflicts [Gash] on the target for 1 round."
+  },
+  {
+    "key": "language_10050154",
+    "content": "After an ally attacks, inflicts [Gash] on the target for 2 rounds."
+  },
+  {
+    "key": "language_10050155",
+    "content": "At the start of every 3 rounds, dispels all [Stats Up] and [Pos Status] effects from all enemies."
+  },
+  {
+    "key": "language_10050156",
+    "content": "At the start of every 2 rounds, dispels all [Stats Up] and [Pos Status] effects from all enemies."
+  },
+  {
+    "key": "language_10050157",
+    "content": "At the start of each round, dispels all [Stats Up] and [Pos Status] effects from all enemies."
+  },
+  {
+    "key": "language_10050158",
+    "content": "Any single instance of DMG taken will not exceed 60 HP segments. After losing 30/60/120 HP segments, gains Genesis DMG Taken -30%/60%/96%, Final DMG Reduction +20%/40%/60%, and Final DMG Bonus +0%/40%/60%. For every additional 80 HP segments lost, gains Final DMG Reduction +5% and Final DMG Bonus +10% (up to 7 times). Upon losing 40/100 HP segments, abilities are strengthened 1/2 times."
+  },
+  {
+    "key": "language_10050159",
+    "content": "When attacking, DMG Bonus +20% for each stack of [Scorch] on the enemy.\nWhen defeated, enters phase 2."
+  },
+  {
+    "key": "language_10050160",
+    "content": "When attacking, DMG Bonus +20% for each stack of [Scorch] on the enemy."
+  },
+  {
+    "key": "language_10050161",
+    "content": "1-target attack. Deals 250% Mental DMG. Inflicts 2 stacks of [Scorch]."
+  },
+  {
+    "key": "language_10050162",
+    "content": "1-target attack. Deals 350% Mental DMG. Inflicts 2 stacks of [Scorch]."
+  },
+  {
+    "key": "language_10050163",
+    "content": "Mass attack. Deals 200% Mental DMG to all enemies. Inflicts 2 stacks of [Scorch]."
+  },
+  {
+    "key": "language_10050164",
+    "content": "Mass attack. Deals 300% Mental DMG to all enemies. Inflicts 2 stacks of [Scorch]."
+  },
+  {
+    "key": "language_10050165",
+    "content": "When dying, enters phase 2 - Normal."
+  },
+  {
+    "key": "language_10050166",
+    "content": "When dying, enters phase 2 - Exploration."
+  },
+  {
+    "key": "language_10050167",
+    "content": "When dying, enters phase 2 - Hard."
+  },
+  {
+    "key": "language_10050168",
+    "content": "When dying, enters phase 2 - Arduous."
+  },
+  {
+    "key": "language_10050169",
+    "content": "When dying, enters phase 2 - Balanced."
+  },
+  {
+    "key": "language_10050170",
+    "content": "When attacking, DMG Bonus +20% for each stack of [Scorch] on the enemy.\nWhen entering battle, gains Moxie +2."
+  },
+  {
+    "key": "language_10050171",
+    "content": "1-target attack. Deals 250% Mental DMG. Inflicts 4 stacks of [Scorch] and [Typhon's Gaze] for 2 rounds. Gains Moxie +1."
+  },
+  {
+    "key": "language_10050172",
+    "content": "1-target attack. Deals 350% Mental DMG. Inflicts 4 stacks of [Scorch] and [Typhon's Gaze] for 2 rounds. Gains Moxie +1."
+  },
+  {
+    "key": "language_10050173",
+    "content": "Mass attack. Deals 200% Mental DMG to all enemies. Inflicts 4 stacks of [Scorch]. This attack gains DMG Dealt +50% against targets afflicted with [Typhon's Gaze]."
+  },
+  {
+    "key": "language_10050174",
+    "content": "Mass attack. Deals 300% Mental DMG to all enemies. Inflicts 4 stacks of [Scorch]. This attack gains DMG Dealt +50% against targets afflicted with [Typhon's Gaze]."
+  },
+  {
+    "key": "language_10050175",
+    "content": "Channels for 1 round. Gains a Shield with (Max HP x15%) HP for 2 rounds. At the end of the duration, deals (ATK x400%) Mental DMG to all enemies and inflicts [Scalded] on targets afflicted with [Scorch]."
+  },
+  {
+    "key": "language_10050176",
+    "content": "Mass attack. Deals 400% Mental DMG to all enemies. Inflicts [Scalded] on targets afflicted with [Scorch]."
+  },
+  {
+    "key": "language_10050177",
+    "content": "Switches between the [High Tide] and [Low Tide] statuses each round."
+  },
+  {
+    "key": "language_10050178",
+    "content": "1-target attack. Deals 250% Reality DMG. Gains [Taunt] for 2 rounds."
+  },
+  {
+    "key": "language_10050179",
+    "content": "1-target attack. Deals 350% Reality DMG. Gains [Taunt] for 2 rounds."
+  },
+  {
+    "key": "language_10050180",
+    "content": "Mass buff. Grants [Cure] to all allies for 2 rounds: at the start of the round, recovers (the user's ATK x60%) HP."
+  },
+  {
+    "key": "language_10050181",
+    "content": "Mass buff. Grants [Cure] to all allies for 2 rounds: at the start of the round, recovers (the user's ATK x80%) HP."
+  },
+  {
+    "key": "language_10050182",
+    "content": "1-target heal. Recovers (the user's Max HP x25%) HP for the ally with the lowest HP percentage and grants 1 stack of [Sturdiness]. While in the [Low Tide] status, gains Moxie +2."
+  },
+  {
+    "key": "language_10050183",
+    "content": "1-target attack. Deals 250% Reality DMG. Prioritizes the leftmost target."
+  },
+  {
+    "key": "language_10050184",
+    "content": "1-target attack. Deals 350% Reality DMG. Prioritizes the leftmost target."
+  },
+  {
+    "key": "language_10050185",
+    "content": "Mass attack. Deals 200% Reality DMG to all enemies. Dispels 1 type of [Pos Status] from the targets."
+  },
+  {
+    "key": "language_10050186",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Dispels 1 type of [Pos Status] from the targets."
+  },
+  {
+    "key": "language_10050187",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Shifts a random target 2 positions forward. While in the [High Tide] status, inflicts [Disarm] for 1 round."
+  },
+  {
+    "key": "language_10050188",
+    "content": "1-target attack. Deals 250% Reality DMG."
+  },
+  {
+    "key": "language_10050189",
+    "content": "1-target attack. Deals 350% Reality DMG."
+  },
+  {
+    "key": "language_10050190",
+    "content": "Mass attack. Deals 200% Reality DMG to all enemies. After attacking, inflicts [Poison] on all enemies for 2 rounds."
+  },
+  {
+    "key": "language_10050191",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. After attacking, inflicts [Poison] on all enemies for 2 rounds."
+  },
+  {
+    "key": "language_10050192",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. While in the [High Tide] status, inflicts [Silence] for 1 round."
+  },
+  {
+    "key": "language_10050193",
+    "content": "1-target attack. Deals 250% Reality DMG. If the target has more than 50% HP, deals an additional 60% Reality DMG."
+  },
+  {
+    "key": "language_10050194",
+    "content": "1-target attack. Deals 350% Reality DMG. If the target has more than 50% HP, deals an additional 60% Reality DMG."
+  },
+  {
+    "key": "language_10050195",
+    "content": "Mass attack. Deals 200% Reality DMG to all enemies. Shifts a random target 2 positions backward."
+  },
+  {
+    "key": "language_10050196",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Shifts a random target 2 positions backward."
+  },
+  {
+    "key": "language_10050197",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Deals an additional 100% Reality DMG to targets below 50% HP. While in the [High Tide] status, inflicts [Bleed] for 2 rounds. While in the [Low Tide] status, gains Moxie +2."
+  },
+  {
+    "key": "language_10050198",
+    "content": "Whenever an ally retreats, gains Moxie +1 and Critical Rate and Critical DMG +15% for 1 round."
+  },
+  {
+    "key": "language_10050199",
+    "content": "1-target attack. Deals 250% Reality DMG. Inflicts 1 stack of [Paralyze] (converts to Daze at 2 stacks)."
+  },
+  {
+    "key": "language_10050200",
+    "content": "1-target attack. Deals 350% Reality DMG. Inflicts 1 stack of [Paralyze] (converts to Daze at 2 stacks)."
+  },
+  {
+    "key": "language_10050201",
+    "content": "Mass buff. Grants DMG Taken Reduction +30% to all allies for 2 rounds. Dispels 1 type of [Neg Status] from all allies."
+  },
+  {
+    "key": "language_10050202",
+    "content": "Mass buff. Grants DMG Taken Reduction +30% to all allies for 2 rounds. Dispels 2 type of [Neg Status] from all allies."
+  },
+  {
+    "key": "language_10050203",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Inflicts 2 stacks of [Scorch]."
+  },
+  {
+    "key": "language_10050204",
+    "content": "When attacking while below 50% HP, Leech Rate +30%."
+  },
+  {
+    "key": "language_10050205",
+    "content": "1-target attack. Deals 250% Reality DMG. This attack gains Leech Rate +20%."
+  },
+  {
+    "key": "language_10050206",
+    "content": "1-target attack. Deals 350% Reality DMG. This attack gains Leech Rate +20%."
+  },
+  {
+    "key": "language_10050207",
+    "content": "1-target attack. Deals 250% Reality DMG. After attacking, inflicts [Poison] on the target for 2 rounds."
+  },
+  {
+    "key": "language_10050208",
+    "content": "1-target attack. Deals 350% Reality DMG. After attacking, inflicts [Poison] on the target for 2 rounds."
+  },
+  {
+    "key": "language_10050209",
+    "content": "Mass attack. Deals 300% Reality DMG to all enemies. Deals an additional 100% Reality DMG to targets afflicted with [Poison]."
+  },
+  {
+    "key": "language_10050210",
+    "content": "Critical Rate and Critical DMG +20% for 3 rounds."
+  },
+  {
+    "key": "language_10050211",
+    "content": "When attacked by an enemy afflicted with a [Stats Down], [Neg Status], or [Control] effect, DMG Taken -25%."
+  },
+  {
+    "key": "language_10050212",
+    "content": "DMG Taken Reduction +20% for 3 rounds."
+  },
+  {
+    "key": "language_10050213",
+    "content": ""
+  },
+  {
+    "key": "language_10050214",
+    "content": ""
+  },
+  {
+    "key": "language_10050215",
+    "content": ""
+  },
+  {
+    "key": "language_10050216",
+    "content": ""
+  },
+  {
+    "key": "language_10050217",
+    "content": ""
+  },
+  {
+    "key": "language_10050218",
+    "content": ""
+  },
+  {
+    "key": "language_10050219",
+    "content": ""
+  },
+  {
+    "key": "language_10050220",
+    "content": "[Interval]\n1-target attack. Deals 500% Reality DMG. While in [Blazing Glory<id:1>], this attack deals an additional 500% Reality DMG and grants Mineral Energy +2."
+  },
+  {
+    "key": "language_10050221",
+    "content": "[Interval]\n1-target attack. Deals 500% Reality DMG. While in [Blazing Glory<id:2>], this attack deals an additional 500% Reality DMG and grants Mineral Energy +2."
+  },
+  {
+    "key": "language_10050222",
+    "content": "[Interval]\n1-target attack. Deals 800% Reality DMG. While in [Blazing Glory<id:2>], this attack deals an additional 500% Reality DMG and grants Mineral Energy +3."
+  },
+  {
+    "key": "language_10050223",
+    "content": "[Interval]\nMass attack. Deals 350% Reality DMG to all enemies. After attacking, inflicts [Seared<id:1>] on the targets for 4 rounds."
+  },
+  {
+    "key": "language_10050224",
+    "content": "[Interval]\nMass attack. Deals 350% Reality DMG to all enemies. After attacking, inflicts [Seared<id:2>] on the targets for 4 rounds."
+  },
+  {
+    "key": "language_10050225",
+    "content": "[Interval]\nMass attack. Deals 350% Reality DMG to all enemies. After attacking, inflicts [Seared<id:3>] on the targets for 4 rounds."
+  },
+  {
+    "key": "language_10050226",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 800% Reality DMG to all enemies, plus ([Absolute Prowess<id:1>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:1>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:1>] is not in the Spelldock, generates 1 [Flame Undying<id:1>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:1>] points."
+  },
+  {
+    "key": "language_10050227",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 800% Reality DMG to all enemies, plus ([Absolute Prowess<id:2>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:2>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:2>] is not in the Spelldock, generates 1 [Flame Undying<id:2>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:2>] points."
+  },
+  {
+    "key": "language_10050228",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 800% Reality DMG to all enemies, plus ([Absolute Prowess<id:3>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:3>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:2>] is not in the Spelldock, generates 1 [Flame Undying<id:2>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:3>] points."
+  },
+  {
+    "key": "language_10050229",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 1200% Reality DMG to all enemies, plus ([Absolute Prowess<id:4>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:4>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:2>] is not in the Spelldock, generates 1 [Flame Undying<id:2>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:4>] points."
+  },
+  {
+    "key": "language_10050230",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 1200% Reality DMG to all enemies, plus ([Absolute Prowess<id:5>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:5>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:3>] is not in the Spelldock, generates 1 [Flame Undying<id:3>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:5>] points."
+  },
+  {
+    "key": "language_10050231",
+    "content": "Does not gain basic incantations or Ultimates. Casts incantations by activating a [Conduit] with Energy instead. Replaces Moxie with Harmonization.\nWhen entering battle, generates 1 [Flame Undying<id:1>] in the Spelldock and gains [Absolute Prowess<id:1>]."
+  },
+  {
+    "key": "language_10050232",
+    "content": "Does not gain basic incantations or Ultimates. Casts incantations by activating a [Conduit] with Energy instead. Replaces Moxie with Harmonization.\nWhen entering battle, generates 1 [Flame Undying<id:2>] in the Spelldock and gains [Absolute Prowess<id:2>]."
+  },
+  {
+    "key": "language_10050233",
+    "content": "Does not gain basic incantations or Ultimates. Casts incantations by activating a [Conduit] with Energy instead. Replaces Moxie with Harmonization.\nWhen entering battle, generates 1 [Flame Undying<id:2>] in the Spelldock and gains [Absolute Prowess<id:3>]."
+  },
+  {
+    "key": "language_10050234",
+    "content": "Does not gain basic incantations or Ultimates. Casts incantations by activating a [Conduit] with Energy instead. Replaces Moxie with Harmonization.\nWhen entering battle, generates 1 [Flame Undying<id:2>] in the Spelldock and gains [Absolute Prowess<id:4>]."
+  },
+  {
+    "key": "language_10050235",
+    "content": "Does not gain basic incantations or Ultimates. Casts incantations by activating a [Conduit] with Energy instead. Replaces Moxie with Harmonization.\nWhen entering battle, generates 1 [Flame Undying<id:3>] in the Spelldock and gains [Absolute Prowess<id:5>]."
+  },
+  {
+    "key": "language_10050236",
+    "content": "Whenever [Flame Undying<id:1>] smelts Energy, gains [Blazing Glory<id:1>] for 3 rounds.\nThe [Flame Undying<id:1>] generated when entering battle starts with 2 stored Energy."
+  },
+  {
+    "key": "language_10050237",
+    "content": "Whenever [Flame Undying<id:2>] smelts Energy, gains [Blazing Glory<id:1>] for 3 rounds.\nThe [Flame Undying<id:2>] generated when entering battle starts with 2 stored Energy."
+  },
+  {
+    "key": "language_10050238",
+    "content": "Whenever [Flame Undying<id:2>] smelts Energy, gains [Blazing Glory<id:2>] for 3 rounds.\nThe [Flame Undying<id:2>] generated when entering battle starts with 4 stored Energy."
+  },
+  {
+    "key": "language_10050239",
+    "content": "Whenever [Flame Undying<id:3>] smelts Energy, gains [Blazing Glory<id:2>] for 3 rounds.\nThe [Flame Undying<id:3>] generated when entering battle starts with 6 stored Energy."
+  },
+  {
+    "key": "language_10050240",
+    "content": "When entering battle, Hedone gains Harmonization +75.\nWhenever an ally activates a Conduit, for each Energy consumed by the Conduit, Hedone gains Harmonization +1."
+  },
+  {
+    "key": "language_10050241",
+    "content": "When entering battle, Hedone gains Harmonization +100.\nWhenever an ally activates a Conduit, for each Energy consumed by the Conduit, Hedone gains Harmonization +1."
+  },
+  {
+    "key": "language_10050242",
+    "content": "Mineral Energy +▩1%s."
+  },
+  {
+    "key": "language_10050243",
+    "content": "At the end of the round, smelts up to 2 unused basic Energy cards in the Spelldock, prioritizing basic Energy cards providing the fewest Energy. For each Energy on the smelted Energy cards, [Flame Undying] stores 1 Energy; Flame Undying stops smelting after storing 4 Energy and can store up to 7 Energy. When used, Flame Undying grants Mineral Energy equal to the amount of stored Energy.\nFlame Undying starts locked and cannot be used until it stores at least 1 Energy. Flame Undying does not take up the allied Incantation Limit and does not consume AP."
+  },
+  {
+    "key": "language_10050244",
+    "content": "At the end of the round, smelts up to 3 unused basic Energy cards in the Spelldock, prioritizing basic Energy cards providing the fewest Energy. For each Energy on the smelted Energy cards, [Flame Undying] stores 1 Energy; Flame Undying stops smelting after storing 6 Energy and can store up to 10 Energy. When used, Flame Undying grants Mineral Energy equal to the amount of stored Energy.\nFlame Undying starts locked and cannot be used until it stores at least 1 Energy. Flame Undying does not take up the allied Incantation Limit and does not consume AP."
+  },
+  {
+    "key": "language_10050245",
+    "content": "At the end of the round, smelts up to 3 unused basic Energy cards in the Spelldock, prioritizing basic Energy cards providing the fewest Energy. For each Energy on the smelted Energy cards, [Flame Undying] stores 2 Energy; Flame Undying stops smelting after storing 8 Energy and can store up to 12 Energy. When used, Flame Undying grants Mineral Energy equal to the amount of stored Energy.\nFlame Undying starts locked and cannot be used until it stores at least 1 Energy. Flame Undying does not take up the allied Incantation Limit and does not consume AP."
+  },
+  {
+    "key": "language_10050246",
+    "content": "At the start of the round, if Noire has at least 5 Moxie and 5 stacks of [Genius Idea], consumes 5 stacks to gain 1 stack of [Endless Inspiration].\nFor each stack of [Genius Idea], there's a 6% chance to gain an additional stack of [Endless Inspiration]."
+  },
+  {
+    "key": "language_10050247",
+    "content": "Mass attack. Deals 120% Mental DMG to 2 enemies. After attacking, gains 4 stacks of [Genius Idea<id:311101611>]. This attack triggers the status application from [Spotlight<id:31110141>] 1 additional time."
+  },
+  {
+    "key": "language_10050248",
+    "content": "Mass attack. Deals 180% Mental DMG to 2 enemies. After attacking, gains 5 stacks of [Genius Idea<id:311101611>]. This attack triggers the status application from [Spotlight<id:31110141>] 2 additional times."
+  },
+  {
+    "key": "language_10050249",
+    "content": "Mass attack. Deals 300% Mental DMG to 2 enemies. After attacking, gains 6 stacks of [Genius Idea<id:311101611>]. This attack triggers the status application from [Spotlight<id:31110141>] 3 additional times."
+  },
+  {
+    "key": "language_10050250",
+    "content": "Mass attack. Deals 120% Mental DMG to 2 enemies. After attacking, gains 4 stacks of [Genius Idea<id:311101612>]. This attack triggers the status application from [Spotlight<id:31110141>] 1 additional time."
+  },
+  {
+    "key": "language_10050251",
+    "content": "Mass attack. Deals 180% Mental DMG to 2 enemies. After attacking, gains 5 stacks of [Genius Idea<id:311101612>]. This attack triggers the status application from [Spotlight<id:31110141>] 2 additional times."
+  },
+  {
+    "key": "language_10050252",
+    "content": "Mass attack. Deals 300% Mental DMG to 2 enemies. After attacking, gains 6 stacks of [Genius Idea<id:311101612>]. This attack triggers the status application from [Spotlight<id:31110141>] 3 additional times."
+  },
+  {
+    "key": "language_10050253",
+    "content": "Mass attack. Deals 120% Mental DMG to 2 enemies. After attacking, gains 4 stacks of [Genius Idea<id:311101613>]. This attack triggers the status application from [Spotlight<id:31110141>] 1 additional time."
+  },
+  {
+    "key": "language_10050254",
+    "content": "Mass attack. Deals 180% Mental DMG to 2 enemies. After attacking, gains 5 stacks of [Genius Idea<id:311101613>]. This attack triggers the status application from [Spotlight<id:31110141>] 2 additional times."
+  },
+  {
+    "key": "language_10050255",
+    "content": "Mass attack. Deals 300% Mental DMG to 2 enemies. After attacking, gains 6 stacks of [Genius Idea<id:311101613>]. This attack triggers the status application from [Spotlight<id:31110141>] 3 additional times."
+  },
+  {
+    "key": "language_10050256",
+    "content": "Mass attack. Deals 120% Mental DMG to 2 enemies. After attacking, gains 4 stacks of [Genius Idea<id:311101614>]. This attack triggers the status application from [Spotlight<id:31110141>] 1 additional time."
+  },
+  {
+    "key": "language_10050257",
+    "content": "Mass attack. Deals 180% Mental DMG to 2 enemies. After attacking, gains 5 stacks of [Genius Idea<id:311101614>]. This attack triggers the status application from [Spotlight<id:31110141>] 2 additional times."
+  },
+  {
+    "key": "language_10050258",
+    "content": "Mass attack. Deals 300% Mental DMG to 2 enemies. After attacking, gains 6 stacks of [Genius Idea<id:311101614>]. This attack triggers the status application from [Spotlight<id:31110141>] 3 additional times."
+  },
+  {
+    "key": "language_10050259",
+    "content": "Mass attack. Deals 450% Mental DMG to all enemies. For each type/stack of [Neg Status] effect on a target, this attack gains Mental DMG +100%/Penetration Rate +3% against that target, up to a maximum of Mental DMG +500%/Penetration Rate +30%."
+  },
+  {
+    "key": "language_10050260",
+    "content": "Mass attack. Deals 450% Mental DMG to all enemies. For each type/stack of [Neg Status] effect on a target, this attack gains Mental DMG +120%/Penetration Rate +4% against that target, up to a maximum of Mental DMG +600%/Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050261",
+    "content": "Mass attack. Deals 550% Mental DMG to all enemies. For each type/stack of [Neg Status] effect on a target, this attack gains Mental DMG +120%/Penetration Rate +4% against that target, up to a maximum of Mental DMG +600%/Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050262",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101611>] (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050263",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101612>] (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050264",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101613>] (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050265",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101614>] (stackable up to 12 times)."
+  },
+  {
+    "key": "language_10050266",
+    "content": "When entering battle, gains Moxie +3.\nWhenever another ally casts an Ultimate, Noire gains 1 stack of [Scene Direction]."
+  },
+  {
+    "key": "language_10050267",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101611>] (stackable up to 10 times).\nWhen entering battle, gains Moxie +3.\nWhenever another ally casts an Ultimate, Noire gains 1 stack of [Scene Direction<id:1>]."
+  },
+  {
+    "key": "language_10050268",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101612>] (stackable up to 10 times).\nWhen entering battle, gains Moxie +3.\nWhenever another ally casts an Ultimate, Noire gains 1 stack of [Scene Direction<id:1>]."
+  },
+  {
+    "key": "language_10050269",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101613>] (stackable up to 10 times).\nWhen entering battle, gains Moxie +3.\nWhenever another ally casts an Ultimate, Noire gains 1 stack of [Scene Direction<id:1>]."
+  },
+  {
+    "key": "language_10050270",
+    "content": "Whenever another unit is inflicted with [Spotlight<id:31110141>], gains Moxie +1 and 2 stacks of [Genius Idea<id:311101614>] (stackable up to 12 times).\nWhen entering battle, gains Moxie +3.\nWhenever another ally casts an Ultimate, Noire gains 1 stack of [Scene Direction<id:2>]."
+  },
+  {
+    "key": "language_10050271",
+    "content": "[Ultimate] no longer consumes AP."
+  },
+  {
+    "key": "language_10050272",
+    "content": "Mass attack. Deals 900% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +100% and Penetration Rate +3% against that target, up to a maximum of Mental DMG +1000% and Penetration Rate +30%."
+  },
+  {
+    "key": "language_10050273",
+    "content": "Mass attack. Deals 900% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050274",
+    "content": "Mass attack. Deals 1100% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050275",
+    "content": "Mass attack. Deals 900% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +100% and Penetration Rate +3% against that target, up to a maximum of Mental DMG +1000% and Penetration Rate +30%.\nWhen recast 1 time in a single round, deals an additional 450% Mental DMG to all enemies.\nWhen recast 2 times in a single round, deals an additional 450% Mental DMG to all enemies; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +50% and Penetration Rate +1.5% against that target, up to a maximum of Mental DMG +500% and Penetration Rate +15%.\nWhen recast 3 times in a single round, deals an additional 900% Mental DMG; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +100% and Penetration Rate +3% against that target, up to a maximum of Mental DMG +1000% and Penetration Rate +30%."
+  },
+  {
+    "key": "language_10050276",
+    "content": "Mass attack. Deals 900% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%.\nWhen recast 1 time in a single round, deals an additional 450% Mental DMG to all enemies.\nWhen recast 2 times in a single round, deals an additional 450% Mental DMG to all enemies; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +60% and Penetration Rate +2% against that target, up to a maximum of Mental DMG +600% and Penetration Rate +20%.\nWhen recast 3 times in a single round, deals an additional 900% Mental DMG; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050277",
+    "content": "Mass attack. Deals 1100% Mental DMG to all enemies. For each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%.\nWhen recast 1 time in a single round, deals an additional 550% Mental DMG to all enemies.\nWhen recast 2 times in a single round, deals an additional 550% Mental DMG to all enemies; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +60% and Penetration Rate +2% against that target, up to a maximum of Mental DMG +600% and Penetration Rate +20%.\nWhen recast 3 times in a single round, deals an additional 1100% Mental DMG; for each type of [Neg Status] effect on a target, this attack gains Mental DMG +120% and Penetration Rate +4% against that target, up to a maximum of Mental DMG +1200% and Penetration Rate +40%."
+  },
+  {
+    "key": "language_10050278",
+    "content": "[Force Field] effect: All allies can score critical hits with their [Poison] effects. When an ally takes an action, every [Stats Down], [Neg Status], or [Control] status the ally inflicts on an enemy target through this action has a 50% chance to inflict 1 instance of [Poison] on that target for 1 round: at the end of the round, deals (the user's ATK x20%) Genesis DMG to the target (undispellable)."
+  },
+  {
+    "key": "language_10050279",
+    "content": ""
+  },
+  {
+    "key": "language_10050280",
+    "content": ""
+  },
+  {
+    "key": "language_10050281",
+    "content": ""
+  },
+  {
+    "key": "language_10050282",
+    "content": ""
+  },
+  {
+    "key": "language_10050283",
+    "content": ""
+  },
+  {
+    "key": "language_10050284",
+    "content": ""
+  },
+  {
+    "key": "language_10050285",
+    "content": "Current Ripple value: ▩1%s/▩2%s"
+  },
+  {
+    "key": "language_10050286",
+    "content": ""
+  },
+  {
+    "key": "language_10050287",
+    "content": "After any ally is attacked or at the end of the enemy round, Narcissus consumes 1 stack to cast an incantation (undispellable, stackable up to 6 times)."
+  },
+  {
+    "key": "language_10050288",
+    "content": ""
+  },
+  {
+    "key": "language_10050289",
+    "content": "[Force Field] effect: Grants Ultimate Might +30% to all allies. For each Moxie consumed by allied Ultimates (counting up to 20), grants an additional Ultimate Might +1.5%. (Reapplying this status extends its duration. Moxie counter resets at the end of the duration. Current Moxie count: ▩1%s.)"
+  },
+  {
+    "key": "language_10050290",
+    "content": "Recalculated each round. For each Moxie consumed by Narcissus's and her allies' Ultimates within the round, the holder takes (Narcissus's ATK x15%) Genesis DMG per stack at the end of the round; this DMG benefits from Narcissus's Ultimate Might and can crit (stackable up to 5 times, each stack timed independently, removed after Narcissus is defeated)."
+  },
+  {
+    "key": "language_10050291",
+    "content": ""
+  },
+  {
+    "key": "language_10050292",
+    "content": "[Force Field] effect: Grants Ultimate Might +40% to all allies. For each Moxie consumed by allied Ultimates (counting up to 20), grants an additional Ultimate Might +2%. (Reapplying this status extends its duration. Moxie counter resets at the end of the duration. Current Moxie count: ▩1%s.)"
+  },
+  {
+    "key": "language_10050293",
+    "content": ""
+  },
+  {
+    "key": "language_10050294",
+    "content": ""
+  },
+  {
+    "key": "language_10050295",
+    "content": "Recalculated each round. For each Moxie consumed by Narcissus's and her allies' Ultimates within the round, the holder takes (Narcissus's ATK x22.5%) Genesis DMG per stack at the end of the round; this DMG benefits from Narcissus's Ultimate Might and can crit (stackable up to 5 times, each stack timed independently, removed after Narcissus is defeated)."
+  },
+  {
+    "key": "language_10050296",
+    "content": "[Force Field] effect: Grants Ultimate Might +50% to all allies. For each Moxie consumed by allied Ultimates (counting up to 20), grants an additional Ultimate Might +2.5%. (Reapplying this status extends its duration. Moxie counter resets at the end of the duration. Current Moxie count: ▩1%s.)"
+  },
+  {
+    "key": "language_10050297",
+    "content": "When attacked by a basic incantation, Critical Resist Rate +10% and DMG Taken Reduction +10% (undispellable, stackable)."
+  },
+  {
+    "key": "language_10050298",
+    "content": "DMG Bonus -20%, DMG Taken Reduction -10%, Genesis DMG Dealt -20% (stackable up to 10 times)."
+  },
+  {
+    "key": "language_10050299",
+    "content": "DMG Bonus +5%, Incantation Might +5% (undispellable, stackable)."
+  },
+  {
+    "key": "language_10050300",
+    "content": ""
+  },
+  {
+    "key": "language_10050301",
+    "content": ""
+  },
+  {
+    "key": "language_10050302",
+    "content": ""
+  },
+  {
+    "key": "language_10050303",
+    "content": ""
+  },
+  {
+    "key": "language_10050304",
+    "content": ""
+  },
+  {
+    "key": "language_10050305",
+    "content": ""
+  },
+  {
+    "key": "language_10050306",
+    "content": ""
+  },
+  {
+    "key": "language_10050307",
+    "content": ""
+  },
+  {
+    "key": "language_10050308",
+    "content": ""
+  },
+  {
+    "key": "language_10050309",
+    "content": ""
+  },
+  {
+    "key": "language_10050310",
+    "content": ""
+  },
+  {
+    "key": "language_10050311",
+    "content": ""
+  },
+  {
+    "key": "language_10050312",
+    "content": "Critical Rate +36%. When casting an Ultimate, excess Critical Rate is converted to Critical DMG."
+  },
+  {
+    "key": "language_10050313",
+    "content": "Critical Rate +48%. When casting an Ultimate, excess Critical Rate is converted to Critical DMG."
+  },
+  {
+    "key": "language_10050314",
+    "content": "After an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:013>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050315",
+    "content": "After an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:023>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050316",
+    "content": "After an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:033>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050317",
+    "content": "After an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:113>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050318",
+    "content": "After an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:123>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050319",
+    "content": "After an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:133>] (removed after trigger)."
+  },
+  {
+    "key": "language_10050320",
+    "content": "After an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:013>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050321",
+    "content": "After an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:023>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050322",
+    "content": "After an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:033>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050323",
+    "content": "After an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:113>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050324",
+    "content": "After an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:123>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050325",
+    "content": "After an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:133>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:0>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050326",
+    "content": "After an ally is attacked, Moldir ripostes with rank 1 [The Past Shattered<id:113>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:5>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050327",
+    "content": "After an ally is attacked, Moldir ripostes with rank 2 [The Past Shattered<id:123>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:5>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050328",
+    "content": "After an ally is attacked, Moldir ripostes with rank 3 [The Past Shattered<id:133>] (triggers up to 1 time per round). At the start of the round, if Moldir is not in the [Doctrine<id:5>] status, gains [Total Onslaught<id:0>] for 1 round."
+  },
+  {
+    "key": "language_10050329",
+    "content": "True riposte. Moldir ripostes with rank 1 [The Past Shattered<id:013>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050330",
+    "content": "True riposte. Moldir ripostes with rank 2 [The Past Shattered<id:023>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050331",
+    "content": "True riposte. Moldir ripostes with rank 3 [The Past Shattered<id:033>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050332",
+    "content": "True riposte. Moldir ripostes with rank 1 [The Past Shattered<id:113>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050333",
+    "content": "True riposte. Moldir ripostes with rank 2 [The Past Shattered<id:123>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050334",
+    "content": "True riposte. Moldir ripostes with rank 3 [The Past Shattered<id:133>] (triggers up to 1 time per round)."
+  },
+  {
+    "key": "language_10050335",
+    "content": "Conduit Might +50%."
+  },
+  {
+    "key": "language_10050336",
+    "content": ""
+  },
+  {
+    "key": "language_10050337",
+    "content": "DMG Bonus +30%. At the end of the round, casts a rank 1 incantation 1."
+  },
+  {
+    "key": "language_10050338",
+    "content": "DMG Taken Reduction +20%. At the end of the round, casts a rank 1 incantation 2."
+  },
+  {
+    "key": "language_10050339",
+    "content": "Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Scorch count as 1 [Neg Status], removes 50% of the stacks when triggered)."
+  },
+  {
+    "key": "language_10050340",
+    "content": "DMG Taken Reduction -50%. At the end of the round, Moxie -1."
+  },
+  {
+    "key": "language_10050341",
+    "content": "Channels for 1 round. At the end of the duration, deals 400% Mental DMG to all enemies and inflicts [Scalded] on targets afflicted with [Scorch]."
+  },
+  {
+    "key": "language_10050342",
+    "content": "A Shield with (own Max HP x15%) HP that blocks DMG."
+  },
+  {
+    "key": "language_10050343",
+    "content": "At the start of the round, recovers (the user's ATK x60%) HP."
+  },
+  {
+    "key": "language_10050344",
+    "content": "At the start of the round, recovers (the user's ATK x80%) HP."
+  },
+  {
+    "key": "language_10050345",
+    "content": "Critical Rate +20% and Critical DMG +20% (undispellable). —From Apollo's support"
+  },
+  {
+    "key": "language_10050346",
+    "content": "When attacked by an enemy afflicted with a [Stats Down], [Neg Status], or [Control] effect, DMG Taken -25% (undispellable). —From Themis's support"
+  },
+  {
+    "key": "language_10050347",
+    "content": "DMG Taken Reduction +20% (undispellable). —From Hermes's support"
+  },
+  {
+    "key": "language_10050348",
+    "content": "A Shield with (own Max HP x15%) HP. Lasts 2 rounds. (Story Delphyne support)"
+  },
+  {
+    "key": "language_10050349",
+    "content": "When attacked by a Conduit, DMG Bonus +15% for the attacker and DMG Taken Reduction -15% for the target."
+  },
+  {
+    "key": "language_10050350",
+    "content": "Records 10% of DMG dealt to enemies by allied incantations within the last 4 rounds. If a target is afflicted with [Seared<id:1>], [Absolute Prowess] records an additional 10%.\nCurrent recorded value: ▩1%s."
+  },
+  {
+    "key": "language_10050351",
+    "content": "Records 10% of DMG dealt to enemies by allied incantations within the last 4 rounds. If a target is afflicted with [Seared<id:2>], [Absolute Prowess] records an additional 10%.\nCurrent recorded value: ▩1%s."
+  },
+  {
+    "key": "language_10050352",
+    "content": "Records 10% of DMG dealt to enemies by allied incantations within the last 4 rounds. If a target is afflicted with [Seared<id:3>], [Absolute Prowess] records an additional 10%.\nCurrent recorded value: ▩1%s."
+  },
+  {
+    "key": "language_10050353",
+    "content": "Records 18% of DMG dealt to enemies by allied incantations within the last 4 rounds. If a target is afflicted with [Seared<id:3>], [Absolute Prowess] records an additional 18%.\nCurrent recorded value: ▩1%s."
+  },
+  {
+    "key": "language_10050354",
+    "content": ""
+  },
+  {
+    "key": "language_10050355",
+    "content": "When attacked by a Conduit, the attack gains DMG Dealt +8%."
+  },
+  {
+    "key": "language_10050356",
+    "content": "When attacked by a Conduit, the attack gains DMG Dealt +16%."
+  },
+  {
+    "key": "language_10050357",
+    "content": "When activating a Conduit, consumes 2 fewer Energy (-1 stack after trigger)."
+  },
+  {
+    "key": "language_10050358",
+    "content": ""
+  },
+  {
+    "key": "language_10050359",
+    "content": ""
+  },
+  {
+    "key": "language_10050360",
+    "content": ""
+  },
+  {
+    "key": "language_10050361",
+    "content": ""
+  },
+  {
+    "key": "language_10050362",
+    "content": ""
+  },
+  {
+    "key": "language_10050363",
+    "content": ""
+  },
+  {
+    "key": "language_10050364",
+    "content": ""
+  },
+  {
+    "key": "language_10050365",
+    "content": "[Force Field] effect: Grants Conduit Might +10% and DMG Bonus +(Hedone's Conduit Might x100%) to all allies (up to DMG Bonus +65%)."
+  },
+  {
+    "key": "language_10050366",
+    "content": "[Force Field] effect: Grants Conduit Might +20% and DMG Bonus +(Hedone's Conduit Might x100%) to all allies (up to DMG Bonus +75%)."
+  },
+  {
+    "key": "language_10050367",
+    "content": "When casting an Ultimate, for each stack, recasts the Ultimate 1 time (stackable up to 4 times, removes all stacks after casting an Ultimate)."
+  },
+  {
+    "key": "language_10050368",
+    "content": "At the start of the round, if Noire has at least 5 Moxie and 5 stacks of [Genius Idea], for each stack of [Genius Idea], there's a 6% chance to gain 1 stack of [Endless Inspiration] and consume 5 stacks of [Genius Idea] to gain an additional stack of [Endless Inspiration] (does not trigger if [Endless Inspiration] has reached 4 stacks)."
+  },
+  {
+    "key": "language_10050369",
+    "content": "At the start of the round, if Noire has at least 5 Moxie and 5 stacks of [Genius Idea], for each stack of [Genius Idea], there's a 10% chance to gain 1 stack of [Endless Inspiration] and consume 5 stacks of [Genius Idea] to gain an additional stack of [Endless Inspiration] (does not trigger if [Endless Inspiration] has reached 4 stacks)."
+  },
+  {
+    "key": "language_10050370",
+    "content": "At the start of the round, if Noire has at least 5 Moxie and 4 stacks of [Genius Idea], for each stack of [Genius Idea], there's a 10% chance to gain 1 stack of [Endless Inspiration] and consume 4 stacks of [Genius Idea] to gain an additional stack of [Endless Inspiration] (does not trigger if [Endless Inspiration] has reached 4 stacks)."
+  },
+  {
+    "key": "language_10050371",
+    "content": "When Noire casts [Climactic Moment], the attack gains Critical Rate +6% and benefits from Ultimate Might at a +12% rate (stackable up to 10 times, undispellable, removed at the end of the round after casting)."
+  },
+  {
+    "key": "language_10050372",
+    "content": "When Noire casts [Climactic Moment], the attack gains Critical Rate +6% and benefits from Ultimate Might at a +12% rate (stackable up to 12 times, undispellable, removed at the end of the round after casting)."
+  },
+  {
+    "key": "language_10050373",
+    "content": ""
+  },
+  {
+    "key": "language_10050374",
+    "content": "This is the Best Take"
+  },
+  {
+    "key": "language_10050375",
+    "content": "Blessings That Stay the Whole Journey Through"
+  },
+  {
+    "key": "language_10050376",
+    "content": "Broadcast to the World"
+  },
+  {
+    "key": "language_10050377",
+    "content": "Hedone"
+  },
+  {
+    "key": "language_10050378",
+    "content": "Narcissus"
+  },
+  {
+    "key": "language_10050379",
+    "content": "Full Quack Ahead"
+  },
+  {
+    "key": "language_10050380",
+    "content": "To Fathom the Depths"
+  },
+  {
+    "key": "language_10050381",
+    "content": "Waltz of the Depths"
+  },
+  {
+    "key": "language_10050382",
+    "content": "The Gourmet Counselor"
+  },
+  {
+    "key": "language_10050383",
+    "content": "Repose Amidst the Roses"
+  },
+  {
+    "key": "language_10050384",
+    "content": "Front Page Exclusive"
+  },
+  {
+    "key": "language_10050385",
+    "content": "The target's app version is outdated. Cannot join."
+  },
+  {
+    "key": "language_10050386",
+    "content": "Already in a party"
+  },
+  {
+    "key": "language_10050387",
+    "content": "▩1%s|Added to Paper Trail"
+  },
+  {
+    "key": "language_10050388",
+    "content": "All Included Items Owned"
+  },
+  {
+    "key": "language_10050389",
+    "content": "Exchange all Limited Items to unlock."
+  },
+  {
+    "key": "language_10050390",
+    "content": "Skill Buff not selected. Select a buff to enter battle."
+  },
+  {
+    "key": "language_10050391",
+    "content": "Insufficient Tamer Badges"
+  },
+  {
+    "key": "language_10050392",
+    "content": "Racer locked"
+  },
+  {
+    "key": "language_10050393",
+    "content": "Complete Event Tasks and accumulate points to unlock."
+  },
+  {
+    "key": "language_10050394",
+    "content": "Team loaded successfully."
+  },
+  {
+    "key": "language_10050395",
+    "content": "Currently in Tryout. Cannot join another room."
+  },
+  {
+    "key": "language_10050396",
+    "content": "Character locked as an assist character for another stage."
+  },
+  {
+    "key": "language_10050397",
+    "content": "Some characters are locked as assist characters for other stages."
+  },
+  {
+    "key": "language_10050398",
+    "content": "This character is assisting in another stage. Auto-adjusted."
+  },
+  {
+    "key": "language_10050399",
+    "content": "Assist character removed. Team auto-adjusted."
+  },
+  {
+    "key": "language_10050400",
+    "content": "106#Journey to the Aegean#Journey to the Aegean"
+  },
+  {
+    "key": "language_10050401",
+    "content": "Fire Unstilled"
+  },
+  {
+    "key": "language_10050402",
+    "content": "Place of Slumber"
+  },
+  {
+    "key": "language_10050403",
+    "content": "Ritual Dome"
+  },
+  {
+    "key": "language_10050404",
+    "content": "Aqueous Critterium"
+  },
+  {
+    "key": "language_10050405",
+    "content": "When the World Was Small"
+  },
+  {
+    "key": "language_10050406",
+    "content": "Awakening Polis"
+  },
+  {
+    "key": "language_10050407",
+    "content": "Summer Haven Harbor"
+  },
+  {
+    "key": "language_10050408",
+    "content": "Evergreen Ground I"
+  },
+  {
+    "key": "language_10050409",
+    "content": "Evergreen Ground II"
+  },
+  {
+    "key": "language_10050410",
+    "content": "Billboard of Hedone"
+  },
+  {
+    "key": "language_10050411",
+    "content": "Billboard of Narcissus"
+  },
+  {
+    "key": "language_10050412",
+    "content": "Garment Chest: Sincere Gratitude Expiry Notice"
+  },
+  {
+    "key": "language_10050413",
+    "content": "Hedone's Hoard Closing Notice"
+  },
+  {
+    "key": "language_10050414",
+    "content": "The Reign of Flames Undying"
+  },
+  {
+    "key": "language_10050415",
+    "content": "Lend an Ear to the Pond"
+  },
+  {
+    "key": "language_10050416",
+    "content": "Complete RGS-13 of \"Rekindled! Games of the Summer-Gold Sea\" on [Story] Mode."
+  },
+  {
+    "key": "language_10050417",
+    "content": "Complete Stage RGS-13 [Crisis] on Hard Mode."
+  },
+  {
+    "key": "language_10050418",
+    "content": "Dressing Up the Truth"
+  },
+  {
+    "key": "language_10050419",
+    "content": "It breeds, it flees, it slips behind the curtain of night—\nOh, what a cunning, elusive scoop!\nYet bathed in the spotlight, framed on the screen, beneath countless watchful eyes—\nAh, the naked truth burns just as bright as the headline!"
+  },
+  {
+    "key": "language_10050420",
+    "content": "Arrow of Verdict"
+  },
+  {
+    "key": "language_10050421",
+    "content": "An undying flame, riding the bowstring and the heartstring.\nThe memories within are far hotter than magma.\nFlowing through the fate of countless lives, forcing the sunset into vivid red.\nThis color proclaims,\nand the world waits solemnly.\nSuddenly, a hum, and so my vow will be fulfilled."
+  },
+  {
+    "key": "language_10050422",
+    "content": "Tides Held Within"
+  },
+  {
+    "key": "language_10050423",
+    "content": "Treading the sharp stone, braving the cold spray,\nCeaseless are her footsteps, she runs on and on—\nUntil the pulse in her chest drowns out the surging sea.\n\nChasing a distant dream, reaching for herself,\nRestless are fate's ripples, they beat on and on—\nUntil the gaze of her eyes meets the promised shore."
+  },
+  {
+    "key": "language_10050424",
+    "content": "Rekindled! Games of the Summer-Gold Sea Tasks"
+  },
+  {
+    "key": "language_10050425",
+    "content": ""
+  },
+  {
+    "key": "language_10050426",
+    "content": "Clear story <nobr>1ST-16</nobr>."
+  },
+  {
+    "key": "language_10050427",
+    "content": "A New Year's Eve gift crafted together with friends. Spin the lantern to hear a pre-recorded message.\nIt didn't capture the New Year's wishes everyone had prepared, but you still exchanged blessings, and your friends' sentiments found a different way to be preserved."
+  },
+  {
+    "key": "language_10050428",
+    "content": "Hedone Character Event"
+  },
+  {
+    "key": "language_10050429",
+    "content": "Narcissus Character Event"
+  },
+  {
+    "key": "language_10050430",
+    "content": "Pulsing Charge"
+  },
+  {
+    "key": "language_10050431",
+    "content": "Endless Lingering Glow"
+  },
+  {
+    "key": "language_10050432",
+    "content": "Energy Displacement"
+  },
+  {
+    "key": "language_10050433",
+    "content": "Paid in Blood"
+  },
+  {
+    "key": "language_10050434",
+    "content": "Primal Omen"
+  },
+  {
+    "key": "language_10050435",
+    "content": "Energy Escalation"
+  },
+  {
+    "key": "language_10050436",
+    "content": "Light Syntony"
+  },
+  {
+    "key": "language_10050437",
+    "content": "Might Unleashed - Mineral"
+  },
+  {
+    "key": "language_10050438",
+    "content": "Fresh Edge"
+  },
+  {
+    "key": "language_10050439",
+    "content": "Complete and earn stars from Whitewater Racing to obtain rewards. Out on the waves, every nautical mile of the voyage deserves its reward."
+  },
+  {
+    "key": "language_10050440",
+    "content": "Behind the Lore"
+  },
+  {
+    "key": "language_10050441",
+    "content": "Waterproof Quackage"
+  },
+  {
+    "key": "language_10050442",
+    "content": "Quack-in-a-Box"
+  },
+  {
+    "key": "language_10050443",
+    "content": "Decatone · Boon of the Water"
+  },
+  {
+    "key": "language_10050444",
+    "content": ""
+  },
+  {
+    "key": "language_10050445",
+    "content": "[Switch: At Full Draw]\nMass attack. Deals 1200% Reality DMG to all enemies, plus ([Absolute Prowess<id:5>] x100%) [Static Genesis DMG<id:1>] to the main target and ([Absolute Prowess<id:5>] x50%) [Static Genesis DMG<id:1>] to all other targets. When attacking, if [Flame Undying<id:3>] is not in the Spelldock, generates 1 [Flame Undying<id:3>]; otherwise, this attack deals an additional 800% Reality DMG. After attacking, gains 1 stack of [Conduit Calibration II] and clears all [Absolute Prowess<id:5>] points."
+  },
+  {
+    "key": "language_10050446",
+    "content": ""
+  },
+  {
+    "key": "language_10050447",
+    "content": ""
+  },
+  {
+    "key": "language_10050448",
+    "content": ""
+  },
+  {
+    "key": "language_10050449",
+    "content": ""
+  },
+  {
+    "key": "language_10050450",
+    "content": ""
+  },
+  {
+    "key": "language_10050451",
+    "content": ""
+  },
+  {
+    "key": "language_10050452",
+    "content": ""
+  },
+  {
+    "key": "language_10050453",
+    "content": ""
+  },
+  {
+    "key": "language_10050454",
+    "content": ""
+  },
+  {
+    "key": "language_10050455",
+    "content": ""
+  },
+  {
+    "key": "language_10050456",
+    "content": ""
+  },
+  {
+    "key": "language_10050457",
+    "content": "After any ally casts an Ultimate, Narcissus recovers (Narcissus's ATK x30%) HP for all allies per Moxie consumed by the Ultimate (Ultimates that do not consume Moxie count as having consumed 1 Moxie; this healing cannot crit).\nWhile Narcissus is in the [Zero-Proof Revelry<id:1>] status, she can prevent up to 4 [Control] effects inflicted on all allies each round, and at the end of the allied round, she gains 2 stacks of [Oracle's Riddle] and Moxie +1."
+  },
+  {
+    "key": "language_10050458",
+    "content": "Game version outdated. Please log in again."
+  },
+  {
+    "key": "language_10050459",
+    "content": "Whenever [Flame Undying<id:2>] smelts Energy, gains [Blazing Glory<id:1>] for 3 rounds.\nThe [Flame Undying<id:2>] generated when entering battle starts with 4 stored Energy."
+  },
+  {
+    "key": "language_90016111",
+    "content": "\"Is that so?\""
+  },
+  {
+    "key": "language_90016112",
+    "content": "Score"
+  },
+  {
+    "key": "language_90016113",
+    "content": "Score"
+  },
+  {
+    "key": "language_90016114",
+    "content": "Passes"
+  },
+  {
+    "key": "language_90016115",
+    "content": "Abilities"
+  },
+  {
+    "key": "language_90016116",
+    "content": "Gale"
+  },
+  {
+    "key": "language_90016117",
+    "content": "\"Of course.\""
+  },
+  {
+    "key": "language_90016118",
+    "content": "\"Wait!\""
+  },
+  {
+    "key": "language_90016119",
+    "content": "Current Score"
+  },
+  {
+    "key": "language_90016120",
+    "content": "Lineup"
+  },
+  {
+    "key": "language_90016121",
+    "content": "Take Notes"
+  },
+  {
+    "key": "language_90016122",
+    "content": "ONiON's Notes"
+  },
+  {
+    "key": "language_90016123",
+    "content": "Reset Score"
+  },
+  {
+    "key": "language_90016124",
+    "content": "EXCLUSIVE NEWS"
+  },
+  {
+    "key": "language_90016125",
+    "content": "Scylla"
   },
   {
     "key": "language_90016100",
@@ -199421,7 +201993,7 @@
   },
   {
     "key": "language_90016095",
-    "content": "EXP"
+    "content": "EXP+▩1%s"
   },
   {
     "key": "language_90016096",

@@ -1714,5 +1714,31 @@
     "heroId": 3149,
     "age": 1,
     "duplicateItem": ""
+  },
+  {
+    "id": 91002,
+    "name": "language_10133598",
+    "useDesc": "language_10022818",
+    "desc": "language_10022819",
+    "icon": "1393156",
+    "rare": 3,
+    "nameEn": "The Harvest Shed",
+    "sources": "22",
+    "heroId": 3156,
+    "age": 1,
+    "duplicateItem": ""
+  },
+  {
+    "id": 91003,
+    "name": "language_10133599",
+    "useDesc": "language_10022818",
+    "desc": "language_10022819",
+    "icon": "1393157",
+    "rare": 3,
+    "nameEn": "The Harvest Shed",
+    "sources": "22",
+    "heroId": 3157,
+    "age": 1,
+    "duplicateItem": ""
   }
 ]

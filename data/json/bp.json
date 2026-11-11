@@ -723,5 +723,30 @@
     "activityId": 138512,
     "specialBonus": 436,
     "specialPropDesc": "language_10118314"
+  },
+  {
+    "bpId": 29,
+    "chargeId1": 710001,
+    "chargeId2": 710002,
+    "chargeId1to2": 710003,
+    "payStatus1Bonus": "1#823901#1|1#481010#1",
+    "payStatus2Bonus": "1#173903#1|2#2#400|10#21#3|1#120013#5",
+    "name": "",
+    "payStatus2AddLevel": 10,
+    "expLevelUp": 1000,
+    "bpSkinDesc": "language_10133526",
+    "bpSkinNametxt": "language_10133653",
+    "bpSkinEnNametxt": "Repose Amidst the Roses",
+    "bpviewicon": "",
+    "bpviewpos": "",
+    "showBonus": "",
+    "showBonusDate": "2026-11-26 05:00:00",
+    "isSp": false,
+    "weekLimitTimes": 0,
+    "expUpShow": false,
+    "promptDays": 7,
+    "activityId": 13911,
+    "specialBonus": 457,
+    "specialPropDesc": "language_10118314"
   }
 ]

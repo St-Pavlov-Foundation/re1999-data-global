@@ -57,15 +57,6 @@ function PartyRoomRpc:_onSentJoinPartyRoomRequestCb(_, resultCode, msg)
 end
 
 function PartyRoomRpc:simpleCreatePartyRoomReq()
-	local fastestMO = PartyGameRoomModel.instance:getFastestPartyServerMOImpl()
-
-	if not fastestMO then
-		PartyGameRoomModel.instance:setAllowPingSvrList(true)
-		PartyGameRoomModel.instance:pingServerList(self._onPingDoneCreatePartyRoomReq, self)
-
-		return
-	end
-
 	PartyGameRoomModel.instance:pingServerList()
 	self:_onPingDoneCreatePartyRoomReq()
 end
@@ -76,15 +67,6 @@ end
 
 function PartyRoomRpc:pingAndJoinPartyRoomReq(roomId)
 	self._tmpWillJoinRoomId = roomId
-
-	local fastestMO = PartyGameRoomModel.instance:getFastestPartyServerMOImpl()
-
-	if not fastestMO then
-		PartyGameRoomModel.instance:setAllowPingSvrList(true)
-		PartyGameRoomModel.instance:pingServerList(self._onPingDoneSimpleJoinPartyRoomReq, self)
-
-		return
-	end
 
 	PartyGameRoomModel.instance:pingServerList()
 	self:_onPingDoneSimpleJoinPartyRoomReq()

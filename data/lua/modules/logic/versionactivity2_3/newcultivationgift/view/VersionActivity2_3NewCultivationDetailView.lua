@@ -204,6 +204,8 @@ function VersionActivity2_3NewCultivationDetailView:onSelectRoleItem(roleId, foc
 	end
 
 	self:_refreshEffectInfo(roleId)
+
+	self._scrolleffect.verticalNormalizedPosition = 1
 end
 
 function VersionActivity2_3NewCultivationDetailView:setSelectedFixedBg(isSp)

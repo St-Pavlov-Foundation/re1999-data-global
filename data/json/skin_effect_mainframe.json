@@ -22,5 +22,13 @@
   {
     "id": 310504,
     "effect": "Drawables/bone5/effect-Bone/roleeffect_zxqe_idlefeng5|Drawables/bone5/effect-Bone/roleeffect_zxqe_idleniao5|Drawables/bone3/effect-Bone/roleeffect_zxqe_idlelizi3|Drawables/bone4/effect-Bone/roleeffect_zxqe_idlelizi4"
+  },
+  {
+    "id": 312606,
+    "effect": "Drawables/bone4/effect-Bone/roleeffect_mlan_idle4"
+  },
+  {
+    "id": 313503,
+    "effect": "Drawables/bone4/effect-Bone/roleeffect_hdl_idle4"
   }
 ]

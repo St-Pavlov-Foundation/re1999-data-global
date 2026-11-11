@@ -18,6 +18,9 @@ function BpChargeABTestView:onInitView()
 	self._gorightitem = gohelper.findChild(self.viewGO, "Root/right/#scroll_new/viewport/content/Normal/Items/#go_Items")
 	self._gorightitemup = gohelper.findChild(self.viewGO, "Root/right/#scroll_new/viewport/content/LvUp/#go_Items")
 	self._btnDetail = gohelper.findChildButtonWithAudio(self.viewGO, "Root/center/#txt_centerDesc/#btn_faj", AudioEnum.UI.play_artificial_ui_carddisappear)
+	self._gobtnjapan = gohelper.findChild(self.viewGO, "#go_btnjapan")
+	self._btnJp1 = gohelper.findChildButtonWithAudio(self._gobtnjapan, "#btn_btn1")
+	self._btnJp2 = gohelper.findChildButtonWithAudio(self._gobtnjapan, "#btn_btn2")
 
 	if self._editableInitView then
 		self:_editableInitView()
@@ -28,6 +31,8 @@ function BpChargeABTestView:addEvents()
 	self._btnBuyNormal:AddClickListener(self._onClickbuyNormal, self)
 	self._btnBuy2:AddClickListener(self._onClickbuy2, self)
 	self._btnDetail:AddClickListener(self._btndetailOnClick, self)
+	self._btnJp1:AddClickListener(self._onJpBtn1Click, self)
+	self._btnJp2:AddClickListener(self._onJpBtn2Click, self)
 	self:addEventCb(BpController.instance, BpEvent.OnUpdatePayStatus, self._onUpdatePayStatus, self)
 end
 
@@ -35,6 +40,8 @@ function BpChargeABTestView:removeEvents()
 	self._btnBuyNormal:RemoveClickListener()
 	self._btnBuy2:RemoveClickListener()
 	self._btnDetail:RemoveClickListener()
+	self._btnJp1:RemoveClickListener()
+	self._btnJp2:RemoveClickListener()
 	self:removeEventCb(BpController.instance, BpEvent.OnUpdatePayStatus, self._onUpdatePayStatus, self)
 end
 
@@ -75,6 +82,7 @@ function BpChargeABTestView:_editableInitView()
 	self:createItems(self._gorightitem, normalCo, 1)
 	self:createItems(self._gorightitem, payCo, 2)
 	self:createItems(self._gorightitemup, upLvCo, nil, noShowNum)
+	gohelper.setActive(self._gobtnjapan, SettingsModel.instance:isJpRegion())
 end
 
 function BpChargeABTestView:onOpenFinish()
@@ -152,6 +160,7 @@ function BpChargeABTestView:createItems(go, colist, type, noShowNum)
 			end
 
 			itemIcon:setCanShowDeadLine(not isCruise)
+			itemIcon:setOnBeforeClickCallback(self._statItemOnClick, self, arr)
 		end
 	end
 end
@@ -239,6 +248,26 @@ function BpChargeABTestView:_onUpdatePayStatus()
 	for _, go in pairs(self._itemGetTags[2]) do
 		gohelper.setActive(go, BpModel.instance.payStatus == BpEnum.PayStatus.Pay2)
 	end
+end
+
+function BpChargeABTestView:_statItemOnClick(params)
+	if params then
+		local itemType, itemId = params[1], params[2]
+
+		BpController.instance:statItemClick(itemType, itemId, self.viewName)
+	end
+end
+
+function BpChargeABTestView:_onJpBtn1Click()
+	ViewMgr.instance:openView(ViewName.LawDescriptionView, {
+		id = 19001
+	})
+end
+
+function BpChargeABTestView:_onJpBtn2Click()
+	ViewMgr.instance:openView(ViewName.LawDescriptionView, {
+		id = 19002
+	})
 end
 
 return BpChargeABTestView

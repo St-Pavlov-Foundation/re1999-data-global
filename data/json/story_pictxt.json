@@ -4366,5 +4366,41 @@
     "de": "",
     "fr": "",
     "thai": ""
+  },
+  {
+    "id": 3901,
+    "fontType": 1,
+    "zh": "\n\n\n\n\n\n<size=36><b>……已多次去信水上运动会源起之地，久未有回音。</b></size>",
+    "tw": "\n\n\n\n\n\n<size=36><b>……已多次去信水上運動會源起之地，久未有回音。</b></size>",
+    "en": "\n\n\n\n\n<size=36><b>Many times have we sought to restore contact with the once hosts of the Aquatic Games, yet we have heard nothing from them.</b></size>",
+    "kr": "\n\n\n\n\n\n<size=36><b>...수상 대회 발원지에 벌써 수차례 편지를 보냈는데 좀처럼 답신이 없어.</b></size>",
+    "jp": "\n\n\n\n<size=34>「…水上運動会発祥の地へ何度も手紙を送ったのだけど、返事はなかったわ」</size>",
+    "de": "",
+    "fr": "",
+    "thai": ""
+  },
+  {
+    "id": 3902,
+    "fontType": 1,
+    "zh": "\n\n\n\n\n\n<size=36><b>\n……那是离开希腊城邦的一族，请带上君主的信物，前往他们的生息之地——</b></size>",
+    "tw": "\n\n\n\n\n\n<size=36><b>\n……那是離開希臘城邦的一族，請帶上君主的信物，前往他們的生息之地——</b></size>",
+    "en": "\n\n\n\n\n\n\n<size=36><b>\nIts people came from a Greek city-state long ago. You would have my deepest gratitude should you take this token of their leader and journey to their island home—</b></size>",
+    "kr": "\n\n\n\n\n\n<size=36><b>\n...그들은 그리스 도시 국가를 떠난 일족이야. 군주의 증표를 가지고 그들의 터전...</b></size>",
+    "jp": "\n\n\n\n<size=34>\n「…そこにいるのは、ギリシアを離れた一族。君主の印を持って、彼らの住まう地へ――」</size>",
+    "de": "",
+    "fr": "",
+    "thai": ""
+  },
+  {
+    "id": 3903,
+    "fontType": 1,
+    "zh": "\n\n\n\n\n\n\n\n\n\n\n<size=36><b><color=red>火山岛</color>，查明失联真相。</b></size>",
+    "tw": "\n\n\n\n\n\n\n\n\n\n\n<size=36><b><color=red>火山島</color>，查明失聯真相。</b></size>",
+    "en": "\n\n\n\n\n\n\n\n\n\n\n\n<size=36><b><color=red>Ephaistonos</color>, as it is now called, and learn how they fare.</b></size>",
+    "kr": "\n\n\n\n\n\n\n\n\n\n\n<size=36><b><color=red>에파이스토노스에</color> 가서 연락이 끊긴 이유를 조사해 줘.</b></size>",
+    "jp": "\n\n\n\n\n\n\n\n<size=34>「<color=red>火山島</color>へ向かって、消息を絶った真相を突き止めて欲しい」</size>",
+    "de": "",
+    "fr": "",
+    "thai": ""
   }
 ]

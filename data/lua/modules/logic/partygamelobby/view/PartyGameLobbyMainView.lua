@@ -82,10 +82,17 @@ function PartyGameLobbyMainView:_onExitParty()
 end
 
 function PartyGameLobbyMainView:_onEnterMainSceneDone()
-	VersionActivity3_4EnterController.instance:directOpenVersionActivityEnterView(VersionActivity3_4Enum.ActivityId.PartyGame)
+	VersionActivity3_9EnterController.instance:directOpenVersionActivityEnterView(VersionActivity3_9Enum.ActivityId.V3_A9_PartyGame)
 end
 
 function PartyGameLobbyMainView:_editableInitView()
+	self._btntrialplay = gohelper.findChildButtonWithAudio(self.viewGO, "go_topleft/#btn_trialplay")
+
+	if self._btntrialplay then
+		self._btntrialplay:AddClickListener(self._btnTrialPlayerOnClick, self)
+		gohelper.setActive(self._btntrialplay, false)
+	end
+
 	local itemRes = self.viewContainer:getSetting().otherRes.joystick
 	local go = self.viewContainer:getResInst(itemRes, self._gojoystick)
 
@@ -312,8 +319,14 @@ function PartyGameLobbyMainView:onClose()
 	end
 end
 
-function PartyGameLobbyMainView:onDestroyView()
+function PartyGameLobbyMainView:_btnTrialPlayerOnClick()
 	return
+end
+
+function PartyGameLobbyMainView:onDestroyView()
+	if self._btntrialplay then
+		self._btntrialplay:RemoveClickListener()
+	end
 end
 
 return PartyGameLobbyMainView

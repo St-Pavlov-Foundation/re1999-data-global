@@ -1,0 +1,20 @@
+[
+  {
+    "group": 101,
+    "icon": "v3a9_racing_talentskill1",
+    "name": "language_10134305",
+    "desc": "language_10134306"
+  },
+  {
+    "group": 102,
+    "icon": "v3a9_racing_talentskill3",
+    "name": "language_10134307",
+    "desc": "language_10134308"
+  },
+  {
+    "group": 103,
+    "icon": "v3a9_racing_talentskill2",
+    "name": "language_10134309",
+    "desc": "language_10134310"
+  }
+]

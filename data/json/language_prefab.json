@@ -1109,7 +1109,7 @@
   },
   {
     "id": "p_herogroup_current",
-    "lang": "language_10030386"
+    "lang": "language_90001090"
   },
   {
     "id": "p_herogroup_aid",
@@ -9353,7 +9353,7 @@
   },
   {
     "id": "p_versionactivity_1_5_enterview_txt_Activity5",
-    "lang": "language_10005087"
+    "lang": "language_10000083"
   },
   {
     "id": "p_versionactivity_1_5_enterview_txt_Activity6",
@@ -25265,7 +25265,7 @@
   },
   {
     "id": "p_bpface_skinfestivalview_txt_title2",
-    "lang": "language_10131709"
+    "lang": "language_10134406"
   },
   {
     "id": "p_bpface_skinfestivalview_txt_title3",
@@ -26681,7 +26681,7 @@
   },
   {
     "id": "p_v3a4_partygame_help_15_txt_1",
-    "lang": "language_10113004"
+    "lang": "language_10133398"
   },
   {
     "id": "p_v3a4_partygame_help_16_txt_1",
@@ -28149,7 +28149,7 @@
   },
   {
     "id": "p_bpfaceview_txt_desc",
-    "lang": "language_10131710"
+    "lang": "language_10125449"
   },
   {
     "id": "p_bpfaceview_txt_title",
@@ -29594,6 +29594,590 @@
   {
     "id": "p_sp02_atomicheart_colorgameview_txt_title3",
     "lang": "language_10125705"
+  },
+  {
+    "id": "p_v3a9_fivestarsupgradeview_txt_dec",
+    "lang": "language_10133399"
+  },
+  {
+    "id": "p_v3a9_fivestarsupgradeview_txt_tips1",
+    "lang": "language_10133400"
+  },
+  {
+    "id": "p_v3a9_storeview_txt_title1",
+    "lang": "language_10133401"
+  },
+  {
+    "id": "p_v3a9_storeview_txt_title2",
+    "lang": "language_10133402"
+  },
+  {
+    "id": "p_v3a9_storeview_txt_title3",
+    "lang": "language_10133403"
+  },
+  {
+    "id": "p_settingsfightview_cardDetail",
+    "lang": "language_10133404"
+  },
+  {
+    "id": "p_rougemainview_txt_activityTask",
+    "lang": "language_10133405"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_tab1",
+    "lang": "language_10133406"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_tab2",
+    "lang": "language_10133407"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_process_1",
+    "lang": "language_10133408"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_process_2",
+    "lang": "language_10133409"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_process_3",
+    "lang": "language_10133410"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_random",
+    "lang": "language_10090433"
+  },
+  {
+    "id": "p_partygame_trialplayview_txt_start",
+    "lang": "language_10133411"
+  },
+  {
+    "id": "p_partygame_mainview_txt_trialplay",
+    "lang": "language_10133412"
+  },
+  {
+    "id": "p_v3a9_versionsummonselfselectsixhalfview_txt_dec",
+    "lang": "language_10133413"
+  },
+  {
+    "id": "p_v3a9_versionsummonhuidiaolanhalfview_txt_name",
+    "lang": "language_10097648"
+  },
+  {
+    "id": "p_v3a9_versionsummonwumingzhehalfview_txt_name",
+    "lang": "language_10120029"
+  },
+  {
+    "id": "p_v3a9_versionsummonyamihalfview_txt_name",
+    "lang": "language_10062240"
+  },
+  {
+    "id": "p_v3a9_activityinsightshowview_txt_item1",
+    "lang": "language_10120488"
+  },
+  {
+    "id": "p_v3a9_activityinsightshowview_txt_item2",
+    "lang": "language_10054006"
+  },
+  {
+    "id": "p_v3a9_activityinsightshowview_txt_item3",
+    "lang": "language_10054002"
+  },
+  {
+    "id": "p_v3a9_racing_mainview_txt_talent",
+    "lang": "language_10133414"
+  },
+  {
+    "id": "p_v3a9_racing_mainview_txt_start",
+    "lang": "language_10133415"
+  },
+  {
+    "id": "p_v3a9_racing_mainview_txt_best",
+    "lang": "language_10133416"
+  },
+  {
+    "id": "p_turnback3_progressview_txt_rewardTitle",
+    "lang": "language_10132715"
+  },
+  {
+    "id": "p_turnbacknewprogressview_txt_newdec",
+    "lang": "language_10133417"
+  },
+  {
+    "id": "p_turnbacknewprogressview_txt_newdec2",
+    "lang": "language_10132714"
+  },
+  {
+    "id": "p_turnbacknewprogressview_txt_rest",
+    "lang": "language_10133418"
+  },
+  {
+    "id": "p_bpchargeview_new_txt_All",
+    "lang": "language_10133419"
+  },
+  {
+    "id": "p_bpchargeview_new_txt_Normal",
+    "lang": "language_10133420"
+  },
+  {
+    "id": "p_bpchargeview_new_txt_Extra",
+    "lang": "language_10133421"
+  },
+  {
+    "id": "p_turnback3_returnrewardview_txt_canget",
+    "lang": "language_10133422"
+  },
+  {
+    "id": "p_turnback3_returnrewardview_txt_lock",
+    "lang": "language_10133423"
+  },
+  {
+    "id": "p_turnback3_returnrewardview_txt_desc",
+    "lang": "language_10133424"
+  },
+  {
+    "id": "p_v3a9_versionsummonheduoniehalfview_txt_name",
+    "lang": "language_10133287"
+  },
+  {
+    "id": "p_return4_signinview_txt2",
+    "lang": "language_10133425"
+  },
+  {
+    "id": "p_v3a9_racing_recordview_txt_again",
+    "lang": "language_10133426"
+  },
+  {
+    "id": "p_v3a9_racing_recordview_txt_exit",
+    "lang": "language_10030881"
+  },
+  {
+    "id": "p_v3a9_racing_recordview_txt_reward",
+    "lang": "language_10133427"
+  },
+  {
+    "id": "p_v3a9_racing_rolelistview_txt_start",
+    "lang": "language_10133428"
+  },
+  {
+    "id": "p_characterbackpackview_destinytype",
+    "lang": "language_10133429"
+  },
+  {
+    "id": "p_characterbackpackview_destinytag1",
+    "lang": "language_10058794"
+  },
+  {
+    "id": "p_characterbackpackview_destinytag2",
+    "lang": "language_10133430"
+  },
+  {
+    "id": "p_v3a9_linkgift_fullview_txt_tag",
+    "lang": "language_10133431"
+  },
+  {
+    "id": "p_v3a9_linkgift_fullview_txt_tips",
+    "lang": "language_10133432"
+  },
+  {
+    "id": "p_v3a9_linkgift_fullview_txt_dec",
+    "lang": "language_10133433"
+  },
+  {
+    "id": "p_v3a9_bird_announce_name",
+    "lang": "language_10133434"
+  },
+  {
+    "id": "p_v3a9_bird_announce_desc",
+    "lang": "language_10133435"
+  },
+  {
+    "id": "p_v3a9_clueview_txt_1",
+    "lang": "language_10133436"
+  },
+  {
+    "id": "p_v3a9_clueview_txt_2",
+    "lang": "language_90016122"
+  },
+  {
+    "id": "p_v3a9_clueview_txt_3",
+    "lang": "language_10133437"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_1",
+    "lang": "language_10133438"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_2",
+    "lang": "language_10133439"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_3",
+    "lang": "language_10133440"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_4",
+    "lang": "language_10133441"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_5",
+    "lang": "language_10133442"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_6",
+    "lang": "language_10133443"
+  },
+  {
+    "id": "p_v3a9_rolestorygameview_txt_1",
+    "lang": "language_10133286"
+  },
+  {
+    "id": "p_v3a9_rolestorygameview_txt_2",
+    "lang": "language_10133444"
+  },
+  {
+    "id": "p_v3a9_rolestoryinteractitem_txt_1",
+    "lang": "language_90016121"
+  },
+  {
+    "id": "p_v3a9_rolestoryinteractitem_txt_2",
+    "lang": "language_10133445"
+  },
+  {
+    "id": "p_v3a9_rolestoryinteractitem_txt_3",
+    "lang": "language_10031845"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_1",
+    "lang": "language_10133446"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_2",
+    "lang": "language_10133447"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_3",
+    "lang": "language_10133448"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_4",
+    "lang": "language_10133449"
+  },
+  {
+    "id": "p_v3a9_rolestoryinteractitem_txt_4",
+    "lang": "language_10133450"
+  },
+  {
+    "id": "p_characterbackpacksearchfilterview_destinytitle",
+    "lang": "language_10133429"
+  },
+  {
+    "id": "p_characterbackpacksearchfilterview_destinytitleEn",
+    "lang": "language_10133451"
+  },
+  {
+    "id": "p_characterbackpacksearchfilterview_destinyinfo1",
+    "lang": "language_10058794"
+  },
+  {
+    "id": "p_characterbackpacksearchfilterview_destinyinfo2",
+    "lang": "language_10133430"
+  },
+  {
+    "id": "p_cloudredemption_detailsview_txt1",
+    "lang": "language_10119313"
+  },
+  {
+    "id": "p_cloudredemption_detailsview_txt2",
+    "lang": "language_10133452"
+  },
+  {
+    "id": "p_cloudredemption_detailsview_txt_reset",
+    "lang": "language_10133453"
+  },
+  {
+    "id": "p_return4_signinview_txt1",
+    "lang": "language_10133454"
+  },
+  {
+    "id": "p_return4_signinview_txt3",
+    "lang": "language_10133455"
+  },
+  {
+    "id": "handbookskin_festival_harvest",
+    "lang": "language_10133456"
+  },
+  {
+    "id": "p_dungeonelementrecheckview_txt_recheck",
+    "lang": "language_10133457"
+  },
+  {
+    "id": "p_dungeonelementrecheckview_txt_recheckEn",
+    "lang": "language_10133458"
+  },
+  {
+    "id": "p_v3a9_naxisuosigameview_txt_Tips",
+    "lang": "language_10133459"
+  },
+  {
+    "id": "p_v3a9_flappybirdgameview_txt_1",
+    "lang": "language_90016112"
+  },
+  {
+    "id": "p_v3a9_flappybirdgameview_txt_2",
+    "lang": "language_10133460"
+  },
+  {
+    "id": "p_v3a9_flappybirdmainview_txt_go",
+    "lang": "language_10133461"
+  },
+  {
+    "id": "p_v3a9_flappybirdmainview_txt_scoremax",
+    "lang": "language_10133462"
+  },
+  {
+    "id": "p_v3a9_flappybirdmainview_txt_modulemax",
+    "lang": "language_10133463"
+  },
+  {
+    "id": "p_v3a9_activityinsightshowview_txt_desc",
+    "lang": "language_10132729"
+  },
+  {
+    "id": "p_v3a9_activityinsightshowview_txt_tips1",
+    "lang": "language_10133464"
+  },
+  {
+    "id": "p_return4_rewardview_txt_allcliam",
+    "lang": "language_10133465"
+  },
+  {
+    "id": "p_v3a9_bduck_linage_tag_txt1",
+    "lang": "language_10133431"
+  },
+  {
+    "id": "p_v3a9_bduck_linage_package_txt1",
+    "lang": "language_10133432"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_s",
+    "lang": "language_10132292"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_a",
+    "lang": "language_90016124"
+  },
+  {
+    "id": "p_v3a9_resultview_txt_b",
+    "lang": "language_10132289"
+  },
+  {
+    "id": "p_return4_doubleview_txt_desc",
+    "lang": "language_10133466"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_5",
+    "lang": "language_10133467"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_6",
+    "lang": "language_10133468"
+  },
+  {
+    "id": "p_v3a9_bossrush_scoreview_txt_title",
+    "lang": "language_10133469"
+  },
+  {
+    "id": "p_v3a9_bossrush_enterview_txt_Go",
+    "lang": "language_10133470"
+  },
+  {
+    "id": "p_v3a9_versionsummonnaxisuosihalfview_txt_name",
+    "lang": "language_10133290"
+  },
+  {
+    "id": "p_return4_doubleview_txt_double",
+    "lang": "language_10133471"
+  },
+  {
+    "id": "p_v3a9_bossrushmainview_txt_TotalScore",
+    "lang": "language_10133472"
+  },
+  {
+    "id": "p_v3a9_bossrushmainview_txt_PastScore",
+    "lang": "language_10133473"
+  },
+  {
+    "id": "p_v3a9_bossrushmainview_txt_Tab1_1",
+    "lang": "language_10133474"
+  },
+  {
+    "id": "p_v3a9_bossrushmainview_txt_Tab1_2",
+    "lang": "language_10133475"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_Score",
+    "lang": "language_90016119"
+  },
+  {
+    "id": "p_return4_rewardview_txt",
+    "lang": "language_10133476"
+  },
+  {
+    "id": "p_v3a9_stone_pickchoiceview_txt_title_7",
+    "lang": "language_10133477"
+  },
+  {
+    "id": "p_v3a9_hedonegameview_txt_damages",
+    "lang": "language_10133478"
+  },
+  {
+    "id": "p_v3a9_hedonegameview_txt_time",
+    "lang": "language_10133479"
+  },
+  {
+    "id": "p_v3a9_hedonegameview_txt_kill",
+    "lang": "language_10133480"
+  },
+  {
+    "id": "p_v3a9_gamebottomview_txt",
+    "lang": "language_10133481"
+  },
+  {
+    "id": "p_v3a9_racingrecordview_txt_title",
+    "lang": "language_10133482"
+  },
+  {
+    "id": "p_v3a9_gamechangeview_txt",
+    "lang": "language_10133483"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_text",
+    "lang": "language_10133484"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_TeamLvl",
+    "lang": "language_10133485"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_txt_TeamLvlS",
+    "lang": "language_10133486"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_txt_empty",
+    "lang": "language_10133487"
+  },
+  {
+    "id": "p_v3a9_racingmainview_txt_tag",
+    "lang": "language_10029341"
+  },
+  {
+    "id": "p_v3a9_racingresultview_txt_task",
+    "lang": "language_10133488"
+  },
+  {
+    "id": "p_v3a9_hedonegameview_txt_title",
+    "lang": "language_10133489"
+  },
+  {
+    "id": "p_v3a9_dungeonmapview_txt",
+    "lang": "language_10132728"
+  },
+  {
+    "id": "p_v3a9_dungeonmapview_txt_1",
+    "lang": "language_10133490"
+  },
+  {
+    "id": "p_return4_rewardview_txt_hasget",
+    "lang": "language_10133491"
+  },
+  {
+    "id": "p_return4_rewardview_txt_lock",
+    "lang": "language_10133492"
+  },
+  {
+    "id": "p_v3a9_warmup_txt_Reward",
+    "lang": "language_10133493"
+  },
+  {
+    "id": "p_v3a9_warmup_txt_WrongChannel",
+    "lang": "language_10133494"
+  },
+  {
+    "id": "p_v3a9_warmup_txt_tips",
+    "lang": "language_10133495"
+  },
+  {
+    "id": "p_return4_rewardview_txt_canget",
+    "lang": "language_10133496"
+  },
+  {
+    "id": "p_cloudredemption_detailsview_txt_readpreset",
+    "lang": "language_10133497"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_epandbond_tip",
+    "lang": ""
+  },
+  {
+    "id": "p_v3a9_bossrush_help_1_txt_1",
+    "lang": "language_10133498"
+  },
+  {
+    "id": "p_v3a9_bossrush_help_1_txt_2",
+    "lang": "language_10133499"
+  },
+  {
+    "id": "p_v3a9_bossrush_help_2_txt_1",
+    "lang": "language_10133500"
+  },
+  {
+    "id": "p_v3a9_bossrush_help_2_txt_2",
+    "lang": "language_10133501"
+  },
+  {
+    "id": "p_v3a9_bossrush_help_3_txt_1",
+    "lang": "language_10133502"
+  },
+  {
+    "id": "p_v3a9_bossrush_help_3_txt_2",
+    "lang": "language_10133503"
+  },
+  {
+    "id": "p_v3a9_racing_mainview_txt_talent_1",
+    "lang": "language_10133504"
+  },
+  {
+    "id": "p_v3a9_racing_mainview_txt_talent_2",
+    "lang": "language_10133505"
+  },
+  {
+    "id": "p_v3a9_racing_talentpanel_txt_lock",
+    "lang": "language_10133506"
+  },
+  {
+    "id": "p_v3a9_racing_rolelistitem_txt_powerspeed_name",
+    "lang": "language_10133507"
+  },
+  {
+    "id": "p_v3a9_bduck_buy_tips",
+    "lang": "language_10030540"
+  },
+  {
+    "id": "p_v3a9_flappybirdmainview_txt_scoremax_single",
+    "lang": "language_90016113"
+  },
+  {
+    "id": "p_v3a9_flappybirdmainview_txt_modulemax_single",
+    "lang": "language_90016114"
+  },
+  {
+    "id": "p_v3a9_dormitorymode_employeedetailpanel_txt_skill",
+    "lang": "language_90016115"
+  },
+  {
+    "id": "p_V3a9_BossRush_LevelDetailView_txt_Team",
+    "lang": "language_90016120"
   },
   {
     "id": "p_rouge2_resultreview_txt_confirm_overseas",

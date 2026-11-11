@@ -1,6 +1,6 @@
 ﻿-- chunkname: @modules/logic/common/obj/LuaPingObj.lua
 
-module("modules.logic.common.model.LuaPingObj", package.seeall)
+module("modules.logic.common.obj.LuaPingObj", package.seeall)
 require("tolua.reflection")
 tolua.loadassembly("UnityEngine.CoreModule")
 

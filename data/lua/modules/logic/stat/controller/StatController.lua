@@ -58,10 +58,6 @@ function StatController:track(eventName, properties)
 	for propertyName, param in pairs(properties) do
 		local definedType = StatEnum.PropertyTypes[propertyName]
 
-		if not string.nilorempty(definedType) and type(param) ~= SDKDataTrackMgr.DefinedTypeToLuaType[definedType] then
-			logError(string.format("埋点 属性类型不一致, propertyName: %s, param: %s, currentType: %s, definedType: %s", tostring(propertyName), tostring(param), type(param), SDKDataTrackMgr.DefinedTypeToLuaType[definedType]))
-		end
-
 		if definedType == "array" or definedType == "list" then
 			JsonUtil.markAsArray(param)
 		end

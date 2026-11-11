@@ -6,16 +6,18 @@ local lua_turnback_drop = {}
 local fields = {
 	listenerParam = 5,
 	name = 3,
-	jumpId = 6,
+	showTxt = 8,
 	type = 4,
 	id = 1,
 	picPath = 7,
+	jumpId = 6,
 	level = 2
 }
 local primaryKey = {
 	"id"
 }
 local mlStringKey = {
+	showTxt = 2,
 	name = 1
 }
 

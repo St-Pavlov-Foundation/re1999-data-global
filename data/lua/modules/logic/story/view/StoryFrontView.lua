@@ -619,8 +619,6 @@ function StoryFrontView:_onFullTextShowFinished()
 end
 
 function StoryFrontView:_onUpdateUI(param)
-	self:_killBlurId()
-
 	local normalstep = param.stepType == StoryEnum.StepType.Normal
 	local color1 = normalstep and "#FFFFFF" or "#292218"
 	local color2 = normalstep and "#FFFFFF" or "#333333"
@@ -965,6 +963,10 @@ function StoryFrontView:resetRightBtnPos()
 		recthelper.setAnchorX(self._gobtnright.transform, -62)
 		gohelper.setActive(self._goshadow, false)
 	end
+end
+
+function StoryFrontView:getFrontItem()
+	return self._frontItem
 end
 
 function StoryFrontView:onDestroyView()

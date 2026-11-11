@@ -6,8 +6,30 @@ local ConnectAliveMgr = class("ConnectAliveMgr")
 
 function ConnectAliveMgr:ctor()
 	self._isConnected = false
+	self._isUseAccelerating = false
+	self._acceleratingFailCount = 0
 
 	LuaEventSystem.addEventMechanism(self)
+end
+
+function ConnectAliveMgr:isAcceleratingFailToMuch()
+	return self._acceleratingFailCount > 2
+end
+
+function ConnectAliveMgr:getUseAccelerating()
+	return self._isUseAccelerating
+end
+
+function ConnectAliveMgr:setUseAccelerating(useAccelerating)
+	self._isUseAccelerating = useAccelerating
+
+	if self._isUseAccelerating then
+		logNormal("<color=#00FF00>ConnectAliveMgr:setUseAccelerating(true)</color>")
+		ZProj.LinkBoostController.Instance:Setup()
+	else
+		logNormal("<color=#00FF00>ConnectAliveMgr:setUseAccelerating(false)</color>")
+		ZProj.LinkBoostController.Instance:Close()
+	end
 end
 
 function ConnectAliveMgr:init()
@@ -198,11 +220,18 @@ function ConnectAliveMgr:_onLoginDone(isSuccess)
 		self._isConnected = true
 
 		self._keepAliveFlow:start(self._connectLoginContext)
+
+		self._acceleratingFailCount = 0
 	else
 		self._isConnected = false
 
 		logNormal("<color=red>ConnectAliveMgr:_onLoginDone() fail </color>")
 		LuaSocketMgr.instance:endConnect()
+
+		if self._isUseAccelerating then
+			self:setUseAccelerating(false)
+			LuaSocketMgr.instance:reInit()
+		end
 	end
 
 	if self._loginCallback then
@@ -250,10 +279,12 @@ function ConnectAliveMgr:_onLostConnect(isSuccess)
 		logNormal("<color=orange>断线自动重连成功</color>")
 
 		self._isConnected = true
+		self._acceleratingFailCount = 0
 
 		self._keepAliveFlow:start(self._connectLoginContext)
 		ConnectAliveMgr.instance:dispatchEvent(ConnectEvent.OnReconnectSucc_def)
 	else
+		self._acceleratingFailCount = self._acceleratingFailCount + 1
 		self._isConnected = false
 
 		logNormal("<color=orange>断线了，需要用户操作重连</color>")
@@ -273,10 +304,12 @@ function ConnectAliveMgr:_onReconnectDone(isSuccess)
 		logNormal("<color=#00FF00>用户主动重连成功</color>")
 
 		self._isConnected = true
+		self._acceleratingFailCount = 0
 
 		self._keepAliveFlow:start(self._connectLoginContext)
 		ConnectAliveMgr.instance:dispatchEvent(ConnectEvent.OnReconnectSucc)
 	else
+		self._acceleratingFailCount = self._acceleratingFailCount + 1
 		self._isConnected = false
 
 		logNormal("<color=#00FF00>用户主动重连失败，需要用户再次操作重连</color>")

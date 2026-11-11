@@ -817,5 +817,23 @@
       "jp",
       "kr"
     ]
+  },
+  {
+    "name": "3_9_pv",
+    "supportLang": [
+      "en",
+      "zh",
+      "jp",
+      "kr"
+    ]
+  },
+  {
+    "name": "v3a9_opening_1",
+    "supportLang": [
+      "en",
+      "zh",
+      "jp",
+      "kr"
+    ]
   }
 ]

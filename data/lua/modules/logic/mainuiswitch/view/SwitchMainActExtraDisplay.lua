@@ -4,6 +4,36 @@ module("modules.logic.mainuiswitch.view.SwitchMainActExtraDisplay", package.seea
 
 local SwitchMainActExtraDisplay = class("SwitchMainActExtraDisplay", BaseView)
 
+function SwitchMainActExtraDisplay:_refreshCommonActBtn(id)
+	gohelper.setActive(self._btnrolestory, true)
+
+	local actId = self:_getBindActivityId(id)
+	local activityConfig = ActivityConfig.instance:getActivityCo(actId)
+
+	self:_roleStoryLoadImage(activityConfig.extraDisplayIcon, self.onLoadImage, self)
+
+	self._txtrolestory.text = ""
+
+	local activityCo = ActivityConfig.instance:getActivityCo(actId)
+
+	RedDotController.instance:addRedDot(self._gorolestoryred, activityCo.redDotId)
+
+	local hasNew = ActivityStageHelper.checkOneActivityStageHasChange(actId)
+
+	gohelper.setActive(self._gorolestorynew, hasNew)
+	gohelper.setActive(self._gorolestoryred, not hasNew)
+end
+
+function SwitchMainActExtraDisplay:_roleStoryLoadImage(path, callback, callbackTarget)
+	if string.nilorempty(path) then
+		logError("MainActExtraDisplay:_roleStoryLoadImage path nil")
+
+		return
+	end
+
+	self._simagerolestory:LoadImage(path, callback, callbackTarget)
+end
+
 function SwitchMainActExtraDisplay:onInitView()
 	self._goright = gohelper.findChild(self.viewGO, "right")
 	self._btnrolestory = gohelper.findChildButton(self.viewGO, "right/#btn_rolestory")
@@ -544,9 +574,9 @@ function SwitchMainActExtraDisplay:checkShowActivityEnter()
 			logError("SwitchMainActExtraDisplay 活动没有对应的handler id:" .. tostring(v.id))
 		end
 
-		if handler and handler(self) then
+		if handler and handler(self, v.id) then
 			local getStartTimeHandler = self._actGetStartTimeHandler[v.id]
-			local time = getStartTimeHandler(self)
+			local time = getStartTimeHandler(self, v.id)
 
 			if lastStartTime <= time then
 				lastStartTime = time
@@ -600,7 +630,7 @@ function SwitchMainActExtraDisplay:_refreshBtns()
 	local handler = self._actRefreshBtnHandler[self.activityShowState]
 
 	if handler then
-		handler(self)
+		handler(self, self.activityShowState)
 	end
 end
 

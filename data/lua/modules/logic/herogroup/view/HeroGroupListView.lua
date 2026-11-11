@@ -453,6 +453,8 @@ function HeroGroupListView:_onEndDrag(param, pointerEventData)
 
 		HeroSingleGroupModel.instance:swap(index, dragToIndex)
 
+		local _, assistMo = HeroGroupModel.instance:getAssistMo()
+		local isNeedUpdate = assistMo and (assistMo.id == index or assistMo.id == dragToIndex)
 		local newHeroUids = HeroSingleGroupModel.instance:getHeroUids()
 
 		for i, heroUid in ipairs(heroGroupMO.heroList) do
@@ -462,8 +464,14 @@ function HeroGroupListView:_onEndDrag(param, pointerEventData)
 				HeroGroupModel.instance:saveCurGroupData()
 				self:_updateHeroList()
 
+				isNeedUpdate = nil
+
 				break
 			end
+		end
+
+		if isNeedUpdate then
+			self:_updateHeroList()
 		end
 	end, self)
 end
@@ -501,8 +509,16 @@ function HeroGroupListView:_updateHeroList()
 	local groupFightView = self.viewContainer:getHeroGroupFightView()
 	local isReplay = groupFightView:isReplayMode()
 
+	self:_checkAssistHero()
+
+	local _, assistMo = HeroGroupModel.instance:getAssistMo()
+
 	for i, heroItem in ipairs(self._heroItemList) do
 		local mo = HeroSingleGroupModel.instance:getById(i)
+
+		if assistMo and assistMo.id == i then
+			mo = assistMo
+		end
 
 		heroItem:onUpdateMO(mo)
 
@@ -515,6 +531,34 @@ function HeroGroupListView:_updateHeroList()
 				HeroGroupController.instance:dispatchEvent(HeroGroupEvent.OnThirdPosOpen)
 			elseif i == 4 then
 				HeroGroupController.instance:dispatchEvent(HeroGroupEvent.OnFourthPosOpen)
+			end
+		end
+	end
+end
+
+function HeroGroupListView:_checkAssistHero()
+	local _, assistMo = HeroGroupModel.instance:getAssistMo()
+
+	if not assistMo or not assistMo.assistMo then
+		return
+	end
+
+	local assistHeroId = assistMo.assistMo.heroId
+
+	if not assistHeroId then
+		return
+	end
+
+	local heroList = HeroSingleGroupModel.instance:getList()
+
+	if heroList then
+		for _, heroMo in pairs(heroList) do
+			if heroMo.heroUid and heroMo.heroUid ~= "0" and assistMo.heroUid ~= heroMo.heroUid then
+				local _heroMo = HeroModel.instance:getById(heroMo.heroUid)
+
+				if _heroMo and assistHeroId == _heroMo.heroId and heroMo.id ~= assistMo.id then
+					assistMo:swapAssist(assistMo.assistMo, heroMo.id)
+				end
 			end
 		end
 	end

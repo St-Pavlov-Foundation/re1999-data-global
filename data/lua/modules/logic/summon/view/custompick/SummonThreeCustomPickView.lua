@@ -95,6 +95,7 @@ function SummonThreeCustomPickView:_editableInitView()
 		characteritem.go = gohelper.findChild(self.viewGO, path)
 		characteritem.imagecareer = gohelper.findChildImage(characteritem.go, "image_career")
 		characteritem.txtnamecn = gohelper.findChildText(characteritem.go, "txt_namecn")
+		characteritem.txtnamecn_kr = gohelper.findChildText(characteritem.go, "txt_namecn_kr")
 		characteritem.btndetail = gohelper.findChildButtonWithAudio(characteritem.go, "btn_detail", AudioEnum.UI.play_ui_action_explore)
 		characteritem.gorole = gohelper.findChild(self.viewGO, "#go_ui/current/#go_selected/#go_role" .. indexStr)
 		characteritem.simagehero = gohelper.findChildSingleImage(characteritem.gorole, "#simage_role" .. indexStr)
@@ -401,6 +402,10 @@ function SummonThreeCustomPickView:refreshPickHero(poolId, index, heroId)
 			UISpriteSetMgr.instance:setCommonSprite(item.imagecareer, "lssx_" .. tostring(heroConfig.career))
 
 			item.txtnamecn.text = heroConfig.name
+
+			if item.txtnamecn_kr then
+				item.txtnamecn_kr.text = heroConfig.name
+			end
 
 			for j = 1, 6 do
 				gohelper.setActive(item.rares[j], j <= CharacterEnum.Star[heroConfig.rare])

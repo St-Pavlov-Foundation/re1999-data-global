@@ -109,6 +109,8 @@ function V3a2_BossRush_HandBookEnemyInfoView:onSelectMonsterChange(mo)
 	self.skinConfig = FightConfig.instance:getSkinCO(self.monsterConfig.skinId)
 
 	self:refreshUI()
+
+	self._scrollenemyinfo.verticalNormalizedPosition = 1
 end
 
 function V3a2_BossRush_HandBookEnemyInfoView:refreshUI()
@@ -475,7 +477,7 @@ function V3a2_BossRush_HandBookEnemyInfoView:_refreshStrategy()
 
 	gohelper.setActive(self._scrollstrategy.gameObject, true)
 
-	local strategy = self._handBookMo:getStrategy()
+	local strategy = BossRushConfig.instance:getBossRecommendStrategy(self.bossType)
 	local content = self._scrollstrategy.content
 
 	if not self._strategyRes then

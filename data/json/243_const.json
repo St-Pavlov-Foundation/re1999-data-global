@@ -1,0 +1,62 @@
+[
+  {
+    "activityId": 13920,
+    "id": 1,
+    "value": "3902",
+    "value2": ""
+  },
+  {
+    "activityId": 13920,
+    "id": 2,
+    "value": "",
+    "value2": "language_10134304"
+  },
+  {
+    "activityId": 13920,
+    "id": 3,
+    "value": "baseSpeed|baseAcceleration|maxSpeed",
+    "value2": ""
+  },
+  {
+    "activityId": 13920,
+    "id": 4,
+    "value": "203913",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 1,
+    "value": "3902",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 2,
+    "value": "10",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 3,
+    "value": "203911",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 4,
+    "value": "203912",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 5,
+    "value": "13912",
+    "value2": ""
+  },
+  {
+    "activityId": 13921,
+    "id": 6,
+    "value": "10",
+    "value2": ""
+  }
+]

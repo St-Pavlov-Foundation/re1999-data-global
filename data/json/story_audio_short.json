@@ -6048,6 +6048,230 @@
     "bankName_Overseas": ""
   },
   {
+    "id": 6215601,
+    "eventName": "play_hero3156_mainstory_39",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215602,
+    "eventName": "play_hero3156_mainstory_40",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215603,
+    "eventName": "play_hero3156_mainstory_41",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215604,
+    "eventName": "play_hero3156_mainstory_42",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215605,
+    "eventName": "play_hero3156_mainstory_43",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215606,
+    "eventName": "play_hero3156_mainstory_44",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215607,
+    "eventName": "play_hero3156_mainstory_45",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215608,
+    "eventName": "play_hero3156_mainstory_46",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215609,
+    "eventName": "play_hero3156_mainstory_47",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215610,
+    "eventName": "play_hero3156_mainstory_48",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215611,
+    "eventName": "play_hero3156_mainstory_49",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215612,
+    "eventName": "play_hero3156_mainstory_50",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215613,
+    "eventName": "play_hero3156_mainstory_51",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215614,
+    "eventName": "play_hero3156_mainstory_52",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215615,
+    "eventName": "play_hero3156_mainstory_53",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215616,
+    "eventName": "play_hero3156_mainstory_54",
+    "bankName": "hero3156_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215701,
+    "eventName": "play_hero3157_mainstory_39",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215702,
+    "eventName": "play_hero3157_mainstory_40",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215703,
+    "eventName": "play_hero3157_mainstory_41",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215704,
+    "eventName": "play_hero3157_mainstory_42",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215705,
+    "eventName": "play_hero3157_mainstory_43",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215706,
+    "eventName": "play_hero3157_mainstory_44",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215707,
+    "eventName": "play_hero3157_mainstory_45",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215708,
+    "eventName": "play_hero3157_mainstory_46",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215709,
+    "eventName": "play_hero3157_mainstory_47",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215710,
+    "eventName": "play_hero3157_mainstory_48",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215711,
+    "eventName": "play_hero3157_mainstory_49",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215712,
+    "eventName": "play_hero3157_mainstory_50",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215713,
+    "eventName": "play_hero3157_mainstory_51",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215714,
+    "eventName": "play_hero3157_mainstory_52",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215715,
+    "eventName": "play_hero3157_mainstory_53",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
+    "id": 6215716,
+    "eventName": "play_hero3157_mainstory_54",
+    "bankName": "hero3157_mainstory",
+    "eventName_Overseas": "",
+    "bankName_Overseas": ""
+  },
+  {
     "id": 612900001,
     "eventName": "play_activityvoc_plots01_npc613101_147",
     "bankName": "activityvoc_npc613101_s01_cikeshang",

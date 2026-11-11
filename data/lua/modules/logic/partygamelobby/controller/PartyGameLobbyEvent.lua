@@ -34,5 +34,7 @@ PartyGameLobbyEvent.PartyInviteRefusePush = _get()
 PartyGameLobbyEvent.GetInteractionPush = _get()
 PartyGameLobbyEvent.GetPosPush = _get()
 PartyGameLobbyEvent.ChangePlayerWearClothIds = _get()
+PartyGameLobbyEvent.TrialSelectFinish = _get()
+PartyGameLobbyEvent.TrialSelect = _get()
 
 return PartyGameLobbyEvent

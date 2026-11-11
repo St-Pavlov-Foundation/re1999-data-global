@@ -91,17 +91,17 @@
     "offline": 0
   },
   {
-    "type": 110,
-    "id": 109360001,
-    "typeName": "language_10121176",
-    "minType": 8,
-    "galleryBg": "sp02_bossrush_handbook_boss1",
+    "type": 108,
+    "id": 103370111,
+    "typeName": "language_10121110",
+    "minType": 6,
+    "galleryBg": "v3a7_bossrush_handbook_boss1",
     "point": "2500000|5000000|7500000|10000000",
     "pointExp": "200|200|50|50",
-    "recommendStrategy": "4#15",
+    "recommendStrategy": "3#9",
     "lurkNumber": 0,
-    "sort": 0,
-    "offline": 1
+    "sort": 1,
+    "offline": 0
   },
   {
     "type": 109,
@@ -117,16 +117,29 @@
     "offline": 0
   },
   {
-    "type": 108,
-    "id": 103370111,
-    "typeName": "language_10121110",
-    "minType": 6,
-    "galleryBg": "v3a7_bossrush_handbook_boss1",
+    "type": 110,
+    "id": 109360001,
+    "typeName": "language_10121176",
+    "minType": 8,
+    "galleryBg": "sp02_bossrush_handbook_boss1",
     "point": "2500000|5000000|7500000|10000000",
     "pointExp": "200|200|50|50",
-    "recommendStrategy": "3#9",
+    "recommendStrategy": "4#15",
     "lurkNumber": 0,
-    "sort": 1,
+    "sort": 0,
+    "offline": 1
+  },
+  {
+    "type": 111,
+    "id": 109390001,
+    "typeName": "language_10131687",
+    "minType": 4,
+    "galleryBg": "v3a9_bossrush_handbook_boss1",
+    "point": "2500000|5000000|7500000|10000000",
+    "pointExp": "200|200|50|50",
+    "recommendStrategy": "4#8",
+    "lurkNumber": 0,
+    "sort": 2,
     "offline": 0
   }
 ]

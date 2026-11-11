@@ -1,0 +1,130 @@
+[
+  {
+    "attrId": 1,
+    "name": "language_10061319",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 199999.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 2,
+    "name": "language_10133891",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 80.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 3,
+    "name": "language_10133892",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 199999.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 4,
+    "name": "language_10030330",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 199999.0,
+    "defaultValue": 200.0
+  },
+  {
+    "attrId": 5,
+    "name": "language_10130182",
+    "ownerType": 1,
+    "min": 0.0,
+    "max": 0.8,
+    "defaultValue": 0.05
+  },
+  {
+    "attrId": 6,
+    "name": "language_10130184",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 1.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 7,
+    "name": "language_10018006",
+    "ownerType": 2,
+    "min": 0.0,
+    "max": 0.8,
+    "defaultValue": 0.05
+  },
+  {
+    "attrId": 8,
+    "name": "language_10130185",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 1.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 9,
+    "name": "language_10133893",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 300.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 11,
+    "name": "language_10133894",
+    "ownerType": 1,
+    "min": 0.0,
+    "max": 300.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 12,
+    "name": "language_10133895",
+    "ownerType": 1,
+    "min": 1.0,
+    "max": 6.0,
+    "defaultValue": 1.0
+  },
+  {
+    "attrId": 10,
+    "name": "language_10133896",
+    "ownerType": 1,
+    "min": 0.0,
+    "max": 5.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 13,
+    "name": "language_10133897",
+    "ownerType": 2,
+    "min": -0.9,
+    "max": 10.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 14,
+    "name": "language_10133898",
+    "ownerType": 2,
+    "min": 0.0,
+    "max": 4.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 15,
+    "name": "language_10133899",
+    "ownerType": 2,
+    "min": 0.0,
+    "max": 10.0,
+    "defaultValue": 0.0
+  },
+  {
+    "attrId": 16,
+    "name": "language_10133900",
+    "ownerType": 0,
+    "min": 0.0,
+    "max": 200.0,
+    "defaultValue": 1.0
+  }
+]

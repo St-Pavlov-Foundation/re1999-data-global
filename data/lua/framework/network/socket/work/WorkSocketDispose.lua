@@ -5,10 +5,8 @@ module("framework.network.socket.work.WorkSocketDispose", package.seeall)
 local WorkSocketDispose = class("WorkSocketDispose", BaseWork)
 
 function WorkSocketDispose:onStart(context)
-	if SDKMgr.instance:isAccelerating() then
-		ZProj.LinkBoostController.Instance:Setup()
-	else
-		ZProj.LinkBoostController.Instance:Close()
+	if ConnectAliveMgr.instance:getUseAccelerating() and (SDKMgr.instance:isAccelerating() == false or ConnectAliveMgr.instance:isAcceleratingFailToMuch()) then
+		ConnectAliveMgr.instance:setUseAccelerating(false)
 	end
 
 	LuaSocketMgr.instance:reInit()

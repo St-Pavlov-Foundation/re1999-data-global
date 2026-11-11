@@ -48,7 +48,14 @@ function PartyGameLobbyInviteTipsItem:_btnagreeOnClick()
 	end
 
 	self._isDelete = true
-	self._isAgree = true
+
+	if PartyGameTrialController.instance:InTrial() then
+		self._isAgree = false
+
+		ToastController.instance:showToast(ToastEnum.PartyGame_InTrial)
+	else
+		self._isAgree = true
+	end
 
 	self:_exit()
 end

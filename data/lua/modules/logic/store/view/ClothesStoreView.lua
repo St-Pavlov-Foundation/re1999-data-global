@@ -140,7 +140,7 @@ function ClothesStoreView:_onClickBtnArrow()
 end
 
 function ClothesStoreView:_onClickBtnHide()
-	self:hideUI()
+	self:hideUI(false, false)
 
 	if self.skinId then
 		StatController.instance:track(StatEnum.EventName.ButtonClick, {
@@ -151,7 +151,9 @@ function ClothesStoreView:_onClickBtnHide()
 	end
 end
 
-function ClothesStoreView:hideUI(noAnim)
+function ClothesStoreView:hideUI(noAnim, isNotAutoClose)
+	self._isDefaultShowViewAutoClose = isNotAutoClose ~= false
+
 	if noAnim then
 		StoreController.instance:dispatchEvent(StoreEvent.PlayHideStoreAnim)
 		self:_startDefaultShowView()
@@ -289,6 +291,10 @@ function ClothesStoreView:_startDefaultShowView()
 	data.contentBg = self._goBgRoot
 	data.callback = self._showHideCallback
 	data.callbackObj = self
+
+	if self._isDefaultShowViewAutoClose == true then
+		data.viewShowTime = DecorateStoreEnum.DefaultViewShowTime
+	end
 
 	ViewMgr.instance:openView(ViewName.StoreSkinDefaultShowView, data)
 end
@@ -535,6 +541,12 @@ function ClothesStoreView:onClose()
 	self:removeEventCb(RedDotController.instance, RedDotEvent.RefreshClientCharacterDot, self._onRefreshRedDot, self)
 	BackpackController.instance:unregisterCallback(BackpackEvent.UpdateItemList, self._updateItemList, self)
 	TaskDispatcher.cancelTask(self._delayRefreshPrice, self)
+
+	if self.previewComp then
+		self.previewComp:clearSkin()
+
+		self.previewComp = nil
+	end
 end
 
 function ClothesStoreView:onUpdateParam()

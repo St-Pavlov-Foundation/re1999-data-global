@@ -1240,5 +1240,23 @@
     "audioLength": 101.0,
     "audioEvaluates": "language_10120206",
     "isNonLoop": 0
+  },
+  {
+    "id": 1013901,
+    "audio": 390001,
+    "isReport": 0,
+    "unlockCondition": "",
+    "itemId": 221291,
+    "defaultUnlock": 0,
+    "audioName": "language_10131954",
+    "audioNameEn": "Rekindled! Games of the Summer-Gold Sea",
+    "audioIntroduce": "language_10131955",
+    "audioBg": "102931_1",
+    "audioicon": "102931_2",
+    "sort": 0,
+    "audioType": 29,
+    "audioLength": 128.0,
+    "audioEvaluates": "language_10131956",
+    "isNonLoop": 0
   }
 ]

@@ -804,36 +804,6 @@
     "desc": "language_10062240"
   },
   {
-    "id": 5075,
-    "order": 0,
-    "equipId": 1571,
-    "desc": "language_10124952"
-  },
-  {
-    "id": 5076,
-    "order": 0,
-    "equipId": 1572,
-    "desc": "language_10124952"
-  },
-  {
-    "id": 5073,
-    "order": 0,
-    "equipId": 1573,
-    "desc": "language_10121144"
-  },
-  {
-    "id": 5074,
-    "order": 0,
-    "equipId": 1574,
-    "desc": "language_10120027"
-  },
-  {
-    "id": 4049,
-    "order": 0,
-    "equipId": 1449,
-    "desc": "language_10005346"
-  },
-  {
     "id": 5070,
     "order": 0,
     "equipId": 1568,
@@ -856,5 +826,53 @@
     "order": 0,
     "equipId": 1448,
     "desc": "language_10124915"
+  },
+  {
+    "id": 5073,
+    "order": 0,
+    "equipId": 1573,
+    "desc": "language_10121144"
+  },
+  {
+    "id": 5074,
+    "order": 0,
+    "equipId": 1574,
+    "desc": "language_10120027"
+  },
+  {
+    "id": 4049,
+    "order": 0,
+    "equipId": 1449,
+    "desc": "language_10005346"
+  },
+  {
+    "id": 5075,
+    "order": 0,
+    "equipId": 1571,
+    "desc": "language_10124952"
+  },
+  {
+    "id": 5076,
+    "order": 0,
+    "equipId": 1572,
+    "desc": "language_10124952"
+  },
+  {
+    "id": 4050,
+    "order": 0,
+    "equipId": 1450,
+    "desc": "language_10017945"
+  },
+  {
+    "id": 5077,
+    "order": 0,
+    "equipId": 1575,
+    "desc": "language_10133287"
+  },
+  {
+    "id": 5078,
+    "order": 0,
+    "equipId": 1576,
+    "desc": "language_10133290"
   }
 ]

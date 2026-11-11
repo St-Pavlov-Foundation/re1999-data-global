@@ -47,9 +47,7 @@ function SpineVoiceText:init(spineVoice, voiceConfig, txtContent, txtEnContent, 
 		gohelper.setActive(self._txtEnContent.gameObject, self._showEnContent)
 	end
 
-	self._isSpecialAudio = voiceConfig.audio == 13105104
-
-	if not self._showBg and self._isSpecialAudio then
+	if not self._showBg then
 		self._spineVoice:setBgVisible(false)
 	end
 
@@ -128,7 +126,7 @@ function SpineVoiceText:_showOneLang(contentList, startTime, txtContent)
 			end, nil, 0.01)
 			table.remove(contentList, 1)
 
-			if not self._showBg and self._isSpecialAudio then
+			if not self._showBg then
 				self._spineVoice:setBgVisible(true)
 			end
 		end

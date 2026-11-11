@@ -1,0 +1,82 @@
+[
+  {
+    "gameId": 13901,
+    "traceId": 101,
+    "name": "language_10133228",
+    "desc": "language_10133229",
+    "video": "v3a9_101Movie",
+    "map": "v3a9_racing_map_2",
+    "starCondition": "1|2#2|3#40",
+    "aiRacer": "111#112#113"
+  },
+  {
+    "gameId": 13902,
+    "traceId": 102,
+    "name": "language_10133230",
+    "desc": "language_10133231",
+    "video": "v3a9_102Movie",
+    "map": "v3a9_racing_map_2",
+    "starCondition": "1|2#2|3#60",
+    "aiRacer": "121#122#123"
+  },
+  {
+    "gameId": 13903,
+    "traceId": 105,
+    "name": "language_10133232",
+    "desc": "language_10133233",
+    "video": "v3a9_103Movie",
+    "map": "v3a9_racing_map_4",
+    "starCondition": "1|2#2|3#110",
+    "aiRacer": "131#132#133"
+  },
+  {
+    "gameId": 13904,
+    "traceId": 106,
+    "name": "language_10133234",
+    "desc": "language_10133235",
+    "video": "v3a9_104Movie",
+    "map": "v3a9_racing_map_4",
+    "starCondition": "1|2#2|3#100",
+    "aiRacer": "141#142#143"
+  },
+  {
+    "gameId": 13905,
+    "traceId": 103,
+    "name": "language_10133236",
+    "desc": "language_10133237",
+    "video": "v3a9_105Movie",
+    "map": "v3a9_racing_map_3",
+    "starCondition": "1|2#2|3#110",
+    "aiRacer": "151#152#153"
+  },
+  {
+    "gameId": 13906,
+    "traceId": 104,
+    "name": "language_10133238",
+    "desc": "language_10133239",
+    "video": "v3a9_106Movie",
+    "map": "v3a9_racing_map_3",
+    "starCondition": "1|2#2|3#120",
+    "aiRacer": "161#162#163"
+  },
+  {
+    "gameId": 13907,
+    "traceId": 107,
+    "name": "language_10133240",
+    "desc": "language_10133241",
+    "video": "v3a9_107Movie",
+    "map": "v3a9_racing_map_1",
+    "starCondition": "1|2#2|3#90",
+    "aiRacer": "171#172#173"
+  },
+  {
+    "gameId": 13908,
+    "traceId": 108,
+    "name": "language_10133242",
+    "desc": "language_10133243",
+    "video": "v3a9_108Movie",
+    "map": "v3a9_racing_map_1",
+    "starCondition": "1|2#2|3#110",
+    "aiRacer": "181#182#183"
+  }
+]

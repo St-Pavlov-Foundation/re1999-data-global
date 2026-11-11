@@ -49,7 +49,7 @@ function ProjModuleStart:initFramework()
 end
 
 function ProjModuleStart:initModuleLogic()
-	GameBranchMgr.instance:init(3, 8)
+	GameBranchMgr.instance:init()
 
 	local moduleMvc = addGlobalModule("modules.setting.module_mvc", "module_mvc")
 
@@ -194,7 +194,9 @@ function ProjModuleStart:startLogic()
 
 	ServerTime.init()
 
-	if SDKMgr.instance:isAccelerating() then
+	if ConnectAliveMgr.instance.setUseAccelerating then
+		ConnectAliveMgr.instance:setUseAccelerating(SDKMgr.instance:isAccelerating())
+	elseif SDKMgr.instance:isAccelerating() then
 		ZProj.LinkBoostController.Instance:Setup()
 	else
 		ZProj.LinkBoostController.Instance:Close()

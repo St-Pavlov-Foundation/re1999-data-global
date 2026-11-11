@@ -306,6 +306,12 @@
     "onlyStopCut": 1
   },
   {
+    "heroId": 3143,
+    "skinId": 314303,
+    "motion": "dishui",
+    "onlyStopCut": 1
+  },
+  {
     "heroId": 3145,
     "skinId": 314503,
     "motion": "youling",

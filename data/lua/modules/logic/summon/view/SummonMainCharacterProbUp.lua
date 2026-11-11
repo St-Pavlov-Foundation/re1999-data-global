@@ -97,6 +97,7 @@ function SummonMainCharacterProbUp:_editableInitView()
 		characteritem.go = gohelper.findChild(self.viewGO, "#go_ui/current/right/#go_characteritem" .. i)
 		characteritem.imagecareer = gohelper.findChildImage(characteritem.go, "image_career")
 		characteritem.txtnamecn = gohelper.findChildText(characteritem.go, "txt_namecn")
+		characteritem.txtnamecn_kr = gohelper.findChildText(characteritem.go, "txt_namecn_kr")
 		characteritem.btndetail = gohelper.findChildButtonWithAudio(characteritem.go, "btn_detail", AudioEnum.UI.play_ui_action_explore)
 		characteritem.rares = {}
 
@@ -411,6 +412,10 @@ function SummonMainCharacterProbUp:showCharacter(poolCo)
 				UISpriteSetMgr.instance:setCommonSprite(characteritem.imagecareer, "lssx_" .. tostring(heroConfig.career))
 
 				characteritem.txtnamecn.text = heroConfig.name
+
+				if characteritem.txtnamecn_kr then
+					characteritem.txtnamecn_kr.text = heroConfig.name
+				end
 
 				for j = 1, 6 do
 					gohelper.setActive(characteritem.rares[j], j <= CharacterEnum.Star[heroConfig.rare])

@@ -5,9 +5,11 @@ module("modules.logic.partygamelobby.model.rpcmo.ProcessInfoMO", package.seeall)
 local ProcessInfoMO = pureTable("ProcessInfoMO")
 
 function ProcessInfoMO:startPing(pingObj)
+	self._isPing = true
+
 	pingObj:setCompletedCb(self._onPingCompletedCb, self)
 	pingObj:setTimeoutCb(self._onPingTimeoutCb, self)
-	pingObj:reset(self.outerIp)
+	pingObj:reset(self.outerIp, self.outerPort)
 end
 
 function ProcessInfoMO:_onPingCompletedCb(pingObj)
@@ -24,6 +26,10 @@ end
 
 function ProcessInfoMO:getMs()
 	return self._ms or -1
+end
+
+function ProcessInfoMO:getIsPing()
+	return self._isPing
 end
 
 function ProcessInfoMO:bNeedAlertMs()

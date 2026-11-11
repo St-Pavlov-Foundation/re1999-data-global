@@ -4789,5 +4789,69 @@
     "levels": [
       38201
     ]
+  },
+  {
+    "id": 38301,
+    "name": "language_10131957",
+    "nameen": "Near the Fresco",
+    "levels": [
+      38301
+    ]
+  },
+  {
+    "id": 38401,
+    "name": "language_10131958",
+    "nameen": "At Sea",
+    "levels": [
+      38401
+    ]
+  },
+  {
+    "id": 38501,
+    "name": "language_10131959",
+    "nameen": "Final Event Site",
+    "levels": [
+      38501
+    ]
+  },
+  {
+    "id": 38601,
+    "name": "language_10131960",
+    "nameen": "Volcanic Vent",
+    "levels": [
+      38601
+    ]
+  },
+  {
+    "id": 38701,
+    "name": "language_10131961",
+    "nameen": "Ritual Plaza",
+    "levels": [
+      38701
+    ]
+  },
+  {
+    "id": 38801,
+    "name": "language_10131958",
+    "nameen": "At Sea",
+    "levels": [
+      38801
+    ]
+  },
+  {
+    "id": 38901,
+    "name": "language_10131962",
+    "nameen": "Deep Within the Volcano",
+    "levels": [
+      38901
+    ]
+  },
+  {
+    "id": 18903,
+    "name": "language_10131963",
+    "nameen": "Aboard the APPLe",
+    "levels": [
+      18903
+    ]
   }
 ]

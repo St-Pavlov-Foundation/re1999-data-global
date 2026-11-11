@@ -598,5 +598,29 @@
     "type": 0,
     "titleName": "",
     "tag": ""
+  },
+  {
+    "facetsId": 311101,
+    "name": "language_10133282",
+    "consume": "1#620103#12|1#620102#40|1#620101#200|1#111007#3",
+    "tend": 1,
+    "icon": "311101",
+    "facetsSort": 100,
+    "keyword": "language_10133283",
+    "type": 0,
+    "titleName": "",
+    "tag": ""
+  },
+  {
+    "facetsId": 312101,
+    "name": "language_10133284",
+    "consume": "1#620103#12|1#620102#40|1#620101#200|1#111006#3",
+    "tend": 4,
+    "icon": "312101",
+    "facetsSort": 100,
+    "keyword": "language_10133285",
+    "type": 0,
+    "titleName": "",
+    "tag": ""
   }
 ]

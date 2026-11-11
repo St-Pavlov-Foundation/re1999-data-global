@@ -9804,6 +9804,234 @@
     "lang": "language_10131228"
   },
   {
+    "id": "v3a9Racing_talent_special_level",
+    "lang": "language_10051181"
+  },
+  {
+    "id": "settings_fight",
+    "lang": "language_10029298"
+  },
+  {
+    "id": "partygame_lobby_trial_select_has_select",
+    "lang": "language_10133355"
+  },
+  {
+    "id": "partygame_lobby_trial_count",
+    "lang": "language_10133356"
+  },
+  {
+    "id": "v3a9_bpcharge_pay2item_name_num",
+    "lang": "language_10035525"
+  },
+  {
+    "id": "v3a9Racing_role_attr_name1",
+    "lang": "language_10133357"
+  },
+  {
+    "id": "v3a9Racing_role_attr_name2",
+    "lang": "language_10133358"
+  },
+  {
+    "id": "v3a9Racing_role_attr_name3",
+    "lang": "language_10133359"
+  },
+  {
+    "id": "v3a9_rouge2_buy_limit_tip",
+    "lang": "language_10133360"
+  },
+  {
+    "id": "v3a9_resultview_tips_txt",
+    "lang": "language_10133361"
+  },
+  {
+    "id": "v3a9_hedon_game_time1",
+    "lang": "language_10068384"
+  },
+  {
+    "id": "v3a9_hedon_game_time2",
+    "lang": "language_10133362"
+  },
+  {
+    "id": "v3a9Racing_car_target1",
+    "lang": "language_10133363"
+  },
+  {
+    "id": "v3a9Racing_car_target2",
+    "lang": "language_10133364"
+  },
+  {
+    "id": "v3a9Racing_car_target3",
+    "lang": "language_10133365"
+  },
+  {
+    "id": "v3a9Racing_car_congratulations",
+    "lang": "language_10133366"
+  },
+  {
+    "id": "v3a9Racing_car_unfinished",
+    "lang": "language_10133367"
+  },
+  {
+    "id": "v3a9Racing_car_selectdesc",
+    "lang": "language_10133368"
+  },
+  {
+    "id": "v3a9Racing_car_continue",
+    "lang": "language_10133369"
+  },
+  {
+    "id": "return4_reward_desc",
+    "lang": "language_10133370"
+  },
+  {
+    "id": "return4_reward_getbonus_1",
+    "lang": "language_10133371"
+  },
+  {
+    "id": "return4_reward_getbonus_2",
+    "lang": "language_10133372"
+  },
+  {
+    "id": "return4_reward_getbonus_3",
+    "lang": "language_10133373"
+  },
+  {
+    "id": "return4_reward_refreshtask_all_finish",
+    "lang": "language_10133374"
+  },
+  {
+    "id": "return4_reward_task_refresh",
+    "lang": "language_10133375"
+  },
+  {
+    "id": "return4_reward_rule",
+    "lang": "language_10133376"
+  },
+  {
+    "id": "v3a9_abyss_stage_not_challenged",
+    "lang": "language_10133377"
+  },
+  {
+    "id": "v3a9_rolestoryinteractitem_title_txt",
+    "lang": "language_10133378"
+  },
+  {
+    "id": "v3a9_bossrush_expandbonds_activenum",
+    "lang": "language_10051181"
+  },
+  {
+    "id": "TeachingTopicItem_Default",
+    "lang": "language_10090101"
+  },
+  {
+    "id": "v3a9_bossrush_reward",
+    "lang": "language_10133379"
+  },
+  {
+    "id": "dungeonmap_interactive_finishtask",
+    "lang": "language_10133380"
+  },
+  {
+    "id": "activity_remain_1",
+    "lang": "language_10133381"
+  },
+  {
+    "id": "activity_remain_2",
+    "lang": "language_10133382"
+  },
+  {
+    "id": "activity_remain_3",
+    "lang": "language_10133383"
+  },
+  {
+    "id": "character_device_skillpowernum",
+    "lang": "language_10133384"
+  },
+  {
+    "id": "sceneuipackage_goods_remain",
+    "lang": "language_10107182"
+  },
+  {
+    "id": "day_common",
+    "lang": "language_10133385"
+  },
+  {
+    "id": "store_buylimit_common",
+    "lang": "language_10133386"
+  },
+  {
+    "id": "SurvivalCeremonyClosingView_2",
+    "lang": "language_10133387"
+  },
+  {
+    "id": "TravelGo_4",
+    "lang": "language_10133388"
+  },
+  {
+    "id": "herotalent_levelupresult_tip1",
+    "lang": "language_10133389"
+  },
+  {
+    "id": "herotalent_levelupresult_tip6",
+    "lang": "language_10133390"
+  },
+  {
+    "id": "weekwalkview_devicerestart",
+    "lang": "language_10133391"
+  },
+  {
+    "id": "activitynovicesignview_reward",
+    "lang": "language_10133392"
+  },
+  {
+    "id": "optionalgroupchargeview_rewardItemCount",
+    "lang": "language_10020408"
+  },
+  {
+    "id": "survival_report_score",
+    "lang": "language_10041897"
+  },
+  {
+    "id": "p_v3a9_bossrushherogroup_epandbond_tip",
+    "lang": "language_10133393"
+  },
+  {
+    "id": "p_v3a9_bossrush_actmode_startime_tip",
+    "lang": "language_10133394"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_Go_1",
+    "lang": "language_10031752"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_Go_2",
+    "lang": "language_10133395"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_comfirm_reset_1",
+    "lang": "language_10133396"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_comfirm_reset_2",
+    "lang": "language_90016123"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_comfirm_reseten_1",
+    "lang": "language_10133397"
+  },
+  {
+    "id": "p_v3a9_bossrushleveldetail_txt_comfirm_resetten_2",
+    "lang": "language_10133397"
+  },
+  {
+    "id": "FightDeviceLvView_goLvItem_txt",
+    "lang": "language_10134424"
+  },
+  {
+    "id": "V3A9_RoleStoryClueView_item_txtName",
+    "lang": "language_10131668"
+  },
+  {
     "id": "SodacheTaskView_txtCurrency",
     "lang": "language_10118664"
   },

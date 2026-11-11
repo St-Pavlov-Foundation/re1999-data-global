@@ -70,6 +70,12 @@ function V2a7_SelfSelectSix_PanelView:_btnemptyRightOnClick()
 end
 
 function V2a7_SelfSelectSix_PanelView:_btnGoOnClick()
+	if PatFaceModel.instance:getIsPatting() then
+		GameFacade.showToast(ToastEnum.MaterialTipJump)
+
+		return
+	end
+
 	self:closeThis()
 
 	local actMo = ActivityModel.instance:getActMO(self._actId)
@@ -88,7 +94,7 @@ function V2a7_SelfSelectSix_PanelView:_btnGoOnClick()
 end
 
 function V2a7_SelfSelectSix_PanelView:_editableInitView()
-	return
+	gohelper.setActive(self._btnGo, false)
 end
 
 function V2a7_SelfSelectSix_PanelView:onUpdateParam()
