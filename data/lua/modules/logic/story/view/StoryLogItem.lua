@@ -294,7 +294,7 @@ function StoryLogItem:onUpdateMO(mo, mixType)
 
 		self._audioId = 0
 
-		if co.audios[1] and not co.disableAudio[GameLanguageMgr.instance:getLanguageTypeStoryIndex()] then
+		if co.audios[1] and not co.disableAudio[GameLanguageMgr.instance:getVoiceTypeStoryIndex()] then
 			self._audioId = co.audios[1]
 		end
 

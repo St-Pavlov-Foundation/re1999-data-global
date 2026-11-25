@@ -160,7 +160,7 @@ function LoginHttpsDnsModel:reRunCur()
 end
 
 function LoginHttpsDnsModel:bValid()
-	if not GameChannelConfig.isGpGlobal() then
+	if not GameChannelConfig.isGpGlobal() and not GameChannelConfig.isGpJapan() then
 		return false
 	end
 
