@@ -152,20 +152,12 @@
     "ruleRear": "1#120390035"
   },
   {
-    "timeId": 22,
-    "issueId": 19,
-    "optionalSkills": "2006#2032#2026#2015#2016#2035",
-    "ruleIcon": "shen_guize_18",
-    "ruleFront": "1#120390034",
-    "ruleRear": "1#120390035"
-  },
-  {
     "timeId": 20,
-    "issueId": 16,
-    "optionalSkills": "2026#2016#2015#2018#2006#2017",
-    "ruleIcon": "shen_guize_19",
-    "ruleFront": "1#117333506",
-    "ruleRear": "1#8300110"
+    "issueId": 20,
+    "optionalSkills": "2006#2032#2017#2031#2022#2001",
+    "ruleIcon": "shen_guize_21",
+    "ruleFront": "1#120400024",
+    "ruleRear": "1#120400025"
   },
   {
     "timeId": 21,
@@ -174,5 +166,21 @@
     "ruleIcon": "shen_guize_17",
     "ruleFront": "1#120380044",
     "ruleRear": "1#120380045"
+  },
+  {
+    "timeId": 23,
+    "issueId": 20,
+    "optionalSkills": "2006#2032#2017#2031#2022#2001",
+    "ruleIcon": "shen_guize_21",
+    "ruleFront": "1#120400024",
+    "ruleRear": "1#120400025"
+  },
+  {
+    "timeId": 22,
+    "issueId": 19,
+    "optionalSkills": "2006#2032#2026#2015#2016#2035",
+    "ruleIcon": "shen_guize_18",
+    "ruleFront": "1#120390034",
+    "ruleRear": "1#120390035"
   }
 ]

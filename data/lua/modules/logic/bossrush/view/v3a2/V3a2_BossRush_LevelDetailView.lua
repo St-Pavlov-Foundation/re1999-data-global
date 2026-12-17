@@ -81,6 +81,10 @@ function V3a2_BossRush_LevelDetailView:_btnSearchIconOnClick()
 end
 
 function V3a2_BossRush_LevelDetailView:_btnGoOnClick()
+	self:_enterFightScene()
+end
+
+function V3a2_BossRush_LevelDetailView:_enterFightScene()
 	BossRushController.instance:enterFightScene(self._stage, self._layer)
 end
 

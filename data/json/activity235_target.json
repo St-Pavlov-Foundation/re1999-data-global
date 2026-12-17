@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "MA-9炸肉包",
+    "name": "language_10121164",
     "prefab": "1",
     "weight": 355,
     "firstScore": 150,
@@ -16,7 +16,7 @@
   },
   {
     "id": 2,
-    "name": "VOV-A6型实验助手",
+    "name": "language_10121162",
     "prefab": "2",
     "weight": 410,
     "firstScore": 100,
@@ -31,7 +31,7 @@
   },
   {
     "id": 3,
-    "name": "捷列什科娃",
+    "name": "language_10125631",
     "prefab": "3",
     "weight": 235,
     "firstScore": -50,

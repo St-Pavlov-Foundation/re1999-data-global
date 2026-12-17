@@ -56,16 +56,15 @@
     "roomTheme": [
       1
     ],
-    "heroStoryIds": []
+    "heroStoryIds": [],
+    "heroSkinIds": []
   },
   {
     "id": 2,
     "character": [
-      3143,
-      3147,
-      3135,
-      3121,
-      3156
+      3155,
+      3158,
+      3163
     ],
     "chapter": [],
     "story": [],
@@ -75,6 +74,11 @@
     "path": [],
     "maxWeekWalk": 0,
     "roomTheme": [],
-    "heroStoryIds": []
+    "heroStoryIds": [],
+    "heroSkinIds": [
+      315503,
+      313403,
+      304805
+    ]
   }
 ]

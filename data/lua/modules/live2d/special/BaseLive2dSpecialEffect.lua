@@ -2,7 +2,11 @@
 
 module("modules.live2d.special.BaseLive2dSpecialEffect", package.seeall)
 
-local BaseLive2dSpecialEffect = class("BaseLive2dSpecialEffect", LuaCompBase)
+local BaseLive2dSpecialEffect = class("BaseLive2dSpecialEffect", BaseCommonSpecialEffect)
+
+function BaseLive2dSpecialEffect:ctor(live2d)
+	self:setLive2d(live2d)
+end
 
 function BaseLive2dSpecialEffect:init(go)
 	self._go = go
@@ -12,6 +16,10 @@ end
 
 function BaseLive2dSpecialEffect:setLive2d(live2d)
 	self._live2d = live2d
+end
+
+function BaseLive2dSpecialEffect:getViewType()
+	return self._live2d and self._live2d:getViewType()
 end
 
 function BaseLive2dSpecialEffect:getCubismController()
@@ -57,6 +65,18 @@ function BaseLive2dSpecialEffect:_onBodyChange(prevBodyName, curBodyName)
 end
 
 function BaseLive2dSpecialEffect:onDestroy()
+	return
+end
+
+function BaseLive2dSpecialEffect:showInScene(value)
+	return
+end
+
+function BaseLive2dSpecialEffect:showModel()
+	return
+end
+
+function BaseLive2dSpecialEffect:hideModel()
 	return
 end
 

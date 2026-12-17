@@ -835,5 +835,14 @@
       "jp",
       "kr"
     ]
+  },
+  {
+    "name": "4_0_pv",
+    "supportLang": [
+      "en",
+      "zh",
+      "jp",
+      "kr"
+    ]
   }
 ]

@@ -24,13 +24,9 @@ function ClothesStorePreviewSkinComp:init(go)
 	self._txtskinName = gohelper.findChildText(self.viewGO, "#txt_skinName")
 	self._txtskinNameEn = gohelper.findChildText(self.viewGO, "#txt_skinNameEn")
 	self.special2dBgScale = {
-		[305305] = 2,
-		[310504] = 0.954,
-		[312003] = 2,
-		[311003] = 2,
-		[308303] = 2,
-		[314403] = 1.5
+		[310504] = 0.954
 	}
+	self._sp = CharacterSpName.s_createByListScrollCellExtend(self, gohelper.findChild(self.viewGO, "#txt_characterName/sp")):bindName0(self._txtcharacterName):simpleBindSpNameWithBg()
 end
 
 function ClothesStorePreviewSkinComp:addEventListeners()
@@ -110,10 +106,11 @@ function ClothesStorePreviewSkinComp:setGOActive(go, isActive)
 end
 
 function ClothesStorePreviewSkinComp:refreshInfo()
-	local heroConfig = HeroConfig.instance:getHeroCO(self.skinCo.characterId)
+	local heroId = self.skinCo.characterId
 
-	self._txtcharacterName.text = heroConfig.name
-
+	self._sp:onUpdateMO({
+		heroId = heroId
+	}):setAsML_SpAndName0()
 	gohelper.setActive(self._txtskinName.gameObject, true)
 	gohelper.setActive(self._txtskinNameEn.gameObject, true)
 
@@ -334,6 +331,7 @@ end
 
 function ClothesStorePreviewSkinComp:onDestroy()
 	self:clearSkin()
+	GameUtil.onDestroyViewMember(self, "_sp")
 end
 
 return ClothesStorePreviewSkinComp

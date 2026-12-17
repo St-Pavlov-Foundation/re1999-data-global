@@ -4853,5 +4853,85 @@
     "levels": [
       18903
     ]
+  },
+  {
+    "id": 39001,
+    "name": "language_10135178",
+    "nameen": "Main Hall, Camelot",
+    "levels": [
+      39001
+    ]
+  },
+  {
+    "id": 39101,
+    "name": "language_10135179",
+    "nameen": "Hallway, Camelot",
+    "levels": [
+      39101
+    ]
+  },
+  {
+    "id": 39201,
+    "name": "language_10135180",
+    "nameen": "Seaside Cliff",
+    "levels": [
+      39201
+    ]
+  },
+  {
+    "id": 39301,
+    "name": "language_10135181",
+    "nameen": "Gate, Camelot",
+    "levels": [
+      39301
+    ]
+  },
+  {
+    "id": 39401,
+    "name": "language_10135182",
+    "nameen": "Above the Castle",
+    "levels": [
+      39401
+    ]
+  },
+  {
+    "id": 39501,
+    "name": "language_10135183",
+    "nameen": "Courtyard, Camelot",
+    "levels": [
+      39501
+    ]
+  },
+  {
+    "id": 39601,
+    "name": "language_10135182",
+    "nameen": "Above the Castle",
+    "levels": [
+      39601
+    ]
+  },
+  {
+    "id": 39701,
+    "name": "language_10135184",
+    "nameen": "",
+    "levels": [
+      39701
+    ]
+  },
+  {
+    "id": 24902,
+    "name": "language_10135185",
+    "nameen": "Misty Forest",
+    "levels": [
+      24901
+    ]
+  },
+  {
+    "id": 23602,
+    "name": "language_10135186",
+    "nameen": "Sky",
+    "levels": [
+      23602
+    ]
   }
 ]

@@ -238,5 +238,20 @@
     "storyId": 800008,
     "iconArea": 0,
     "effect": "v1a9_caidai"
+  },
+  {
+    "id": 401002,
+    "name": "language_10138031",
+    "nameen": "\"The Glittering Night\" Kaleidoscope",
+    "icon": "v4a0_antique_icon_1",
+    "gifticon": "v4a0_antique_icon_1",
+    "sign": "501214",
+    "title": "language_10138031",
+    "titleen": "\"The Glittering Night\" Kaleidoscope",
+    "desc": "language_10138032",
+    "sources": "",
+    "storyId": 800009,
+    "iconArea": 0,
+    "effect": "v1a9_caidai"
   }
 ]

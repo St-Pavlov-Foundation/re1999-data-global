@@ -874,5 +874,29 @@
     "order": 0,
     "equipId": 1576,
     "desc": "language_10133290"
+  },
+  {
+    "id": 4051,
+    "order": 0,
+    "equipId": 1451,
+    "desc": "language_10138099"
+  },
+  {
+    "id": 5079,
+    "order": 0,
+    "equipId": 1577,
+    "desc": "language_10138100"
+  },
+  {
+    "id": 5080,
+    "order": 0,
+    "equipId": 1578,
+    "desc": "language_10138101"
+  },
+  {
+    "id": 5081,
+    "order": 0,
+    "equipId": 1579,
+    "desc": "language_10138102"
   }
 ]

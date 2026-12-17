@@ -22,7 +22,7 @@
   {
     "id": 5,
     "name": "language_10066208",
-    "desc": "language_10066209"
+    "desc": "language_10134589"
   },
   {
     "id": 6,
@@ -138,5 +138,55 @@
     "id": 28,
     "name": "language_10097622",
     "desc": "language_10097623"
+  },
+  {
+    "id": 29,
+    "name": "language_10066199",
+    "desc": "language_10134590"
+  },
+  {
+    "id": 30,
+    "name": "language_10066198",
+    "desc": "language_10134591"
+  },
+  {
+    "id": 31,
+    "name": "language_10066201",
+    "desc": "language_10134592"
+  },
+  {
+    "id": 32,
+    "name": "language_10080215",
+    "desc": "language_10134593"
+  },
+  {
+    "id": 33,
+    "name": "language_10066200",
+    "desc": "language_10134594"
+  },
+  {
+    "id": 34,
+    "name": "language_10066202",
+    "desc": "language_10134595"
+  },
+  {
+    "id": 35,
+    "name": "language_10080216",
+    "desc": "language_10134596"
+  },
+  {
+    "id": 36,
+    "name": "language_10134597",
+    "desc": "language_10134598"
+  },
+  {
+    "id": 37,
+    "name": "language_10134479",
+    "desc": "language_10134599"
+  },
+  {
+    "id": 38,
+    "name": "language_10134600",
+    "desc": "language_10134601"
   }
 ]

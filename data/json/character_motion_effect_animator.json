@@ -70,6 +70,27 @@
     "delay": 0.0
   },
   {
+    "heroResName": "304805_yl",
+    "effectNode": "Drawables/roleeffect_yl_idle",
+    "defaultState": "roleeffect_304805_yl_idle_1",
+    "stateList": "roleeffect_304805_yl_idle_2#b_xianliao1#b_xianliao2#b_xianliao3#b_weilaicaixiang#b_fuxiong#b_shou#b_wanshang#b_xihao#b_beishou#b_zhanshi#b_sajiao#b_zaochen|roleeffect_304805_yl_idle_3#b_qinmizaochen|roleeffect_304805_yl_idle_5#b_huode|roleeffect_304805_yl_idle_07#b_shenti",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "313403_ble",
+    "effectNode": "Drawables/bone1/effect-Bone/roleeffect_ble_lb1",
+    "defaultState": "roleeffect_313403_ble_lb1",
+    "stateList": "roleeffect_313403_ble_lb3#b_lingbai_03#b_diantou#b_yaotou#b_taishou#b_heliu#b_liyi#b_liyi_01#b_fuxiong#b_yanzou#b_jiaohu01",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "313403_ble",
+    "effectNode": "Drawables/bone13/effect-Bone/roleeffect_ble_jh01_13",
+    "defaultState": "roleeffect_313403_ble_jh01_13_1",
+    "stateList": "roleeffect_313403_ble_jh01_13_3#b_jiaohu03|roleeffect_313403_ble_jh01_13_4#b_jiaohu04",
+    "delay": 0.0
+  },
+  {
     "heroResName": "314503_hsy",
     "effectNode": "Drawables/bone20/effect-Bone/roleeffect_hsy_pf20",
     "defaultState": "roleeffect_314503_hsy_pf20_1",
@@ -123,6 +144,83 @@
     "effectNode": "Drawables/bone18/effect-Bone/roleeffect_hsy_cz18",
     "defaultState": "roleeffect_314503_hsy_cz18_1",
     "stateList": "roleeffect_314503_hsy_cz18_2#b_youling",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315501_sxnwhnj",
+    "effectNode": "Drawables/bone3/effect-Bone/roleeffect_sxnwhnj_jh01_3",
+    "defaultState": "roleeffect_sxnwhnj_jh01_3",
+    "stateList": "roleeffect_sxnwhnj_jh01_3_3#b_jiaohu03|roleeffect_sxnwhnj_jh01_3_4#b_jiaohu04",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315502_sxnwhnj",
+    "effectNode": "Drawables/bone3/effect-Bone/roleeffect_sxnwhnj_jh01_3",
+    "defaultState": "roleeffect_sxnwhnj_jh01_3",
+    "stateList": "roleeffect_sxnwhnj_jh01_3_3#b_jiaohu03|roleeffect_sxnwhnj_jh01_3_4#b_jiaohu04",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315801_dlk",
+    "effectNode": "Drawables/bone14/effect-Bone/roleeffect_dlk_idle14",
+    "defaultState": "roleeffect_dlk_idle14_0",
+    "stateList": "roleeffect_dlk_idle14_1#b_jujian1|roleeffect_dlk_idle14_3#b_jujian3|roleeffect_dlk_idle14_once#b_jujian|roleeffect_dlk_idle14_5#b_tanshou#b_tanshouyuyin",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315802_dlk",
+    "effectNode": "Drawables/bone14/effect-Bone/roleeffect_dlk_idle14",
+    "defaultState": "roleeffect_dlk_idle14_0",
+    "stateList": "roleeffect_dlk_idle14_1#b_jujian1|roleeffect_dlk_idle14_3#b_jujian3|roleeffect_dlk_idle14_once#b_jujian|roleeffect_dlk_idle14_4#b_jingji|roleeffect_dlk_idle14_5#b_tanshou",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315801_dlk",
+    "effectNode": "Drawables/bone/effect-Bone/roleeffect_dlk_idle0",
+    "defaultState": "roleeffect_dlk_idle0_0",
+    "stateList": "roleeffect_dlk_idle0_1#b_jujian1#b_jujian2|roleeffect_dlk_idle0_3#b_jujian3|roleeffect_dlk_idle0_once#b_jujian",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315802_dlk",
+    "effectNode": "Drawables/bone/effect-Bone/roleeffect_dlk_idle0",
+    "defaultState": "roleeffect_dlk_idle0_0",
+    "stateList": "roleeffect_dlk_idle0_1#b_jujian1#b_jujian2|roleeffect_dlk_idle0_3#b_jujian3|roleeffect_dlk_idle0_once#b_jujian",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315801_dlk",
+    "effectNode": "Drawables/bone4/effect-Bone/roleeffect_dlk_jj1_4",
+    "defaultState": "roleeffect_dlk_jj1_4",
+    "stateList": "roleeffect_dlk_jj3_4#b_jujian3|roleeffect_dlk_jj4_once#b_jujian",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315802_dlk",
+    "effectNode": "Drawables/bone4/effect-Bone/roleeffect_dlk_jj1_4",
+    "defaultState": "roleeffect_dlk_jj1_4",
+    "stateList": "roleeffect_dlk_jj3_4#b_jujian3|roleeffect_dlk_jj4_once#b_jujian",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315802_dlk",
+    "effectNode": "Drawables/roleeffect_anim",
+    "defaultState": "roleeffect_dlk_anim_0",
+    "stateList": "roleeffect_dlk_anim_1#b_jingji",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "315503_tlzchnj",
+    "effectNode": "Drawables/bone6/effect-Bone/roleeffect_tlzchnj_jh01_6",
+    "defaultState": "roleeffect_tlzchnj_jh01",
+    "stateList": "roleeffect_tlzchnj_jh03#b_jiaohu_03|roleeffect_tlzchnj_jh04#b_jiaohu_04",
+    "delay": 0.0
+  },
+  {
+    "heroResName": "312703_mes",
+    "effectNode": "Drawables/bone2/effect-Bone/roleeffect_mes_idle2",
+    "defaultState": "roleeffect_312703_mes_idle0",
+    "stateList": "roleeffect_312703_mes_idle3#b_qidao|roleeffect_312703_mes_idle4#b_limao|roleeffect_312703_mes_idle9#b_toufa",
     "delay": 0.0
   }
 ]

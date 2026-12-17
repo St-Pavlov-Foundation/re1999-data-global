@@ -370,5 +370,17 @@
     "collectionBonus": "11#13903#1",
     "extraShowBuilding": "13911|13912",
     "sourcesType": ""
+  },
+  {
+    "id": 4001,
+    "name": "language_10138168",
+    "nameEn": "For Grace and Glory",
+    "desc": "language_10138169",
+    "rewardIcon": "1703000",
+    "building": "14001|14002|14003",
+    "packages": "4001|4002|4003|4004",
+    "collectionBonus": "11#14003#1",
+    "extraShowBuilding": "14011|14012|14013",
+    "sourcesType": ""
   }
 ]

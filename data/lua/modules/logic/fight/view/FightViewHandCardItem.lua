@@ -1401,16 +1401,6 @@ function FightViewHandCardItem:_OnExitHover()
 	if self._cardItem then
 		self._cardItem:showHightLightEffect(false)
 	end
-
-	if self._cardItem then
-		self._cardItem:showHightLightEffect(true)
-	end
-end
-
-function FightViewHandCardItem:_OnExitHover()
-	if self._cardItem then
-		self._cardItem:showHightLightEffect(false)
-	end
 end
 
 function FightViewHandCardItem:_simulateDragHandCardBegin(index)

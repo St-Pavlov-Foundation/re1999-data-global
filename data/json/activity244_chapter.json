@@ -1,0 +1,50 @@
+[
+  {
+    "id": 140101,
+    "chapterName": "language_10138789",
+    "levelType": 1,
+    "sortIndex": 1,
+    "unlock": "",
+    "chapterImage": "matchgame_map_fullbg3"
+  },
+  {
+    "id": 140102,
+    "chapterName": "language_10138790",
+    "levelType": 1,
+    "sortIndex": 2,
+    "unlock": "star#25|episode#14010110",
+    "chapterImage": "matchgame_map_fullbg3"
+  },
+  {
+    "id": 140103,
+    "chapterName": "language_10138791",
+    "levelType": 1,
+    "sortIndex": 3,
+    "unlock": "star#50|episode#14010210",
+    "chapterImage": "matchgame_map_fullbg1"
+  },
+  {
+    "id": 140104,
+    "chapterName": "language_10138792",
+    "levelType": 1,
+    "sortIndex": 4,
+    "unlock": "star#80|episode#14010310",
+    "chapterImage": "matchgame_map_fullbg1"
+  },
+  {
+    "id": 140105,
+    "chapterName": "language_10138793",
+    "levelType": 1,
+    "sortIndex": 5,
+    "unlock": "star#110|episode#14010410",
+    "chapterImage": "matchgame_map_fullbg4"
+  },
+  {
+    "id": 140201,
+    "chapterName": "language_10138794",
+    "levelType": 2,
+    "sortIndex": 6,
+    "unlock": "episode#14010410",
+    "chapterImage": "matchgame_map_fullbg2"
+  }
+]

@@ -23,8 +23,8 @@ function CharacterDefaultEquipView:removeEvents()
 end
 
 function CharacterDefaultEquipView:_editableInitView()
-	self.goaddicon = gohelper.findChild(self.goequipcontainer, "lang_txt/#go_addIcon")
-	self.simageequipicon = gohelper.findChildSingleImage(self.goequipcontainer, "lang_txt/#simage_equipicon")
+	self.goaddicon = gohelper.findChild(self.goequipcontainer, "#go_addIcon")
+	self.simageequipicon = gohelper.findChildSingleImage(self.goequipcontainer, "#simage_equipicon")
 	self.equipClick = gohelper.getClickWithAudio(self.goclickarea, AudioEnum.UI.play_ui_admission_open)
 
 	self.equipClick:AddClickListener(self.onClickEquip, self)

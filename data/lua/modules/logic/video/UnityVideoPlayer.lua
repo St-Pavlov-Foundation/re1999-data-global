@@ -263,6 +263,10 @@ function UnityVideoPlayer:canPlay()
 	return true
 end
 
+function UnityVideoPlayer:onDestroy()
+	self:ondestroy()
+end
+
 function UnityVideoPlayer:ondestroy()
 	self._videoPlayer:Stop()
 	self._videoPlayerHelper:Clear()
@@ -454,6 +458,14 @@ function UnityVideoPlayer:SetRaycast(v)
 	if self._rawImage then
 		self._rawImage.raycastTarget = v
 	end
+end
+
+function UnityVideoPlayer:getTimeRange()
+	local startTime = 0
+	local duration = self._videoPlayer.length
+	local curTime = self._videoPlayer.time
+
+	return startTime, duration, curTime
 end
 
 return UnityVideoPlayer

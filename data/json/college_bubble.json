@@ -1,0 +1,50 @@
+[
+  {
+    "id": 4070001,
+    "buildingId": 4010001,
+    "actorId": 0,
+    "text": "language_10135065",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  },
+  {
+    "id": 4070002,
+    "buildingId": 4010001,
+    "actorId": 0,
+    "text": "language_10135066",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  },
+  {
+    "id": 4070003,
+    "buildingId": 4010002,
+    "actorId": 0,
+    "text": "language_10135067",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  },
+  {
+    "id": 4070004,
+    "buildingId": 4010002,
+    "actorId": 0,
+    "text": "language_10135068",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  },
+  {
+    "id": 4070005,
+    "buildingId": 4010003,
+    "actorId": 0,
+    "text": "language_10135069",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  },
+  {
+    "id": 4070006,
+    "buildingId": 4010003,
+    "actorId": 0,
+    "text": "language_10135070",
+    "weight": 100,
+    "dailyPlayOnce": 0
+  }
+]

@@ -69,6 +69,10 @@ function StoryFrontView:removeEvents()
 end
 
 function StoryFrontView:_btnpauseOnClick()
+	if StoryModel.instance:isStoryPvPause() then
+		return
+	end
+
 	TaskDispatcher.cancelTask(self._playFinished, self)
 	UIBlockMgr.instance:endBlock("PlayPv")
 	StoryModel.instance:setStoryPvPause(true)
@@ -557,6 +561,18 @@ function StoryFrontView:_onPlayFullBlurIn(level, time)
 		0.6,
 		1
 	}
+	local capture = PostProcessingMgr.instance._capture
+
+	if capture and not self._captureState then
+		self._captureState = {
+			enabled = capture.enabled,
+			blurFactor = capture.blurFactor,
+			blurIterations = capture.blurIterations,
+			desamplingRate = capture.desamplingRate,
+			reduteRate = capture.reduteRate,
+			keepToScreen = capture.keepToScreen
+		}
+	end
 
 	PostProcessingMgr.instance:setUIBlurActive(3)
 	PostProcessingMgr.instance:setFreezeVisble(true)
@@ -587,6 +603,8 @@ function StoryFrontView:_onPlayFullBlurOut(time)
 	local blurWeight = capture and capture.blurWeight or 0
 
 	if blurWeight <= 0 then
+		self:_fadeBlurOutFinished()
+
 		return
 	end
 
@@ -606,6 +624,20 @@ end
 function StoryFrontView:_fadeBlurOutFinished()
 	self:_killBlurId()
 	self:_fadeUpdate(0)
+
+	local capture = PostProcessingMgr.instance._capture
+	local captureState = self._captureState
+
+	if capture and captureState then
+		capture.blurWeight = 0
+		capture.blurFactor = captureState.blurFactor
+		capture.blurIterations = captureState.blurIterations
+		capture.desamplingRate = captureState.desamplingRate
+		capture.reduteRate = captureState.reduteRate
+		capture.keepToScreen = captureState.keepToScreen
+		capture.enabled = captureState.enabled
+		self._captureState = nil
+	end
 end
 
 function StoryFrontView:_onPlayLineShow(lineCount, co)
@@ -987,6 +1019,9 @@ function StoryFrontView:onDestroyView()
 	TaskDispatcher.cancelTask(self._startStory, self)
 	TaskDispatcher.cancelTask(self._viewFadeIn, self)
 	self:_killBlurId()
+
+	self._captureState = nil
+
 	self:closeHideSkipTask()
 
 	if self._frontItem then

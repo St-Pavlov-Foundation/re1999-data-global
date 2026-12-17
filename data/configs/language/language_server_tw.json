@@ -201828,6 +201828,5326 @@
     "content": "【復燃再燃<id:2>】熔煉交感能量時，使自身獲得【赫赫之光<id:1>】，持續3回合\n進入戰鬥時生成的【復燃再燃<id:2>】，初始累積4點交感能量"
   },
   {
+    "key": "language_10050460",
+    "content": "穆列爾蝴蝶"
+  },
+  {
+    "key": "language_10050461",
+    "content": "靈系水晶"
+  },
+  {
+    "key": "language_10050462",
+    "content": "穆列爾蜜蜂Ⅰ"
+  },
+  {
+    "key": "language_10050463",
+    "content": "穆列爾蜜蜂Ⅱ"
+  },
+  {
+    "key": "language_10050464",
+    "content": "尤提姆貼紙·拉莫納"
+  },
+  {
+    "key": "language_10050465",
+    "content": "尤提姆貼紙·洛倫茲蝴蝶"
+  },
+  {
+    "key": "language_10050466",
+    "content": "尤提姆貼紙·啞謎"
+  },
+  {
+    "key": "language_10050467",
+    "content": "尤提姆貼紙·琺瑯眼"
+  },
+  {
+    "key": "language_10050468",
+    "content": "尤提姆貼紙·伽菈波那"
+  },
+  {
+    "key": "language_10050469",
+    "content": "應門者"
+  },
+  {
+    "key": "language_10050470",
+    "content": "歇歇腳，旅人"
+  },
+  {
+    "key": "language_10050471",
+    "content": "誓言與劍鋒"
+  },
+  {
+    "key": "language_10050472",
+    "content": "七鰓鰻派之歌"
+  },
+  {
+    "key": "language_10050473",
+    "content": "導師的“關懷”"
+  },
+  {
+    "key": "language_10050474",
+    "content": "學徒們如是說"
+  },
+  {
+    "key": "language_10050475",
+    "content": "泥土與琺瑯"
+  },
+  {
+    "key": "language_10050476",
+    "content": "《燭語入門（一）》"
+  },
+  {
+    "key": "language_10050477",
+    "content": "帽檐下的傳說（其一）"
+  },
+  {
+    "key": "language_10050478",
+    "content": "跨學科合作"
+  },
+  {
+    "key": "language_10050479",
+    "content": "《隨我走》"
+  },
+  {
+    "key": "language_10050480",
+    "content": "帽檐下的傳說（其二）"
+  },
+  {
+    "key": "language_10050481",
+    "content": "仙境的貯藏（其一）"
+  },
+  {
+    "key": "language_10050482",
+    "content": "櫃檯上的留言板"
+  },
+  {
+    "key": "language_10050483",
+    "content": "一點擔憂"
+  },
+  {
+    "key": "language_10050484",
+    "content": "“維爾汀”"
+  },
+  {
+    "key": "language_10050485",
+    "content": "騎士之夢"
+  },
+  {
+    "key": "language_10050486",
+    "content": "仙境的貯藏（其二）"
+  },
+  {
+    "key": "language_10050487",
+    "content": "一位導師的抱怨"
+  },
+  {
+    "key": "language_10050488",
+    "content": "會議什麼時候結束？"
+  },
+  {
+    "key": "language_10050489",
+    "content": "裂紋裡的世界"
+  },
+  {
+    "key": "language_10050490",
+    "content": "臨時“導師”"
+  },
+  {
+    "key": "language_10050491",
+    "content": "新工作之前"
+  },
+  {
+    "key": "language_10050492",
+    "content": "從空白開始"
+  },
+  {
+    "key": "language_10050493",
+    "content": "新生“渡渡”"
+  },
+  {
+    "key": "language_10050494",
+    "content": "只有蠟燭知道（一）"
+  },
+  {
+    "key": "language_10050495",
+    "content": "只有蠟燭知道（二）"
+  },
+  {
+    "key": "language_10050496",
+    "content": "反射工坊"
+  },
+  {
+    "key": "language_10050497",
+    "content": "引光室"
+  },
+  {
+    "key": "language_10050498",
+    "content": "常春溫室"
+  },
+  {
+    "key": "language_10050499",
+    "content": "宿舍"
+  },
+  {
+    "key": "language_10050500",
+    "content": "學院主樓"
+  },
+  {
+    "key": "language_10050501",
+    "content": "書庫"
+  },
+  {
+    "key": "language_10050502",
+    "content": "赫恩樹林"
+  },
+  {
+    "key": "language_10050503",
+    "content": "白鹿沼澤"
+  },
+  {
+    "key": "language_10050504",
+    "content": "布羅肯高地"
+  },
+  {
+    "key": "language_10050505",
+    "content": "安溫石環"
+  },
+  {
+    "key": "language_10050506",
+    "content": "格拉斯頓伯里突岩"
+  },
+  {
+    "key": "language_10050507",
+    "content": "白堊丘陵"
+  },
+  {
+    "key": "language_10050508",
+    "content": "階段1"
+  },
+  {
+    "key": "language_10050509",
+    "content": "階段2"
+  },
+  {
+    "key": "language_10050510",
+    "content": "階段3"
+  },
+  {
+    "key": "language_10050511",
+    "content": "階段4"
+  },
+  {
+    "key": "language_10050512",
+    "content": "階段5"
+  },
+  {
+    "key": "language_10050513",
+    "content": "階段6"
+  },
+  {
+    "key": "language_10050514",
+    "content": "階段7"
+  },
+  {
+    "key": "language_10050515",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050516",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050517",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050518",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050519",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050520",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>20%</color>"
+  },
+  {
+    "key": "language_10050521",
+    "content": "<#FFEA73>同伴</color>升級所需資源降低10%"
+  },
+  {
+    "key": "language_10050522",
+    "content": "委託到宿舍時，出現<#FFEA73>高級同伴</color>的機率提升<#FFEA73>2%</color>"
+  },
+  {
+    "key": "language_10050523",
+    "content": "委託到宿舍時，結識<#FFEA73>同伴</color>的消耗降低5%"
+  },
+  {
+    "key": "language_10050524",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>時出現<#FFEA73>高級專長</color>的機率提升<#FFEA73>2%</color>"
+  },
+  {
+    "key": "language_10050525",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>消耗降低5%"
+  },
+  {
+    "key": "language_10050526",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050527",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050528",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050529",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050530",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050531",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>40%</color>"
+  },
+  {
+    "key": "language_10050532",
+    "content": "<#FFEA73>同伴</color>升級所需資源降低20%"
+  },
+  {
+    "key": "language_10050533",
+    "content": "委託到宿舍時，出現<#FFEA73>高級同伴</color>的機率提升<#FFEA73>3%</color>"
+  },
+  {
+    "key": "language_10050534",
+    "content": "委託到宿舍時，結識<#FFEA73>同伴</color>消耗降低8%"
+  },
+  {
+    "key": "language_10050535",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>出現<#FFEA73>高級專長</color>的機率提升<#FFEA73>3%</color>"
+  },
+  {
+    "key": "language_10050536",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>消耗降低8%"
+  },
+  {
+    "key": "language_10050537",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050538",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050539",
+    "content": "委託到<#FFEA73>建築</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050540",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=0><#FFEA73>觀象鏡</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050541",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=1><#FFEA73>無眠燭臺</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050542",
+    "content": "委託到<#FFEA73>據點</color>中時，<sprite=2><#FFEA73>銀枝的新芽</color>產出提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050543",
+    "content": "<#FFEA73>同伴</color>升級所需資源降低30%"
+  },
+  {
+    "key": "language_10050544",
+    "content": "委託到宿舍時，出現<#FFEA73>高級同伴</color>的機率提升<#FFEA73>5%</color>"
+  },
+  {
+    "key": "language_10050545",
+    "content": "委託到宿舍時，結識<#FFEA73>同伴</color>的消耗降低10%"
+  },
+  {
+    "key": "language_10050546",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>出現<#FFEA73>高級專長</color>的機率提升<#FFEA73>5%</color>"
+  },
+  {
+    "key": "language_10050547",
+    "content": "委託到學院主樓時，重置<#FFEA73>專長</color>消耗降低10%"
+  },
+  {
+    "key": "language_10050548",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=0><#FFEA73>觀象鏡</color>基礎產量+<#FFEA73>20</color>"
+  },
+  {
+    "key": "language_10050549",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=0><#FFEA73>觀象鏡</color>基礎產量+<#FFEA73>40</color>"
+  },
+  {
+    "key": "language_10050550",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=0><#FFEA73>觀象鏡</color>基礎產量+<#FFEA73>100</color>"
+  },
+  {
+    "key": "language_10050551",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=1><#FFEA73>無眠燭臺</color>基礎產量+<#FFEA73>10</color>"
+  },
+  {
+    "key": "language_10050552",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=1><#FFEA73>無眠燭臺</color>基礎產量+<#FFEA73>20</color>"
+  },
+  {
+    "key": "language_10050553",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=1><#FFEA73>無眠燭臺</color>基礎產量+<#FFEA73>50</color>"
+  },
+  {
+    "key": "language_10050554",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=2><#FFEA73>銀枝的新芽</color>基礎產量+<#FFEA73>1</color>"
+  },
+  {
+    "key": "language_10050555",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=2><#FFEA73>銀枝的新芽</color>基礎產量+<#FFEA73>2</color>"
+  },
+  {
+    "key": "language_10050556",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=2><#FFEA73>銀枝的新芽</color>基礎產量+<#FFEA73>5</color>"
+  },
+  {
+    "key": "language_10050557",
+    "content": "每回合生產<sprite=0><#FFEA73>觀象鏡</color>×140"
+  },
+  {
+    "key": "language_10050558",
+    "content": "每回合生產<sprite=0><#FFEA73>觀象鏡</color>×280"
+  },
+  {
+    "key": "language_10050559",
+    "content": "每回合生產<sprite=0><#FFEA73>觀象鏡</color>×700"
+  },
+  {
+    "key": "language_10050560",
+    "content": "每回合生產<sprite=1><#FFEA73>無眠燭臺</color>×70"
+  },
+  {
+    "key": "language_10050561",
+    "content": "每回合生產<sprite=1><#FFEA73>無眠燭臺</color>×140"
+  },
+  {
+    "key": "language_10050562",
+    "content": "每回合生產<sprite=1><#FFEA73>無眠燭臺</color>×350"
+  },
+  {
+    "key": "language_10050563",
+    "content": "每回合生產<sprite=2><#FFEA73>銀枝的新芽</color>×7"
+  },
+  {
+    "key": "language_10050564",
+    "content": "每回合生產<sprite=2><#FFEA73>銀枝的新芽</color>×14"
+  },
+  {
+    "key": "language_10050565",
+    "content": "每回合生產<sprite=2><#FFEA73>銀枝的新芽</color>×35"
+  },
+  {
+    "key": "language_10050566",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=0><#FFEA73>觀象鏡</color>基礎產量+<#FFEA73>32</color>"
+  },
+  {
+    "key": "language_10050567",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=0><#FFEA73>觀象鏡</color>基礎產量+<#FFEA73>60</color>"
+  },
+  {
+    "key": "language_10050568",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=1><#FFEA73>無眠燭臺</color>基礎產量+<#FFEA73>16</color>"
+  },
+  {
+    "key": "language_10050569",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=1><#FFEA73>無眠燭臺</color>基礎產量+<#FFEA73>30</color>"
+  },
+  {
+    "key": "language_10050570",
+    "content": "每委託一個<#FFEA73>同伴</color>，<sprite=2><#FFEA73>銀枝的新芽</color>基礎產量+<#FFEA73>3</color>"
+  },
+  {
+    "key": "language_10050571",
+    "content": "每回合生產<sprite=0><#FFEA73>觀象鏡</color>×224"
+  },
+  {
+    "key": "language_10050572",
+    "content": "每回合生產<sprite=0><#FFEA73>觀象鏡</color>×420"
+  },
+  {
+    "key": "language_10050573",
+    "content": "每回合生產<sprite=1><#FFEA73>無眠燭臺</color>×112"
+  },
+  {
+    "key": "language_10050574",
+    "content": "每回合生產<sprite=1><#FFEA73>無眠燭臺</color>×210"
+  },
+  {
+    "key": "language_10050575",
+    "content": "每回合生產<sprite=2><#FFEA73>銀枝的新芽</color>×10"
+  },
+  {
+    "key": "language_10050576",
+    "content": "每回合生產<sprite=2><#FFEA73>銀枝的新芽</color>×21"
+  },
+  {
+    "key": "language_10050577",
+    "content": "<#FFEA73>觀象鏡</color>產量提升"
+  },
+  {
+    "key": "language_10050578",
+    "content": "<sprite=0><#FFEA73>觀象鏡</color>產量提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050579",
+    "content": "<#FFEA73>無眠燭臺</color>產量提升"
+  },
+  {
+    "key": "language_10050580",
+    "content": "<sprite=1><#FFEA73>無眠燭臺</color>產量提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050581",
+    "content": "<#FFEA73>銀枝的新芽</color>產量提升"
+  },
+  {
+    "key": "language_10050582",
+    "content": "<sprite=2><#FFEA73>銀枝的新芽</color>產量提升<#FFEA73>50%</color>"
+  },
+  {
+    "key": "language_10050583",
+    "content": "結識<#FFEA73>同伴</color>消耗降低"
+  },
+  {
+    "key": "language_10050584",
+    "content": "結識<#FFEA73>同伴</color>的消耗降低10%"
+  },
+  {
+    "key": "language_10050585",
+    "content": "重置<#FFEA73>專長</color>消耗降低"
+  },
+  {
+    "key": "language_10050586",
+    "content": "重置<#FFEA73>專長</color>消耗降低10%"
+  },
+  {
+    "key": "language_10050587",
+    "content": "愛絲琳"
+  },
+  {
+    "key": "language_10050588",
+    "content": "西繆斯"
+  },
+  {
+    "key": "language_10050589",
+    "content": "波澤蒂"
+  },
+  {
+    "key": "language_10050590",
+    "content": "安琪蕾特"
+  },
+  {
+    "key": "language_10050591",
+    "content": "阿里安"
+  },
+  {
+    "key": "language_10050592",
+    "content": "戒律學學徒"
+  },
+  {
+    "key": "language_10050593",
+    "content": "再生學學徒"
+  },
+  {
+    "key": "language_10050594",
+    "content": "觀察學學徒"
+  },
+  {
+    "key": "language_10050595",
+    "content": "競技學學徒"
+  },
+  {
+    "key": "language_10050596",
+    "content": "靜滯學學徒"
+  },
+  {
+    "key": "language_10050597",
+    "content": "變化學學徒"
+  },
+  {
+    "key": "language_10050598",
+    "content": "昇華學學徒"
+  },
+  {
+    "key": "language_10050599",
+    "content": "創造學學徒"
+  },
+  {
+    "key": "language_10050600",
+    "content": "靈智學學徒"
+  },
+  {
+    "key": "language_10050601",
+    "content": "辯論學學徒"
+  },
+  {
+    "key": "language_10050602",
+    "content": "交流學學徒"
+  },
+  {
+    "key": "language_10050603",
+    "content": "燭語學學徒"
+  },
+  {
+    "key": "language_10050604",
+    "content": "恐懼未來之人"
+  },
+  {
+    "key": "language_10050605",
+    "content": "放棄思考之人"
+  },
+  {
+    "key": "language_10050606",
+    "content": "正在翹課之人"
+  },
+  {
+    "key": "language_10050607",
+    "content": "失去理智之人"
+  },
+  {
+    "key": "language_10050608",
+    "content": "燭語研究者"
+  },
+  {
+    "key": "language_10050609",
+    "content": "美食愛好者"
+  },
+  {
+    "key": "language_10050610",
+    "content": "“餘光”"
+  },
+  {
+    "key": "language_10050611",
+    "content": "觀象鏡"
+  },
+  {
+    "key": "language_10050612",
+    "content": "無眠燭臺"
+  },
+  {
+    "key": "language_10050613",
+    "content": "銀枝的新芽"
+  },
+  {
+    "key": "language_10050614",
+    "content": "觀察者之眼"
+  },
+  {
+    "key": "language_10050615",
+    "content": "{限定徵集規則}\n<color=#B65223>【▩1%s】</color>巡遊限定角色徵集現已開啟，玩家可以從中邀請巡遊限定up角色及限時活動up角色。\n<color=#B65223>【▩1%s】</color>屬於<color=#B65223>【巡遊限定徵集】</color>，與同類型徵集的保底機制不共享。\n活動期間內，6星巡遊限定角色<color=#B65223>[upname=1]</color>以及5星角色<color=#B65223>[upname=2]</color>、<color=#B65223>[upname=3]</color>的徵集獲取機率將大幅提升！\n<color=#B65223>[upname=1]</color>為巡遊限定角色，不加入除<color=#B65223>【巡遊限定徵集】</color>之外的其他類型徵集。\n巡遊限定角色在後續的<color=#B65223>【巡遊限定徵集】</color>中可再次獲取。\n本次活動屬於<color=#B65223>【巡遊限定徵集】</color>，徵集保底次數將單獨累積，不會與同類徵集共享。\n本次徵集活動結束後，<color=#B65223>【巡遊限定徵集】</color>的保底次數將會清零，不會繼承至其他類型徵集活動。\n\n▪  在本次徵集活動中，每10次徵集必會獲得至少1名4星或以上角色。\n▪  一般情況下所有角色均適用基礎機率，如觸發機率UP、保底等以具體規則為準。\n\n\n{限定徵集機率說明}\n在<color=#B65223>【▩1%s】</color>徵集活動中，\n6星角色徵集的基礎機率為1.5%，綜合機率（含保底）2.36%；\n5星角色徵集的基礎機率為8.5%；\n4星角色徵集的基礎機率為40%；\n3星角色徵集的基礎機率為45%；\n2星角色徵集的基礎機率為5%。\n\n當徵集獲取6星角色時，有50%的機率為本期6星UP角色<color=#B65223>[upname=1]</color>。如果本次徵集獲取的6星角色非本期6星UP角色，則下次徵集獲取的6星角色必定為本期6星UP角色。\n當徵集獲取5星角色時，有50%的機率為本期5星UP角色<color=#B65223>[upname=2]</color>、<color=#B65223>[upname=3]</color>中的一個。每個本期5星UP角色的獲取機率均等。\n{特殊說明}\n在本次<color=#B65223>【▩1%s】</color>限時徵集活動中，若連續60次徵集未獲取6星角色，則下次徵集獲取6星角色的機率將從1.5%提升至4%。若該次徵集仍未獲取6星角色，則後續每次徵集獲取6星角色的機率將繼續依照2.5%累加遞升。\n最多70次徵集必定能通過保底獲取6星角色。\n注意：獲得6星角色後，在<color=#B65223>【巡遊限定徵集】</color>類型活動中獲取6星角色的機率將恢復至1.5%。\n\n\n{獲得重複角色}\n\n無論通過何種方式（包含但不限於徵集、銀行兌換、系統贈送等）\n\n▪  獲取相同6星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>12</color>個大容量迷途之聲；第7次及之後，每次將轉化成<color=#B65223>28</color>個大容\n   量迷途之聲和<color=#B65223>10</color>個靈性顯影液。\n\n▪  獲取相同5星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>3</color>個大容量迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>7</color>個大容\n   量迷途之聲。\n\n▪  獲取相同4星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>8</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>12</color>個迷途之\n   聲。\n\n▪  獲取相同3星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>4</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>7</color>個迷途之聲。\n\n▪  獲取相同2星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>3</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>5</color>個迷途之聲。"
+  },
+  {
+    "key": "language_10050616",
+    "content": "1.活動期間，玩家首次登入可獲取<#b95323>5</color>枚愛樂撥片，此後每日登入可獲得<#b95323>1</color>枚愛樂撥片，最多可獲得<#b95323>16</color>枚愛樂撥片。\n2.消耗<#b95323>1</color>枚愛樂撥片可在迭奏之夜獎池中隨機抽取1份獎勵。\n3.獎池中共有<#b95323>16</color>份獎勵，每份獎勵獲得後從獎池中消失，不可重複獲取；若獎勵存在多份，則每次獲取減少1份，直至獎勵可獲取份數為0後不可再獲取。\n4.活動結束時，未使用的愛樂撥片將不可繼續使用，未獲取的獎勵將不會進行獎勵補發。\n"
+  },
+  {
+    "key": "language_10050617",
+    "content": "{使用規則}\n<color=#B65223>金紡輪</color>為特殊徵集道具，玩家使用後可進行3次模擬十連徵集，徵集範圍為4.0版本【於湖中央】內的全部角色。<color=#B65223>金紡輪</color>使用過程中的所有徵集均為<color=#B65223>模擬十連徵集</color>，各模擬十連徵集保底機制獨立，不與任意類型徵集累計次數共享。\n\n▪  在本次徵集活動中，每次模擬十連徵集至少會有1名6星角色，13%的機率獲取2個6星角色，剩餘徵集結果按照常駐徵集的基礎機率結算。其中，3次模擬中，至少1次模擬產生2個6星的機率為 ​34.15%​。\n▪  在本次徵集活動中，玩家可進行3次模擬十連徵集，並從中選擇1次結果作為最終結果。\n▪  在本次徵集活動中，3次模擬的結果會在過程中自動保存，玩家可以選擇3次模擬中的任一結果，模擬結果需經過最終確認後生效。\n▪  每次模擬產生的角色組合不重複。\n\n注：<color=#B65223>金紡輪</color>將於2027年01月28日04:59:59（UTC+8）過期，超出期限但仍未使用的情況下，該道具將在過期後從倉庫內銷毀，請務必在使用期限前使用。\n\n{基礎機率說明}\n在<color=#B65223>金紡輪</color>徵集活動中，綜合機率（含保底）不低於11.35%；\n6星角色徵集的基礎機率為1.5%；\n5星角色徵集的基礎機率為8.5%；\n4星角色徵集的基礎機率為40%；\n3星角色徵集的基礎機率為45%；\n2星角色徵集的基礎機率為5%。\n\n{獲得重複角色}\n\n無論通過何種方式（包含但不限於徵集、銀行兌換、系統贈送等）\n\n▪  獲取相同6星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>12</color>個大容量迷途之聲；第7次及之後，每次將轉化成<color=#B65223>28</color>個大容\n   量迷途之聲和<color=#B65223>10</color>個靈性顯影液。\n\n▪  獲取相同5星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>3</color>個大容量迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>7</color>個大容\n   量迷途之聲。\n\n▪  獲取相同4星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>8</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>12</color>個迷途之\n   聲。\n\n▪  獲取相同3星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>4</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>7</color>個迷途之聲。\n\n▪  獲取相同2星角色時：第2～6次，每次將轉化為<color=#B65223>1</color>個對應角色的人物\n   造像和<color=#B65223>3</color>個迷途之聲；第7次及之後，每次將僅轉化成<color=#B65223>5</color>個迷途之聲。"
+  },
+  {
+    "key": "language_10050618",
+    "content": "“本色出演”"
+  },
+  {
+    "key": "language_10050619",
+    "content": "名譽決勝局"
+  },
+  {
+    "key": "language_10050620",
+    "content": "偉大舵手"
+  },
+  {
+    "key": "language_10050621",
+    "content": "颶風眼"
+  },
+  {
+    "key": "language_10050622",
+    "content": "荊棘清理法"
+  },
+  {
+    "key": "language_10050623",
+    "content": "群星圖鑒"
+  },
+  {
+    "key": "language_10050624",
+    "content": "消費主義戰爭"
+  },
+  {
+    "key": "language_10050625",
+    "content": "此刻的預見"
+  },
+  {
+    "key": "language_10050626",
+    "content": "圓桌榮譽席"
+  },
+  {
+    "key": "language_10050627",
+    "content": "傳說謝幕式"
+  },
+  {
+    "key": "language_10050628",
+    "content": "可於<color=#AC5320>光影迴廊</color>處兌換稀有獎勵。"
+  },
+  {
+    "key": "language_10050629",
+    "content": "獨一調·湖的漣漪"
+  },
+  {
+    "key": "language_10050630",
+    "content": "獨一調·第一滴雨"
+  },
+  {
+    "key": "language_10050631",
+    "content": "拼貼式觀星"
+  },
+  {
+    "key": "language_10050632",
+    "content": "第一行詩"
+  },
+  {
+    "key": "language_10050633",
+    "content": "聖杯的呼喚"
+  },
+  {
+    "key": "language_10050634",
+    "content": "群星為夢和聲"
+  },
+  {
+    "key": "language_10050635",
+    "content": "致啟明星"
+  },
+  {
+    "key": "language_10050636",
+    "content": "卡美洛迷夢"
+  },
+  {
+    "key": "language_10050637",
+    "content": "非具象留影儀·應門者"
+  },
+  {
+    "key": "language_10050638",
+    "content": "十全調·命運亦需捧場"
+  },
+  {
+    "key": "language_10050639",
+    "content": "各行其是的、拾全拾美的線，可在【命運亦需捧場】徵集中使紡車轉動十周。\n<color=#AC5320>僅限用於【命運亦需捧場】中徵集角色。</color>【命運亦需捧場】巡遊限定徵集結束後，<color=#AC5320>該道具過期。</color>"
+  },
+  {
+    "key": "language_10050640",
+    "content": "十全調·不渝者的領航"
+  },
+  {
+    "key": "language_10050641",
+    "content": "各行其是的、拾全拾美的線，可在【不渝者的領航】徵集中使紡車轉動十周。\n<color=#AC5320>僅限用於狩勳女巫紅弩箭角色UP徵集【不渝者的領航】。</color>【不渝者的領航】限時徵集結束後，<color=#AC5320>該道具過期。</color>"
+  },
+  {
+    "key": "language_10050642",
+    "content": "獨一調·不渝者的領航"
+  },
+  {
+    "key": "language_10050643",
+    "content": "毋須編織的、獨一無二的線，可在【不渝者的領航】徵集中使紡車轉動一周。\n<color=#AC5320>僅限用於狩勳女巫紅弩箭角色UP徵集【不渝者的領航】。</color>【不渝者的領航】限時徵集結束後，<color=#AC5320>該道具過期。</color>"
+  },
+  {
+    "key": "language_10050644",
+    "content": "十全調·存在之火"
+  },
+  {
+    "key": "language_10050645",
+    "content": "各行其是的、拾全拾美的線，可在【存在之火】徵集中使紡車轉動十周。\n<color=#AC5320>僅限用於德雷克角色UP徵集【存在之火】。</color>【存在之火】限時徵集結束後，<color=#AC5320>該道具過期。</color>"
+  },
+  {
+    "key": "language_10050646",
+    "content": "獨一調·存在之火"
+  },
+  {
+    "key": "language_10050647",
+    "content": "毋須編織的、獨一無二的線，可在【存在之火】徵集中使紡車轉動一周。\n<color=#AC5320>僅限用於德雷克角色UP徵集【存在之火】。</color>【存在之火】限時徵集結束後，<color=#AC5320>該道具過期。</color>"
+  },
+  {
+    "key": "language_10050648",
+    "content": "收錄了一段回憶的磁記錄媒介。《應門者》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050649",
+    "content": "收錄了一段回憶的磁記錄媒介。《歇歇腳，旅人》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050650",
+    "content": "收錄了一段回憶的磁記錄媒介。《誓言與劍鋒》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050651",
+    "content": "收錄了一段回憶的磁記錄媒介。《七鰓鰻派之歌》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050652",
+    "content": "箱裝友誼·益友的啟發"
+  },
+  {
+    "key": "language_10050653",
+    "content": "迴盪著思緒的箱式相簿。開啟後可從中挑選指定的狂想6星角色到訪。"
+  },
+  {
+    "key": "language_10050654",
+    "content": "奇聞邀請函"
+  },
+  {
+    "key": "language_10050655",
+    "content": "一封邀請函，將隨機邀請一位未獲得的6星角色（截至3.7版本的非限定角色）到訪。\n若已擁有範圍內所有6星角色，將可自選1名6星角色。"
+  },
+  {
+    "key": "language_10050656",
+    "content": "旅途留影"
+  },
+  {
+    "key": "language_10050657",
+    "content": "迷思之繭·37"
+  },
+  {
+    "key": "language_10050658",
+    "content": "糾纏的、閃亮的腦海奇想，你曾遺失的，令指尖震顫狂喜的靈感。用於喚起37的閃念，並將37的狂想等級直升至MAX。"
+  },
+  {
+    "key": "language_10050659",
+    "content": "狩勳女巫紅弩箭的造像"
+  },
+  {
+    "key": "language_10050660",
+    "content": "德雷克的造像"
+  },
+  {
+    "key": "language_10050661",
+    "content": "格林杜爾的造像"
+  },
+  {
+    "key": "language_10050662",
+    "content": "使用後可在【於湖中央】徵集中進行模擬十連徵集，可從3次模擬十連徵集中選擇1次結果作為最終結果；\n使用該道具進行模擬十連徵集時：\n每次模擬<color=#AC5320>至少必得1個6星角色</color>，<color=#AC5320>13%</color>的機率獲取<color=#AC5320>2個6星</color>；\n3次模擬中，<color=#AC5320>至少1次模擬</color>產生<color=#AC5320>2個6星</color>的機率為<color=#AC5320>​34.15%</color>；\n每次模擬產生的角色組合不重複，模擬結果全保存，經最終確認後生效。"
+  },
+  {
+    "key": "language_10050663",
+    "content": "獨一調·湖心追述"
+  },
+  {
+    "key": "language_10050664",
+    "content": "獨具匠心、卓爾不凡的衣箱，開啟後，可從指定範圍內隨機獲得1件衣著：30%機率獲得Unique品級衣著，70%機率獲得Advanced品級衣著；同一品級內的每件衣著獲取機率均等。若重複獲得，Unique品級衣著將轉化為1680粹雨滴，Advanced品級衣著將轉化為1080粹雨滴。該道具將於<color=#AC5320>2027年1月28日04:59:59（UTC+8）過期。</color>"
+  },
+  {
+    "key": "language_10050665",
+    "content": "一份可使用優惠的衣著訂單。可在購買衣著時抵扣880粹雨滴。此道具將於<color=#AC5320>2027年1月28日04:59:59（UTC+8）過期。</color>若道具過期時已擁有當前版本【衣著風尚】中上架的所有衣著（包含返場的衣著），且未使用【成衣訂購惠選】，此道具將在過期後自動分解為880粹雨滴。"
+  },
+  {
+    "key": "language_10050666",
+    "content": "成衣訂購惠選·不夜烏托邦"
+  },
+  {
+    "key": "language_10050667",
+    "content": "一份可使用優惠的衣著訂單。可在購買【不夜烏托邦】套組衣著時抵扣390粹雨滴。此道具將於<color=#AC5320>2027年1月28日04:59:59（UTC+8）過期。</color>若道具過期時已擁有當前版本【衣著風尚】中上架的所有【不夜烏托邦】套組衣著，且未使用【成衣訂購惠選·不夜烏托邦】，此道具將在過期後自動分解為390粹雨滴。"
+  },
+  {
+    "key": "language_10050668",
+    "content": "傳說靜默一隅"
+  },
+  {
+    "key": "language_10050669",
+    "content": "37的往日"
+  },
+  {
+    "key": "language_10050670",
+    "content": "人們的身上留存著無數個過去，因此往日未逝。可用於解鎖角色往日寫照。"
+  },
+  {
+    "key": "language_10050671",
+    "content": "塞梅爾維斯的往日"
+  },
+  {
+    "key": "language_10050672",
+    "content": "空游無依"
+  },
+  {
+    "key": "language_10050673",
+    "content": "收錄了一段回憶的磁記錄媒介。《空游無依》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050674",
+    "content": "拍硬檔"
+  },
+  {
+    "key": "language_10050675",
+    "content": "收錄了一段回憶的磁記錄媒介。《拍硬檔》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050676",
+    "content": "不自由探戈"
+  },
+  {
+    "key": "language_10050677",
+    "content": "收錄了一段回憶的磁記錄媒介。《不自由探戈》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050678",
+    "content": "一切如煙"
+  },
+  {
+    "key": "language_10050679",
+    "content": "收錄了一段回憶的磁記錄媒介。《一切如煙》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050680",
+    "content": "一張唱片的使命"
+  },
+  {
+    "key": "language_10050681",
+    "content": "收錄了一段回憶的磁記錄媒介。《一張唱片的使命》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050682",
+    "content": "消逝"
+  },
+  {
+    "key": "language_10050683",
+    "content": "收錄了一段回憶的磁記錄媒介。《消逝》已經添加至氛圍製造機。"
+  },
+  {
+    "key": "language_10050684",
+    "content": "風化的平等"
+  },
+  {
+    "key": "language_10050685",
+    "content": "宣告之音"
+  },
+  {
+    "key": "language_10050686",
+    "content": "沸騰金色"
+  },
+  {
+    "key": "language_10050687",
+    "content": "不曾枯竭的湖"
+  },
+  {
+    "key": "language_10050688",
+    "content": "一封邀請函，將隨機邀請一位未獲得的6星角色（截至3.8版本的非限定角色）到訪。\n若已擁有範圍內所有6星角色，將可自選1名6星角色。"
+  },
+  {
+    "key": "language_10050689",
+    "content": "調換申請"
+  },
+  {
+    "key": "language_10050690",
+    "content": "一張特別的申請，可用於調換【奇聞邀請函】邀請的6星角色。"
+  },
+  {
+    "key": "language_10050691",
+    "content": "苦目夾心糖"
+  },
+  {
+    "key": "language_10050692",
+    "content": "在幕間加入少許賦格、少許華彩，連同苦目蜜糖攪拌。可恢復微量細胞活性。"
+  },
+  {
+    "key": "language_10050693",
+    "content": "銀禧門票"
+  },
+  {
+    "key": "language_10050694",
+    "content": "散發著油墨味的紙質票券。憑票入場，步入今夜的歡宴，享受篝火、舞曲和成桶的蘋果酒。可用於特別櫃檯兌換。"
+  },
+  {
+    "key": "language_10050695",
+    "content": "愛樂撥片"
+  },
+  {
+    "key": "language_10050696",
+    "content": "樂音與星光攜手打造的撥片，唯有它可使命運的心弦顫動。可用於在“迭奏之夜”活動中進行一次抽獎。"
+  },
+  {
+    "key": "language_10050697",
+    "content": "折射下的具象"
+  },
+  {
+    "key": "language_10050698",
+    "content": "一次折射，經命運的首肯，賦予所有光影以具象。用於“光影棲息處”，可兌換一次抽取饋贈的機會。"
+  },
+  {
+    "key": "language_10050699",
+    "content": "船喻"
+  },
+  {
+    "key": "language_10050700",
+    "content": "未誓者"
+  },
+  {
+    "key": "language_10050701",
+    "content": "致曾年輕的天空"
+  },
+  {
+    "key": "language_10050702",
+    "content": "空中戲法"
+  },
+  {
+    "key": "language_10050703",
+    "content": "宿命懸於劍尖"
+  },
+  {
+    "key": "language_10050704",
+    "content": "談天的時候"
+  },
+  {
+    "key": "language_10050705",
+    "content": "好客的年輕人"
+  },
+  {
+    "key": "language_10050706",
+    "content": "城堡"
+  },
+  {
+    "key": "language_10050707",
+    "content": "湖中仙女"
+  },
+  {
+    "key": "language_10050708",
+    "content": "一廂情願"
+  },
+  {
+    "key": "language_10050709",
+    "content": "真正的理由"
+  },
+  {
+    "key": "language_10050710",
+    "content": "腐朽的劍"
+  },
+  {
+    "key": "language_10050711",
+    "content": "威士忌與伏特加"
+  },
+  {
+    "key": "language_10050712",
+    "content": "忒修斯之船"
+  },
+  {
+    "key": "language_10050713",
+    "content": "危險席位"
+  },
+  {
+    "key": "language_10050714",
+    "content": "未被邀請者"
+  },
+  {
+    "key": "language_10050715",
+    "content": "高空湍流"
+  },
+  {
+    "key": "language_10050716",
+    "content": "暴風眼"
+  },
+  {
+    "key": "language_10050717",
+    "content": "龐大的，渺小的"
+  },
+  {
+    "key": "language_10050718",
+    "content": "永恆的歸來"
+  },
+  {
+    "key": "language_10050719",
+    "content": "小插曲"
+  },
+  {
+    "key": "language_10050720",
+    "content": "叛逆的劍"
+  },
+  {
+    "key": "language_10050721",
+    "content": "俯衝，然後爬升"
+  },
+  {
+    "key": "language_10050722",
+    "content": "探險者"
+  },
+  {
+    "key": "language_10050723",
+    "content": "完美騎士"
+  },
+  {
+    "key": "language_10050724",
+    "content": "奇幻小說"
+  },
+  {
+    "key": "language_10050725",
+    "content": "末頁與扉頁"
+  },
+  {
+    "key": "language_10050726",
+    "content": "七代表"
+  },
+  {
+    "key": "language_10050727",
+    "content": "制度化教育"
+  },
+  {
+    "key": "language_10050728",
+    "content": "爭舵"
+  },
+  {
+    "key": "language_10050729",
+    "content": "外鄉人"
+  },
+  {
+    "key": "language_10050730",
+    "content": "高貴的謊言"
+  },
+  {
+    "key": "language_10050731",
+    "content": "好消息，壞消息"
+  },
+  {
+    "key": "language_10050732",
+    "content": "一切破碎，一切成灰"
+  },
+  {
+    "key": "language_10050733",
+    "content": ""
+  },
+  {
+    "key": "language_10050734",
+    "content": ""
+  },
+  {
+    "key": "language_10050735",
+    "content": ""
+  },
+  {
+    "key": "language_10050736",
+    "content": ""
+  },
+  {
+    "key": "language_10050737",
+    "content": ""
+  },
+  {
+    "key": "language_10050738",
+    "content": "貝特茜"
+  },
+  {
+    "key": "language_10050739",
+    "content": "隸屬於重塑之手的飛行女巫。\n她仍舊迅捷、果敢，以完美的俯衝穿越身下的雲層——那是她的獵物所見的最後一幕。"
+  },
+  {
+    "key": "language_10050740",
+    "content": "德雷克"
+  },
+  {
+    "key": "language_10050741",
+    "content": "小鎮上一位普通的青年，無人知曉他的來歷。他徘徊在蒼鷹盤旋的海岸，望向那新的際遇與篇章。"
+  },
+  {
+    "key": "language_10050742",
+    "content": "重塑之手·飛彈"
+  },
+  {
+    "key": "language_10050743",
+    "content": "重塑之手所造的空中武器。\n命令所指之處是它唯一的信標，它始終如飛鳥般保持著翱翔的姿態，直至身影消逝在火與塵土中。"
+  },
+  {
+    "key": "language_10050744",
+    "content": "“貝特茜”"
+  },
+  {
+    "key": "language_10050745",
+    "content": "受賜“力量”的貝特茜。\n她如此期盼著“祂”的到來，直至黑夜如願降臨於她眼中，不管那是以什麼作為代價。"
+  },
+  {
+    "key": "language_10050746",
+    "content": "侵蝕的意志"
+  },
+  {
+    "key": "language_10050747",
+    "content": "黑夜意志的化身、“祂”的耳目與喉舌，在驚叫聲中以尖喙與利爪撕裂白晝的幕帷。"
+  },
+  {
+    "key": "language_10050748",
+    "content": "食霧蟲"
+  },
+  {
+    "key": "language_10050749",
+    "content": "棲息在霧中的蛾形魔精。\n它們總在尋找新鮮的食物，連寫著新鮮事的紙頁都能贏得它們的青睞。"
+  },
+  {
+    "key": "language_10050750",
+    "content": "蘭斯洛特"
+  },
+  {
+    "key": "language_10050751",
+    "content": "圓桌騎士之一，人稱“湖上的蘭斯洛特”。他以無瑕的鋒刃侍奉王與榮耀，始終銘記著身為騎士的諾言。"
+  },
+  {
+    "key": "language_10050752",
+    "content": "重塑之手·術士"
+  },
+  {
+    "key": "language_10050753",
+    "content": "重塑之手的術士，為“儀式”獻祭了一切的引領者，已然拋卻了自己的名姓與過往。與她一同舉起桌上的蜜漿，以雙手、以鮮血、以靈魂為儀式獻上祝禱。"
+  },
+  {
+    "key": "language_10050754",
+    "content": "虔誠的追隨者"
+  },
+  {
+    "key": "language_10050755",
+    "content": "重塑之手的追隨者，曾在面具中得見信仰，而後以發自內心的讚頌踐行了其對虔誠的理解。"
+  },
+  {
+    "key": "language_10050756",
+    "content": "呼嘯的意志"
+  },
+  {
+    "key": "language_10050757",
+    "content": "象徵著力量與速度的“本源”，人類心中的嚮往與畏懼之所在。懦弱者的刀劍已在隆隆雷鳴中折翼，唯有真正堅固的意志能戰勝那颶風中的身影。"
+  },
+  {
+    "key": "language_10050758",
+    "content": "浴血蘭斯洛特"
+  },
+  {
+    "key": "language_10050759",
+    "content": "他緊握那柄不肯歸鞘的長劍，兵刃與血肉的嘶鳴未能阻攔他的腳步。他將高舉屬於騎士的榮耀，直至化為齏粉與塵埃的最後一刻。"
+  },
+  {
+    "key": "language_10050760",
+    "content": "空鎧甲"
+  },
+  {
+    "key": "language_10050761",
+    "content": "一具填滿忠誠的空甲胄，卡美洛的守門人。\n它始終靜默地佇立在那空蕩城堡的中央。無知的闖入者們竊喜於自己精妙的潛入技巧——直到身後那聲沉重的聲響落下。"
+  },
+  {
+    "key": "language_10050762",
+    "content": "使役大地·摩根"
+  },
+  {
+    "key": "language_10050763",
+    "content": "自流溢著血與燼的聖杯中歸來的女巫，她號令巨龍自岩石中復生，熔岩化作血液於石隙間奔湧。\n野心燒灼著卡美洛的土地，她凝視著那遊隼，駛馭著大地再次躍向天穹頂端——"
+  },
+  {
+    "key": "language_10050764",
+    "content": "子彈的冬年"
+  },
+  {
+    "key": "language_10050765",
+    "content": "非現實屬類，徘徊於冬日戰場的靈魂將自身獻祭，渴盼一個縹緲的勝利。吹響衝鋒的號角，壟斷所有的苦寒，在理想實現之前，舊日、大地，以及所有作物都必須保持齊整的白色。\n為此前仆後繼，為此一往無前，這是必要的。"
+  },
+  {
+    "key": "language_10050766",
+    "content": "凜冬的忠犬"
+  },
+  {
+    "key": "language_10050767",
+    "content": "它已排查大地的扭結，厚厚的積雪不會阻礙炮火的跳動。"
+  },
+  {
+    "key": "language_10050768",
+    "content": "隆冬的戎卒"
+  },
+  {
+    "key": "language_10050769",
+    "content": "他已踏過凜冽的冰河，無盡的冬日不會拖沓前進的步伐。"
+  },
+  {
+    "key": "language_10050770",
+    "content": "貝麗爾軼事"
+  },
+  {
+    "key": "language_10050771",
+    "content": "循線索而至"
+  },
+  {
+    "key": "language_10050772",
+    "content": "國王銀禧宴會"
+  },
+  {
+    "key": "language_10050773",
+    "content": ""
+  },
+  {
+    "key": "language_10050774",
+    "content": "應門者·上"
+  },
+  {
+    "key": "language_10050775",
+    "content": "應門者·下"
+  },
+  {
+    "key": "language_10050776",
+    "content": "魔精星期五"
+  },
+  {
+    "key": "language_10050777",
+    "content": "一千零一聲"
+  },
+  {
+    "key": "language_10050778",
+    "content": "迭奏之夜"
+  },
+  {
+    "key": "language_10050779",
+    "content": "眾聲的譜成"
+  },
+  {
+    "key": "language_10050780",
+    "content": "光影棲息處"
+  },
+  {
+    "key": "language_10050781",
+    "content": "星間的虹光"
+  },
+  {
+    "key": "language_10050782",
+    "content": "海岸的撿拾"
+  },
+  {
+    "key": "language_10050783",
+    "content": "紅隼奏鳴"
+  },
+  {
+    "key": "language_10050784",
+    "content": "往日如是"
+  },
+  {
+    "key": "language_10050785",
+    "content": "金紡輪特殊抽卡"
+  },
+  {
+    "key": "language_10050786",
+    "content": "尋找七角雪"
+  },
+  {
+    "key": "language_10050787",
+    "content": ""
+  },
+  {
+    "key": "language_10050788",
+    "content": ""
+  },
+  {
+    "key": "language_10050789",
+    "content": ""
+  },
+  {
+    "key": "language_10050790",
+    "content": ""
+  },
+  {
+    "key": "language_10050791",
+    "content": ""
+  },
+  {
+    "key": "language_10050792",
+    "content": ""
+  },
+  {
+    "key": "language_10050793",
+    "content": "極限俯衝"
+  },
+  {
+    "key": "language_10050794",
+    "content": "眼鏡蛇機動"
+  },
+  {
+    "key": "language_10050795",
+    "content": "試試殺手鐧"
+  },
+  {
+    "key": "language_10050796",
+    "content": "永動引擎"
+  },
+  {
+    "key": "language_10050797",
+    "content": "永動引擎Ⅱ"
+  },
+  {
+    "key": "language_10050798",
+    "content": "永動引擎Ⅲ"
+  },
+  {
+    "key": "language_10050799",
+    "content": "擊毀"
+  },
+  {
+    "key": "language_10050800",
+    "content": "歸謬"
+  },
+  {
+    "key": "language_10050801",
+    "content": ""
+  },
+  {
+    "key": "language_10050802",
+    "content": ""
+  },
+  {
+    "key": "language_10050803",
+    "content": "洞知增幅"
+  },
+  {
+    "key": "language_10050804",
+    "content": "儀式增幅"
+  },
+  {
+    "key": "language_10050805",
+    "content": "餘輝增幅"
+  },
+  {
+    "key": "language_10050806",
+    "content": "擊破增幅"
+  },
+  {
+    "key": "language_10050807",
+    "content": "破韌暴防降低"
+  },
+  {
+    "key": "language_10050808",
+    "content": "破韌暴防降低_子技能"
+  },
+  {
+    "key": "language_10050809",
+    "content": "潮汐加護"
+  },
+  {
+    "key": "language_10050810",
+    "content": "寒風喑啞"
+  },
+  {
+    "key": "language_10050811",
+    "content": "刀兵雀躍"
+  },
+  {
+    "key": "language_10050812",
+    "content": "以戰火供奉冬日"
+  },
+  {
+    "key": "language_10050813",
+    "content": "敗露"
+  },
+  {
+    "key": "language_10050814",
+    "content": "會師"
+  },
+  {
+    "key": "language_10050815",
+    "content": "撕咬天性"
+  },
+  {
+    "key": "language_10050816",
+    "content": "軍令所向"
+  },
+  {
+    "key": "language_10050817",
+    "content": "吠聲中奔襲"
+  },
+  {
+    "key": "language_10050818",
+    "content": "軍犬的效忠"
+  },
+  {
+    "key": "language_10050819",
+    "content": "戰術後退"
+  },
+  {
+    "key": "language_10050820",
+    "content": "死不旋踵的決心"
+  },
+  {
+    "key": "language_10050821",
+    "content": "騎兵之勞"
+  },
+  {
+    "key": "language_10050822",
+    "content": "衝鋒"
+  },
+  {
+    "key": "language_10050823",
+    "content": "無影獵手"
+  },
+  {
+    "key": "language_10050824",
+    "content": ""
+  },
+  {
+    "key": "language_10050825",
+    "content": "安溫賜福"
+  },
+  {
+    "key": "language_10050826",
+    "content": "無聲狩獵"
+  },
+  {
+    "key": "language_10050827",
+    "content": "無聲狩獵Ⅱ"
+  },
+  {
+    "key": "language_10050828",
+    "content": "為加餐而戰"
+  },
+  {
+    "key": "language_10050829",
+    "content": ""
+  },
+  {
+    "key": "language_10050830",
+    "content": ""
+  },
+  {
+    "key": "language_10050831",
+    "content": ""
+  },
+  {
+    "key": "language_10050832",
+    "content": ""
+  },
+  {
+    "key": "language_10050833",
+    "content": ""
+  },
+  {
+    "key": "language_10050834",
+    "content": ""
+  },
+  {
+    "key": "language_10050835",
+    "content": ""
+  },
+  {
+    "key": "language_10050836",
+    "content": "陣型排布"
+  },
+  {
+    "key": "language_10050837",
+    "content": "目標鎖定"
+  },
+  {
+    "key": "language_10050838",
+    "content": "火力集中"
+  },
+  {
+    "key": "language_10050839",
+    "content": "致命俯衝"
+  },
+  {
+    "key": "language_10050840",
+    "content": "精神提振"
+  },
+  {
+    "key": "language_10050841",
+    "content": "以銀輝閃爍"
+  },
+  {
+    "key": "language_10050842",
+    "content": "以銳意拭劍"
+  },
+  {
+    "key": "language_10050843",
+    "content": "鋒芒的新篇"
+  },
+  {
+    "key": "language_10050844",
+    "content": "披靡之劍"
+  },
+  {
+    "key": "language_10050845",
+    "content": "尾焰"
+  },
+  {
+    "key": "language_10050846",
+    "content": "目標校準"
+  },
+  {
+    "key": "language_10050847",
+    "content": "精確擊落"
+  },
+  {
+    "key": "language_10050848",
+    "content": "引爆時刻"
+  },
+  {
+    "key": "language_10050849",
+    "content": "群鴉之變"
+  },
+  {
+    "key": "language_10050850",
+    "content": "未知的凝視"
+  },
+  {
+    "key": "language_10050851",
+    "content": "黑夜的低語"
+  },
+  {
+    "key": "language_10050852",
+    "content": "群鴉的哀歌"
+  },
+  {
+    "key": "language_10050853",
+    "content": "群鴉的盛宴-無烏鴉分支"
+  },
+  {
+    "key": "language_10050854",
+    "content": "群鴉的盛宴-犧牲烏鴉"
+  },
+  {
+    "key": "language_10050855",
+    "content": "群鴉的盛宴-增傷重召"
+  },
+  {
+    "key": "language_10050856",
+    "content": "降禍"
+  },
+  {
+    "key": "language_10050857",
+    "content": "啄蝕"
+  },
+  {
+    "key": "language_10050858",
+    "content": "利爪"
+  },
+  {
+    "key": "language_10050859",
+    "content": "自黑夜之中"
+  },
+  {
+    "key": "language_10050860",
+    "content": "烏鴉大招-額外釋放"
+  },
+  {
+    "key": "language_10050861",
+    "content": "迷霧戲法"
+  },
+  {
+    "key": "language_10050862",
+    "content": "鱗粉散落"
+  },
+  {
+    "key": "language_10050863",
+    "content": "美味品嚐"
+  },
+  {
+    "key": "language_10050864",
+    "content": "霧下問候"
+  },
+  {
+    "key": "language_10050865",
+    "content": "騎士守則"
+  },
+  {
+    "key": "language_10050866",
+    "content": "長鋒所指"
+  },
+  {
+    "key": "language_10050867",
+    "content": "湖光所映"
+  },
+  {
+    "key": "language_10050868",
+    "content": "諸鋒齊至"
+  },
+  {
+    "key": "language_10050869",
+    "content": "齊聲祝禱"
+  },
+  {
+    "key": "language_10050870",
+    "content": "淨化之祝禱"
+  },
+  {
+    "key": "language_10050871",
+    "content": "緘默之祝禱"
+  },
+  {
+    "key": "language_10050872",
+    "content": "血肉所磨滅的"
+  },
+  {
+    "key": "language_10050873",
+    "content": "激情禮讚"
+  },
+  {
+    "key": "language_10050874",
+    "content": "低沉的吟哦"
+  },
+  {
+    "key": "language_10050875",
+    "content": "高亢的歌詠"
+  },
+  {
+    "key": "language_10050876",
+    "content": "虔誠的讚頌"
+  },
+  {
+    "key": "language_10050877",
+    "content": "蒙翳"
+  },
+  {
+    "key": "language_10050878",
+    "content": "以雲流奔襲"
+  },
+  {
+    "key": "language_10050879",
+    "content": "以風暴裁決"
+  },
+  {
+    "key": "language_10050880",
+    "content": "追獵者之箭"
+  },
+  {
+    "key": "language_10050881",
+    "content": "“不屈”"
+  },
+  {
+    "key": "language_10050882",
+    "content": "飲血長劍"
+  },
+  {
+    "key": "language_10050883",
+    "content": "拒不退卻"
+  },
+  {
+    "key": "language_10050884",
+    "content": "誓以諾言"
+  },
+  {
+    "key": "language_10050885",
+    "content": "“入侵者止步。”"
+  },
+  {
+    "key": "language_10050886",
+    "content": "以己為盾"
+  },
+  {
+    "key": "language_10050887",
+    "content": "“本職工作。”"
+  },
+  {
+    "key": "language_10050888",
+    "content": "“驅逐！”"
+  },
+  {
+    "key": "language_10050889",
+    "content": "以嘶吼銘鐫"
+  },
+  {
+    "key": "language_10050890",
+    "content": "忿怒之振翼"
+  },
+  {
+    "key": "language_10050891",
+    "content": "授之以灼浪"
+  },
+  {
+    "key": "language_10050892",
+    "content": "賜之以烈火"
+  },
+  {
+    "key": "language_10050893",
+    "content": "熔盡骨與血"
+  },
+  {
+    "key": "language_10050894",
+    "content": "灰燼序曲"
+  },
+  {
+    "key": "language_10050895",
+    "content": "硫磺屏障"
+  },
+  {
+    "key": "language_10050896",
+    "content": "燎原哀歌"
+  },
+  {
+    "key": "language_10050897",
+    "content": "決鬥"
+  },
+  {
+    "key": "language_10050898",
+    "content": "決鬥條"
+  },
+  {
+    "key": "language_10050899",
+    "content": "決鬥·玩家進度監聽"
+  },
+  {
+    "key": "language_10050900",
+    "content": "決鬥·怪物進度監聽"
+  },
+  {
+    "key": "language_10050901",
+    "content": "決鬥·玩家計時"
+  },
+  {
+    "key": "language_10050902",
+    "content": "決鬥·怪物計時"
+  },
+  {
+    "key": "language_10050903",
+    "content": "決鬥·玩家結算"
+  },
+  {
+    "key": "language_10050904",
+    "content": "決鬥·怪物結算"
+  },
+  {
+    "key": "language_10050905",
+    "content": ""
+  },
+  {
+    "key": "language_10050906",
+    "content": ""
+  },
+  {
+    "key": "language_10050907",
+    "content": ""
+  },
+  {
+    "key": "language_10050908",
+    "content": ""
+  },
+  {
+    "key": "language_10050909",
+    "content": ""
+  },
+  {
+    "key": "language_10050910",
+    "content": ""
+  },
+  {
+    "key": "language_10050911",
+    "content": "一瞬野火"
+  },
+  {
+    "key": "language_10050912",
+    "content": "所向唯真"
+  },
+  {
+    "key": "language_10050913",
+    "content": "我心何往"
+  },
+  {
+    "key": "language_10050914",
+    "content": "縱火的蝰蛇"
+  },
+  {
+    "key": "language_10050915",
+    "content": "縱火的蝰蛇Ⅱ"
+  },
+  {
+    "key": "language_10050916",
+    "content": "縱火的蝰蛇Ⅲ"
+  },
+  {
+    "key": "language_10050917",
+    "content": "心火不可囚"
+  },
+  {
+    "key": "language_10050918",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:0>】時將累計【餘輝<id:0>】；\n進入戰鬥時若存在【餘輝<id:0>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:0>】每累計增加150，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:0>】"
+  },
+  {
+    "key": "language_10050919",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:1>】時將累計【餘輝<id:1>】；\n進入戰鬥時若存在【餘輝<id:1>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:1>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:1>】"
+  },
+  {
+    "key": "language_10050920",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:2>】時將累計【餘輝<id:2>】；\n進入戰鬥時若存在【餘輝<id:2>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:2>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:2>】"
+  },
+  {
+    "key": "language_10050921",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:3>】時將累計【餘輝<id:3>】；\n進入戰鬥時若存在【餘輝<id:3>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:3>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:3>】"
+  },
+  {
+    "key": "language_10050922",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:4>】時將累計【餘輝<id:4>】；\n進入戰鬥時若存在【餘輝<id:4>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:4>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:4>】"
+  },
+  {
+    "key": "language_10050923",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:5>】時將累計【餘輝<id:5>】；\n進入戰鬥時若存在【餘輝<id:5>】，選擇貝麗爾的流溢組合，總計可選擇4道流溢，每一種流溢最多選擇3道；\n【餘輝<id:5>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:5>】"
+  },
+  {
+    "key": "language_10050924",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】"
+  },
+  {
+    "key": "language_10050925",
+    "content": "新增效果：任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n進入戰鬥時，賦予目標全體6層燃燒；\n己方賦予目標【燃燒】時，【餘輝】增加效率提升100%；使敵方全體的【燃燒】最大疊加層數額外提升15層"
+  },
+  {
+    "key": "language_10050926",
+    "content": "每8000000血擊破，不扣血，擊破後立刻恢復韌性，韌性傷害溢出"
+  },
+  {
+    "key": "language_10050927",
+    "content": "自我反制，使自身獲得2層【戰備<id:0>】；使自身獲得【閃擊<id:214>】，持續2回合"
+  },
+  {
+    "key": "language_10050928",
+    "content": "自我反制，使自身獲得3層【戰備<id:0>】；使自身獲得【閃擊<id:224>】，持續2回合"
+  },
+  {
+    "key": "language_10050929",
+    "content": "自我反制，使自身獲得5層【戰備<id:0>】；使自身獲得【閃擊<id:234>】，持續2回合"
+  },
+  {
+    "key": "language_10050930",
+    "content": ""
+  },
+  {
+    "key": "language_10050931",
+    "content": ""
+  },
+  {
+    "key": "language_10050932",
+    "content": ""
+  },
+  {
+    "key": "language_10050933",
+    "content": ""
+  },
+  {
+    "key": "language_10050934",
+    "content": ""
+  },
+  {
+    "key": "language_10050935",
+    "content": ""
+  },
+  {
+    "key": "language_10050936",
+    "content": ""
+  },
+  {
+    "key": "language_10050937",
+    "content": ""
+  },
+  {
+    "key": "language_10050938",
+    "content": ""
+  },
+  {
+    "key": "language_10050939",
+    "content": ""
+  },
+  {
+    "key": "language_10050940",
+    "content": ""
+  },
+  {
+    "key": "language_10050941",
+    "content": ""
+  },
+  {
+    "key": "language_10050942",
+    "content": ""
+  },
+  {
+    "key": "language_10050943",
+    "content": ""
+  },
+  {
+    "key": "language_10050944",
+    "content": ""
+  },
+  {
+    "key": "language_10050945",
+    "content": ""
+  },
+  {
+    "key": "language_10050946",
+    "content": ""
+  },
+  {
+    "key": "language_10050947",
+    "content": ""
+  },
+  {
+    "key": "language_10050948",
+    "content": ""
+  },
+  {
+    "key": "language_10050949",
+    "content": ""
+  },
+  {
+    "key": "language_10050950",
+    "content": ""
+  },
+  {
+    "key": "language_10050951",
+    "content": ""
+  },
+  {
+    "key": "language_10050952",
+    "content": ""
+  },
+  {
+    "key": "language_10050953",
+    "content": ""
+  },
+  {
+    "key": "language_10050954",
+    "content": ""
+  },
+  {
+    "key": "language_10050955",
+    "content": ""
+  },
+  {
+    "key": "language_10050956",
+    "content": "單體攻擊，造成200%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成400%現實創傷，攻擊造成傷害提升10%；\n若處於【極限速度】狀態中，額外造成800%現實創傷，攻擊造成傷害提升20%"
+  },
+  {
+    "key": "language_10050957",
+    "content": "單體攻擊，造成400%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成800%現實創傷，攻擊造成傷害提升20%；\n若處於【極限速度】狀態中，額外造成1600%現實創傷，攻擊造成傷害提升40%"
+  },
+  {
+    "key": "language_10050958",
+    "content": "單體攻擊，造成600%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升30%\n若處於【極限速度】狀態中，額外造成2400%現實創傷，攻擊造成傷害提升60%"
+  },
+  {
+    "key": "language_10050959",
+    "content": "自我吟誦，進入【雷鳴引擎】狀態；\n若處於【雷鳴引擎】則變為獲得1層【彈藥裝填】\n若處於【極限速度】則變為獲得2層【彈藥裝填】"
+  },
+  {
+    "key": "language_10050960",
+    "content": "自我吟誦，進入【雷鳴引擎】狀態；\n若處於【雷鳴引擎】則變為獲得2層【彈藥裝填】\n若處於【極限速度】則變為獲得4層【彈藥裝填】"
+  },
+  {
+    "key": "language_10050961",
+    "content": "自我吟誦，進入【雷鳴引擎】狀態；\n若處於【雷鳴引擎】則變為獲得3層【彈藥裝填】\n若處於【極限速度】則變為獲得6層【彈藥裝填】"
+  },
+  {
+    "key": "language_10050962",
+    "content": "群體攻擊，對敵方全體造成900%現實創傷，對主目標額外造成900%現實創傷；\n消耗6層【彈藥裝填】令本次攻擊額外造成1800%現實創傷，儀式威力提升100%，暴擊創傷提升100%，穿透率提升20%；\n【極限速度】狀態中釋放至終的儀式會填充4個【星系洞知點】，每次【極限速度】期間至多觸發1次"
+  },
+  {
+    "key": "language_10050963",
+    "content": "進入戰鬥時獲得【洞知眼】並填充4個【星系洞知點】"
+  },
+  {
+    "key": "language_10050964",
+    "content": "【雷鳴引擎】期間每回合首次【極限俯衝】攻擊後賦予自身1層【增壓】；\n進入【極限速度】時使自身激情+2，【極限速度】期間每回合開始時生成1張3階【預備-極限俯衝】；"
+  },
+  {
+    "key": "language_10050965",
+    "content": "進入戰鬥後首次使用【眼鏡蛇機動】時賦予自身3層【增壓】與6層【彈藥裝填】，並使自身激情+1；\n自身每在【弱點洞穿】階段中行動1次，賦予自身1層【彈藥裝填】"
+  },
+  {
+    "key": "language_10050966",
+    "content": "單體攻擊，造成900%現實創傷，攻擊時暴擊創傷提升60%"
+  },
+  {
+    "key": "language_10050967",
+    "content": ""
+  },
+  {
+    "key": "language_10050968",
+    "content": ""
+  },
+  {
+    "key": "language_10050969",
+    "content": "【弱點洞穿】階段內，自身每行動2次，第3次行動變為群體攻擊，對敵方全體造成2000%現實創傷，攻擊時暴擊創傷提升80%；"
+  },
+  {
+    "key": "language_10050970",
+    "content": "在退出【弱點洞穿】階段前，自身能夠額外發動一次終結攻擊，對敵方全體造成3000%現實創傷，攻擊時暴擊創傷提升100%，本次階段內己方全體每行動1次，額外造成150%現實創傷；\n攻擊後退出【弱點洞穿】階段"
+  },
+  {
+    "key": "language_10050971",
+    "content": "進入戰鬥時獲得【洞知眼】並填充6個【星系洞知點】"
+  },
+  {
+    "key": "language_10050972",
+    "content": "單體攻擊，造成1500%現實創傷，攻擊時暴擊創傷提升60%"
+  },
+  {
+    "key": "language_10050973",
+    "content": ""
+  },
+  {
+    "key": "language_10050974",
+    "content": ""
+  },
+  {
+    "key": "language_10050975",
+    "content": "【弱點洞穿】階段內，自身每行動2次，第3次行動變為群體攻擊，對敵方全體造成3200%現實創傷，攻擊時暴擊創傷提升80%；"
+  },
+  {
+    "key": "language_10050976",
+    "content": "在退出【弱點洞穿】階段前，自身能夠額外發動一次終結攻擊，對敵方全體造成5000%現實創傷，攻擊時暴擊創傷提升100%，本次階段內己方全體每行動1次，額外造成250%現實創傷；\n攻擊後退出【弱點洞穿】階段"
+  },
+  {
+    "key": "language_10050977",
+    "content": "單體攻擊，造成300%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成600%現實創傷，攻擊造成傷害提升30%；\n若處於【極限速度】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升60%"
+  },
+  {
+    "key": "language_10050978",
+    "content": "單體攻擊，造成600%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升40%；\n若處於【極限速度】狀態中，額外造成2400%現實創傷，攻擊造成傷害提升80%"
+  },
+  {
+    "key": "language_10050979",
+    "content": "單體攻擊，造成900%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎】狀態中，額外造成1800%現實創傷，攻擊造成傷害提升50%\n若處於【極限速度】狀態中，額外造成3600%現實創傷，攻擊造成傷害提升100%"
+  },
+  {
+    "key": "language_10050980",
+    "content": "【雷鳴引擎】期間，每回合首次【極限俯衝】攻擊後賦予自身2層【增壓】；\n進入【極限速度】時使自身激情+2，【極限速度】期間每回合開始時生成1張3階【預備-極限俯衝】"
+  },
+  {
+    "key": "language_10050981",
+    "content": "進入戰鬥後首次使用【眼鏡蛇機動】時賦予自身5層【增壓】與6層【彈藥裝填】，並使自身激情+1；\n自身每在【弱點洞穿】階段中行動1次，賦予自身1層【彈藥裝填】"
+  },
+  {
+    "key": "language_10050982",
+    "content": "群體攻擊，對敵方全體造成1800%現實創傷，對主目標額外造成1800%現實創傷；\n消耗6層【彈藥裝填】令本次攻擊額外造成3600%現實創傷，儀式威力提升180%，暴擊創傷提升180%，穿透率提升50%；\n【極限速度】狀態中釋放至終的儀式會填充4個【星系洞知點】，每次【極限速度】期間至多觸發1次"
+  },
+  {
+    "key": "language_10050983",
+    "content": "單體攻擊，造成300%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎<id:1>】狀態中，額外造成600%現實創傷，攻擊造成傷害提升30%；\n若處於【極限速度<id:1>】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升60%"
+  },
+  {
+    "key": "language_10050984",
+    "content": "單體攻擊，造成600%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎<id:1>】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升40%；\n若處於【極限速度<id:1>】狀態中，額外造成2400%現實創傷，攻擊造成傷害提升80%"
+  },
+  {
+    "key": "language_10050985",
+    "content": "單體攻擊，造成900%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）\n若處於【雷鳴引擎<id:1>】狀態中，額外造成1800%現實創傷，攻擊造成傷害提升50%\n若處於【極限速度<id:1>】狀態中，額外造成3600%現實創傷，攻擊造成傷害提升100%"
+  },
+  {
+    "key": "language_10050986",
+    "content": "自我吟誦，進入【雷鳴引擎<id:1>】狀態；\n若處於【雷鳴引擎<id:1>】則變為獲得1層【彈藥裝填<id:1>】\n若處於【極限速度<id:1>】則變為獲得2層【彈藥裝填<id:1>】"
+  },
+  {
+    "key": "language_10050987",
+    "content": "自我吟誦，進入【雷鳴引擎<id:1>】狀態；\n若處於【雷鳴引擎<id:1>】則變為獲得2層【彈藥裝填<id:1>】\n若處於【極限速度<id:1>】則變為獲得4層【彈藥裝填<id:1>】"
+  },
+  {
+    "key": "language_10050988",
+    "content": "自我吟誦，進入【雷鳴引擎<id:1>】狀態；\n若處於【雷鳴引擎<id:1>】則變為獲得3層【彈藥裝填<id:1>】\n若處於【極限速度<id:1>】則變為獲得6層【彈藥裝填<id:1>】"
+  },
+  {
+    "key": "language_10050989",
+    "content": "群體攻擊，對敵方全體造成1800%現實創傷，對主目標額外造成1800%現實創傷；\n消耗6層【彈藥裝填<id:1>】令本次攻擊額外造成3600%現實創傷，儀式威力提升180%，暴擊創傷提升180%，穿透率提升50%；\n【極限速度<id:1>】狀態中釋放至終的儀式會填充4個【星系洞知點】，每次【極限速度<id:1>】期間至多觸發1次"
+  },
+  {
+    "key": "language_10050990",
+    "content": "【雷鳴引擎<id:1>】期間每回合首次【極限俯衝】攻擊後賦予自身2層【增壓<id:1>】；\n進入【極限速度<id:1>】時使自身激情+2，【極限速度<id:1>】期間每回合開始時生成1張3階【預備-極限俯衝】"
+  },
+  {
+    "key": "language_10050991",
+    "content": "進入戰鬥後首次使用【眼鏡蛇機動】時賦予自身5層【增壓<id:1>】與6層【彈藥裝填<id:1>】，並使自身激情+1；\n自身每在【弱點洞穿】階段中行動1次，賦予自身1層【彈藥裝填<id:1>】"
+  },
+  {
+    "key": "language_10050992",
+    "content": "單體攻擊，造成2200%現實創傷，攻擊時暴擊創傷提升80%"
+  },
+  {
+    "key": "language_10050993",
+    "content": ""
+  },
+  {
+    "key": "language_10050994",
+    "content": ""
+  },
+  {
+    "key": "language_10050995",
+    "content": "【弱點洞穿】階段內，自身每行動2次，第3次行動變為群體攻擊，對敵方全體造成4800%現實創傷，攻擊時暴擊創傷提升100%；"
+  },
+  {
+    "key": "language_10050996",
+    "content": "在退出【弱點洞穿】階段前，自身能夠額外發動一次終結攻擊，對敵方全體造成7000%現實創傷，攻擊時暴擊創傷提升125%，本次階段內己方全體每行動1次，額外造成350%現實創傷；\n攻擊後退出【弱點洞穿】階段"
+  },
+  {
+    "key": "language_10050997",
+    "content": "群體攻擊，對敵方全體造成1800%現實創傷，對主目標額外造成1800%現實創傷；\n消耗6層【彈藥裝填<id:1>】令本次攻擊額外造成3600%現實創傷，儀式威力提升180%，暴擊創傷提升180%，穿透率提升50%；\n【極限速度<id:1>】狀態中釋放至終的儀式會填充5個【星系洞知點】，每次【極限速度<id:1>】期間至多觸發1次"
+  },
+  {
+    "key": "language_10050998",
+    "content": "自身使用咒語後，使自身靈光+1；\n其他友方額外行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:11>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10050999",
+    "content": "自身使用咒語後，使自身靈光+1；\n其他友方額外行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:12>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051000",
+    "content": "自身使用咒語後，使自身靈光+1；\n其他友方額外行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:13>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051001",
+    "content": ""
+  },
+  {
+    "key": "language_10051002",
+    "content": ""
+  },
+  {
+    "key": "language_10051003",
+    "content": ""
+  },
+  {
+    "key": "language_10051004",
+    "content": ""
+  },
+  {
+    "key": "language_10051005",
+    "content": ""
+  },
+  {
+    "key": "language_10051006",
+    "content": ""
+  },
+  {
+    "key": "language_10051007",
+    "content": "群體攻擊，對敵方全體造成800%精神創傷，攻擊後賦予自身1層【二分法悖論】"
+  },
+  {
+    "key": "language_10051008",
+    "content": "【弱點洞穿】期間，令敵方全體洞知受創減免降低40%，受創減免降低40%；其餘友方施放洞知咒語後有40%機率使37獲得1層【復歸原點】，每次未成功會令機率增加30%，成功後清空額外機率"
+  },
+  {
+    "key": "language_10051009",
+    "content": "自身施放洞知咒語後，使自身激情+1"
+  },
+  {
+    "key": "language_10051010",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:11>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051011",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:12>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051012",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:13>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051013",
+    "content": "單體攻擊，造成280%精神創傷；額外附加自身攻擊*80%的本源創傷；並額外賦予自身1層【啟迪】"
+  },
+  {
+    "key": "language_10051014",
+    "content": "單體攻擊，造成420%精神創傷；額外附加自身攻擊*120%的本源創傷；並額外賦予自身1層【啟迪】"
+  },
+  {
+    "key": "language_10051015",
+    "content": "單體攻擊，造成700%精神創傷；額外附加自身攻擊*200%的本源創傷；並額外賦予自身2層【啟迪】"
+  },
+  {
+    "key": "language_10051016",
+    "content": "群體攻擊，對2名敵方造成140%精神創傷；額外附加自身攻擊*80%的本源創傷；並額外賦予己方全體1層【堅固】"
+  },
+  {
+    "key": "language_10051017",
+    "content": "群體攻擊，對2名敵方造成210%精神創傷；額外附加自身攻擊*120%的本源創傷；並額外賦予己方全體1層【堅固】"
+  },
+  {
+    "key": "language_10051018",
+    "content": "群體攻擊，對2名敵方造成350%精神創傷；額外附加自身攻擊*200%的本源創傷；並額外賦予己方全體2層【堅固】"
+  },
+  {
+    "key": "language_10051019",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:21>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】，填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051020",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:22>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】，填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051021",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:23>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】，填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051022",
+    "content": ""
+  },
+  {
+    "key": "language_10051023",
+    "content": ""
+  },
+  {
+    "key": "language_10051024",
+    "content": ""
+  },
+  {
+    "key": "language_10051025",
+    "content": ""
+  },
+  {
+    "key": "language_10051026",
+    "content": ""
+  },
+  {
+    "key": "language_10051027",
+    "content": ""
+  },
+  {
+    "key": "language_10051028",
+    "content": "群體增強，賦予己方全體【數維的感知<id:1>】狀態2回合，使自身獲得【連續行動Ⅰ】狀態2回合與2層【啟迪】；使自身靈光+2"
+  },
+  {
+    "key": "language_10051029",
+    "content": "群體增強，賦予己方全體【數維的感知<id:1>】狀態2回合，使自身獲得【連續行動Ⅰ】狀態2回合與3層【啟迪】；使自身靈光+3"
+  },
+  {
+    "key": "language_10051030",
+    "content": "群體增強，賦予己方全體【數維的感知<id:1>】狀態2回合，使自身獲得【連續行動Ⅰ】狀態2回合與3層【啟迪】；使自身靈光+4"
+  },
+  {
+    "key": "language_10051031",
+    "content": "進入戰鬥時，己方全體暴擊率提升30%，使自身激情+3，靈光上限+5，並且己方全體【洞知】角色至終的儀式不占咒語獲取數量上限；自身所有咒語附加的本源創傷可以暴擊"
+  },
+  {
+    "key": "language_10051032",
+    "content": "進入戰鬥時，己方全體暴擊率提升60%，使自身激情+3，靈光上限+5，並且己方全體【洞知】角色至終的儀式不占咒語獲取數量上限；自身所有咒語附加的本源創傷可以暴擊"
+  },
+  {
+    "key": "language_10051033",
+    "content": "進入戰鬥時，己方全體暴擊率提升60%，使自身激情+5，靈光上限+5，並且己方全體【洞知】角色至終的儀式不占咒語獲取數量上限；自身所有咒語附加的本源創傷可以暴擊"
+  },
+  {
+    "key": "language_10051034",
+    "content": "群體增強，賦予己方全體【數維的感知<id:1>】狀態3回合，使自身獲得【連續行動Ⅰ】狀態3回合與2層【啟迪】；使自身靈光+2"
+  },
+  {
+    "key": "language_10051035",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:22>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051036",
+    "content": "群體攻擊，對敵方全體造成900%精神創傷，攻擊後賦予自身1層【二分法悖論<id:1>】"
+  },
+  {
+    "key": "language_10051037",
+    "content": "【弱點洞穿】期間，令敵方全體洞知受創減免降低70%，受創減免降低70%；其餘友方施放洞知咒語後有40%機率使37獲得1層【復歸原點】，每次未成功會令機率增加30%，成功後清空額外機率"
+  },
+  {
+    "key": "language_10051038",
+    "content": "群體增強，賦予己方全體【數維的感知<id:2>】狀態3回合，使自身獲得【連續行動Ⅰ】狀態3回合與3層【啟迪】；使自身靈光+3"
+  },
+  {
+    "key": "language_10051039",
+    "content": "單體攻擊，造成300%精神創傷；額外附加自身攻擊*100%的本源創傷；並額外賦予自身1層【啟迪】"
+  },
+  {
+    "key": "language_10051040",
+    "content": "單體攻擊，造成450%精神創傷；額外附加自身攻擊*150%的本源創傷；並額外賦予自身1層【啟迪】"
+  },
+  {
+    "key": "language_10051041",
+    "content": "單體攻擊，造成750%精神創傷；額外附加自身攻擊*250%的本源創傷；並額外賦予自身2層【啟迪】"
+  },
+  {
+    "key": "language_10051042",
+    "content": "群體攻擊，對2名敵方造成160%精神創傷；額外附加自身攻擊*100%的本源創傷；並額外賦予己方全體2層【堅固】"
+  },
+  {
+    "key": "language_10051043",
+    "content": "群體攻擊，對2名敵方造成240%精神創傷；額外附加自身攻擊*150%的本源創傷；並額外賦予己方全體2層【堅固】"
+  },
+  {
+    "key": "language_10051044",
+    "content": "群體攻擊，對2名敵方造成400%精神創傷；額外附加自身攻擊*250%的本源創傷；並額外賦予己方全體3層【堅固】"
+  },
+  {
+    "key": "language_10051045",
+    "content": "單體攻擊，造成300%精神創傷；額外附加自身攻擊*100%的本源創傷；並額外賦予自身1層【啟迪<id:1>】"
+  },
+  {
+    "key": "language_10051046",
+    "content": "單體攻擊，造成450%精神創傷；額外附加自身攻擊*150%的本源創傷；並額外賦予自身1層【啟迪<id:1>】"
+  },
+  {
+    "key": "language_10051047",
+    "content": "單體攻擊，造成750%精神創傷；額外附加自身攻擊*250%的本源創傷；並額外賦予自身2層【啟迪<id:1>】"
+  },
+  {
+    "key": "language_10051048",
+    "content": "群體增強，賦予己方全體【數維的感知<id:2>】狀態3回合，使自身獲得【連續行動Ⅰ】狀態3回合與3層【啟迪<id:1>】；使自身靈光+3"
+  },
+  {
+    "key": "language_10051049",
+    "content": "任意己方角色行動後，使自身靈光+1；\n靈光到達5時，消耗5點靈光釋放【補充算式<id:23>】，本次攻擊視為1次追擊，不會獲得靈光；\n進入戰鬥時，獲得【洞知眼】並填充2個【星系洞知點】"
+  },
+  {
+    "key": "language_10051050",
+    "content": "群體增強，賦予己方全體【數維的感知<id:2>】狀態3回合，使自身獲得【連續行動Ⅰ】狀態3回合與3層【啟迪<id:1>】；使自身靈光+4"
+  },
+  {
+    "key": "language_10051051",
+    "content": "群體攻擊，對敵方全體造成1000%精神創傷，攻擊後賦予自身1層【二分法悖論<id:2>】"
+  },
+  {
+    "key": "language_10051052",
+    "content": "【弱點洞穿】期間，令敵方全體洞知受創減免降低100%，受創減免降低100%；其餘友方施放洞知咒語後有40%機率使37獲得1層【復歸原點】，每次未成功會令機率增加30%，成功後清空額外機率"
+  },
+  {
+    "key": "language_10051053",
+    "content": "第2回合開始，每2回合，我方獲得2點星系洞知點"
+  },
+  {
+    "key": "language_10051054",
+    "content": "我方任意角色釋放至終的儀式後，1號位角色獲得10%創傷加成，最多提升60%，持續2回合，每層獨立計算時間"
+  },
+  {
+    "key": "language_10051055",
+    "content": "第1回合開始時，獲得300點餘輝；我方角色行動後，根據當前【餘輝】，使我方全體角色獲得術法威力提升，持續1回合：100/200/300/600【餘輝】分別提升10%/20%/30%/45%，僅生效當前最高檔位"
+  },
+  {
+    "key": "language_10051056",
+    "content": "我方角色攻擊致敵方靈感耐受度歸零時，自身創傷加成提高30%，持續2回合。不可疊加，重複觸發刷新持續時間"
+  },
+  {
+    "key": "language_10051057",
+    "content": "敵方靈感耐受度歸零時，其暴擊防禦降低30%，持續2回合。不可疊加，重複觸發刷新持續時間"
+  },
+  {
+    "key": "language_10051058",
+    "content": "破韌暴防降低內部目標篩選子技能"
+  },
+  {
+    "key": "language_10051059",
+    "content": "受到群體攻擊時，本次受到的傷害降低50%"
+  },
+  {
+    "key": "language_10051060",
+    "content": "群體攻擊，對敵方全體造成300%的現實創傷；在【漲潮】狀態釋放額外附加【繳械】效果，持續1回合"
+  },
+  {
+    "key": "language_10051061",
+    "content": "群體攻擊，造成200%現實創傷，若技能效果至少獲得1次提升，則額外造成100%現實創傷"
+  },
+  {
+    "key": "language_10051062",
+    "content": "自我吟誦，獲得【軍犬突擊】，若技能效果至少獲得1次提升，則額外使【陣線】進度條前進"
+  },
+  {
+    "key": "language_10051063",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷，使【陣線】進度條大幅向前進，若技能效果獲得2次提升，額外造成200%現實創傷，並使【陣線】進度條額外前進"
+  },
+  {
+    "key": "language_10051064",
+    "content": "受到攻擊後，隱匿度-2（每回合至多觸發5次）；受到克制攻擊後，隱匿度-3（每回合至多觸發2次）；免疫控制狀態，將其改為隱匿度-10；受到群體攻擊後，隱匿度-4（每回合至多觸發4次）；自身隱匿度清空後，對方獲得【目擊回合】以及額外分數（獲得額外分數最多4次），【目擊回合】結束後，隱匿度恢復"
+  },
+  {
+    "key": "language_10051065",
+    "content": "回合結束時，獲得3層【同仇敵愾】，移除自身【最後的忠誠】，並召喚2個凜冬的忠犬"
+  },
+  {
+    "key": "language_10051066",
+    "content": "入場時，創建【陣線】進度條。回合結束時，若進度條滿，則使所有友方退場後，召喚一名隆冬的戎卒和一名凜冬的忠犬，若自身的技能效果獲得1/2次提升，會使隆冬的戎卒獲得額外強化"
+  },
+  {
+    "key": "language_10051067",
+    "content": "單體攻擊，造成300%現實創傷，使【陣線】進度條向前"
+  },
+  {
+    "key": "language_10051068",
+    "content": "退場後，賦予子彈的冬年1層【最後的忠誠】"
+  },
+  {
+    "key": "language_10051069",
+    "content": "受到暴擊攻擊後，若【陣線】進度條未滿，使【陣線】進度條回退（每回合至多觸發1次，自身至多觸發2次）"
+  },
+  {
+    "key": "language_10051070",
+    "content": "群體攻擊，對敵方全體造成150%現實創傷"
+  },
+  {
+    "key": "language_10051071",
+    "content": "退場後，賦予子彈的冬年2層【最後的忠誠】"
+  },
+  {
+    "key": "language_10051072",
+    "content": "退場後，賦予子彈的冬年3層【最後的忠誠】"
+  },
+  {
+    "key": "language_10051073",
+    "content": "不提供行動點，回合開始時釋放至終的儀式"
+  },
+  {
+    "key": "language_10051074",
+    "content": "星和獸靈感角色攻擊提升20%，現實防禦與精神防禦提升20%，最大生命提升20%"
+  },
+  {
+    "key": "language_10051075",
+    "content": "攻擊時，攻擊力提升5%，術法威力降低15%，儀式威力降低15%"
+  },
+  {
+    "key": "language_10051076",
+    "content": "群體攻擊，對2名敵方造成160%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次80%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051077",
+    "content": "群體攻擊，對2名敵方造成240%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次120%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051078",
+    "content": "群體攻擊，對2名敵方造成400%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次200%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051079",
+    "content": ""
+  },
+  {
+    "key": "language_10051080",
+    "content": ""
+  },
+  {
+    "key": "language_10051081",
+    "content": ""
+  },
+  {
+    "key": "language_10051082",
+    "content": "群體攻擊，對2名敵方造成160%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次160%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051083",
+    "content": "群體攻擊，對2名敵方造成240%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次240%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051084",
+    "content": "群體攻擊，對2名敵方造成400%現實創傷；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將對本次行動的主目標和隨機1名其它敵方追加1次400%現實創傷的攻擊，該追擊視為1次額外行動"
+  },
+  {
+    "key": "language_10051085",
+    "content": ""
+  },
+  {
+    "key": "language_10051086",
+    "content": ""
+  },
+  {
+    "key": "language_10051087",
+    "content": ""
+  },
+  {
+    "key": "language_10051088",
+    "content": "群體強化，使己方全體創傷加成提升30%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升15%，持續2回合"
+  },
+  {
+    "key": "language_10051089",
+    "content": "群體強化，使己方全體創傷加成提升40%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升20%，持續2回合"
+  },
+  {
+    "key": "language_10051090",
+    "content": "群體強化，使己方全體創傷加成提升50%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升25%，持續2回合"
+  },
+  {
+    "key": "language_10051091",
+    "content": "群體強化，使己方全體創傷加成提升30%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升30%，持續2回合"
+  },
+  {
+    "key": "language_10051092",
+    "content": "群體強化，使己方全體創傷加成提升40%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升40%，持續2回合"
+  },
+  {
+    "key": "language_10051093",
+    "content": "群體強化，使己方全體創傷加成提升50%，持續2回合；\n若【勇士塵釀鷹】在場，【勇士塵釀鷹】將使己方全體額外行動創傷加成提升50%，持續2回合"
+  },
+  {
+    "key": "language_10051094",
+    "content": "釋放至終儀式時不消耗行動點；\n進入戰鬥時，自身激情+3"
+  },
+  {
+    "key": "language_10051095",
+    "content": "釋放至終儀式時不消耗行動點；\n進入戰鬥時，自身激情+5"
+  },
+  {
+    "key": "language_10051096",
+    "content": "自我治療，回復攻擊*50%生命；若【勇士塵釀鷹】不在場，召喚【勇士塵釀鷹】，否則依次使用Ⅰ階【安溫賜福】和【無影獵手】各1次（均視為1次額外行動）"
+  },
+  {
+    "key": "language_10051097",
+    "content": ""
+  },
+  {
+    "key": "language_10051098",
+    "content": ""
+  },
+  {
+    "key": "language_10051099",
+    "content": ""
+  },
+  {
+    "key": "language_10051100",
+    "content": "自我治療，回復攻擊*50%生命；若【勇士塵釀鷹】不在場，召喚【勇士塵釀鷹】，否則依次使用2階【安溫賜福<id:002>】和【無影獵手<id:002>】各1次（均視為1次額外行動）"
+  },
+  {
+    "key": "language_10051101",
+    "content": ""
+  },
+  {
+    "key": "language_10051102",
+    "content": ""
+  },
+  {
+    "key": "language_10051103",
+    "content": "自我治療，回復攻擊*50%生命；若【勇士塵釀鷹】不在場，召喚【勇士塵釀鷹】，否則依次使用2階【安溫賜福<id:002>】和【無影獵手<id:032>】各1次（均視為1次額外行動）"
+  },
+  {
+    "key": "language_10051104",
+    "content": ""
+  },
+  {
+    "key": "language_10051105",
+    "content": "自我治療，回復攻擊*50%生命；若【勇士塵釀鷹】不在場，召喚【勇士塵釀鷹】，否則依次使用2階【安溫賜福<id:042>】和【無影獵手<id:032>】各1次（均視為1次額外行動）"
+  },
+  {
+    "key": "language_10051106",
+    "content": ""
+  },
+  {
+    "key": "language_10051107",
+    "content": "自我治療，回復攻擊*50%生命；若【勇士塵釀鷹】不在場，召喚【勇士塵釀鷹】，否則依次使用3階【安溫賜福<id:043>】和【無影獵手<id:033>】各1次（均視為1次額外行動）"
+  },
+  {
+    "key": "language_10051108",
+    "content": ""
+  },
+  {
+    "key": "language_10051109",
+    "content": ""
+  },
+  {
+    "key": "language_10051110",
+    "content": "當自身處於【屬性提升】【狀態增益】時，暴擊率提升15%；\n任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n自身攻擊前，賦予目標3層【光暈】"
+  },
+  {
+    "key": "language_10051111",
+    "content": ""
+  },
+  {
+    "key": "language_10051112",
+    "content": "當自身處於【屬性提升】【狀態增益】時，受到傷害降低15%；\n若隊伍中存在貝麗爾，貝麗爾主動使用【晶狀體之災】後，自身會額外釋放1階【天才習作】攻擊"
+  },
+  {
+    "key": "language_10051113",
+    "content": "單體攻擊，造成600%精神創傷；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051114",
+    "content": "單體攻擊，造成750%精神創傷；攻擊後賦予目標1層【明昧】，持續1回合；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051115",
+    "content": "單體攻擊，造成1350%精神創傷；攻擊後賦予目標1層【明昧】，持續1回合；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051116",
+    "content": "單體攻擊，造成660%精神創傷；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051117",
+    "content": "單體攻擊，造成840%精神創傷；攻擊後賦予目標1層【明昧】，持續1回合；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051118",
+    "content": "單體攻擊，造成1500%精神創傷；攻擊後賦予目標1層【明昧】，持續1回合；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合"
+  },
+  {
+    "key": "language_10051119",
+    "content": "當自身處於【屬性提升】【狀態增益】時，受到傷害降低15%；\n若隊伍中存在貝麗爾，貝麗爾主動使用【晶狀體之災】/【無驚喜一刻】後，自身會額外釋放1階【天才習作】/【眾望矚目】攻擊"
+  },
+  {
+    "key": "language_10051120",
+    "content": "群體攻擊，對2名敵方造成360%精神創傷；本次攻擊穿透率提升30%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051121",
+    "content": "群體攻擊，對2名敵方造成540%精神創傷；本次攻擊穿透率提升30%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051122",
+    "content": "群體攻擊，對2名敵方造成900%精神創傷；本次攻擊穿透率提升30%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051123",
+    "content": "群體攻擊，對2名敵方造成360%精神創傷；本次攻擊穿透率提升40%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051124",
+    "content": "群體攻擊，對2名敵方造成540%精神創傷；本次攻擊穿透率提升40%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051125",
+    "content": "群體攻擊，對2名敵方造成900%精神創傷；本次攻擊穿透率提升40%；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合"
+  },
+  {
+    "key": "language_10051126",
+    "content": "當自身處於【屬性提升】【狀態增益】時，受到傷害降低15%；\n若隊伍中存在貝麗爾，貝麗爾主動使用【晶狀體之災】/【無驚喜一刻】/【波光粼粼之夜】後，自身會額外釋放1階【天才習作】/1階【眾望矚目】/【一瞬洞見的預示】攻擊"
+  },
+  {
+    "key": "language_10051127",
+    "content": "單體攻擊，造成1500%精神創傷，本次攻擊暴擊率提升15%；攻擊後賦予目標【偏折】，持續3回合"
+  },
+  {
+    "key": "language_10051128",
+    "content": "單體攻擊，造成1500%精神創傷，本次攻擊暴擊率提升23%；攻擊後賦予目標【偏折】，持續3回合"
+  },
+  {
+    "key": "language_10051129",
+    "content": "單體攻擊，造成1500%精神創傷，本次攻擊暴擊率提升31%；攻擊後賦予目標【偏折】，持續3回合"
+  },
+  {
+    "key": "language_10051130",
+    "content": "單體攻擊，造成1500%精神創傷，本次攻擊暴擊率提升39%；攻擊後賦予目標【偏折】，持續3回合"
+  },
+  {
+    "key": "language_10051131",
+    "content": ""
+  },
+  {
+    "key": "language_10051132",
+    "content": ""
+  },
+  {
+    "key": "language_10051133",
+    "content": ""
+  },
+  {
+    "key": "language_10051134",
+    "content": ""
+  },
+  {
+    "key": "language_10051135",
+    "content": ""
+  },
+  {
+    "key": "language_10051136",
+    "content": ""
+  },
+  {
+    "key": "language_10051137",
+    "content": "每擁有1點激情，造成傷害提升6%；\n激情點替換為脈絡點，基於激情點獲得收益的自身技能改為基於脈絡點獲得收益，至終的儀式不占己方咒語獲取數量上限；\n回合開始時，在自身位置以外的隨機位置生成1個【脈絡：天賜之財】（每個位置至多存在4個脈絡）"
+  },
+  {
+    "key": "language_10051138",
+    "content": "單體攻擊，造成180%現實創傷；額外造成自身脈絡點*8%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051139",
+    "content": "單體攻擊，造成270%現實創傷；額外造成自身脈絡點*12%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051140",
+    "content": "單體攻擊，造成450%現實創傷；額外造成自身脈絡點*20%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051141",
+    "content": "單體攻擊，造成180%現實創傷；額外造成自身脈絡點*14%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051142",
+    "content": "單體攻擊，造成270%現實創傷；額外造成自身脈絡點*21%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051143",
+    "content": "單體攻擊，造成450%現實創傷；額外造成自身脈絡點*35%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051144",
+    "content": "單體攻擊，造成180%現實創傷；額外造成自身脈絡點*18%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051145",
+    "content": "單體攻擊，造成270%現實創傷；額外造成自身脈絡點*27%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051146",
+    "content": "單體攻擊，造成450%現實創傷；額外造成自身脈絡點*45%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051147",
+    "content": "群體攻擊，對2名敵方造成150%現實創傷；然後向後位移1位"
+  },
+  {
+    "key": "language_10051148",
+    "content": "群體攻擊，對2名敵方造成150%現實創傷；使自身脈絡點+1；然後向後位移1位"
+  },
+  {
+    "key": "language_10051149",
+    "content": "群體攻擊，對2名敵方造成225%現實創傷；使自身脈絡點+2；然後向後位移1位"
+  },
+  {
+    "key": "language_10051150",
+    "content": "群體攻擊，對2名敵方造成165%現實創傷；然後向後位移1位"
+  },
+  {
+    "key": "language_10051151",
+    "content": "群體攻擊，對2名敵方造成170%現實創傷；使自身脈絡點+1；然後向後位移1位"
+  },
+  {
+    "key": "language_10051152",
+    "content": "群體攻擊，對2名敵方造成250%現實創傷；使自身脈絡點+2；然後向後位移1位"
+  },
+  {
+    "key": "language_10051153",
+    "content": "單體攻擊，造成360%現實創傷；額外造成自身脈絡點*8%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051154",
+    "content": "單體攻擊，造成540%現實創傷；額外造成自身脈絡點*12%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051155",
+    "content": "單體攻擊，造成900%現實創傷；額外造成自身脈絡點*20%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051156",
+    "content": "單體攻擊，造成360%現實創傷；額外造成自身脈絡點*14%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051157",
+    "content": "單體攻擊，造成540%現實創傷；額外造成自身脈絡點*21%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051158",
+    "content": "單體攻擊，造成900%現實創傷；額外造成自身脈絡點*35%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051159",
+    "content": "單體攻擊，造成360%現實創傷；額外造成自身脈絡點*18%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051160",
+    "content": "單體攻擊，造成540%現實創傷；額外造成自身脈絡點*27%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051161",
+    "content": "單體攻擊，造成900%現實創傷；額外造成自身脈絡點*45%的現實創傷；然後向前位移1位"
+  },
+  {
+    "key": "language_10051162",
+    "content": "群體攻擊，對2名敵方造成300%現實創傷；然後向後位移1位"
+  },
+  {
+    "key": "language_10051163",
+    "content": "群體攻擊，對2名敵方造成300%現實創傷；使自身脈絡點+1；然後向後位移1位"
+  },
+  {
+    "key": "language_10051164",
+    "content": "群體攻擊，對2名敵方造成450%現實創傷；使自身脈絡點+2；然後向後位移1位"
+  },
+  {
+    "key": "language_10051165",
+    "content": "群體攻擊，對2名敵方造成330%現實創傷；然後向後位移1位"
+  },
+  {
+    "key": "language_10051166",
+    "content": "群體攻擊，對2名敵方造成340%現實創傷；使自身脈絡點+1；然後向後位移1位"
+  },
+  {
+    "key": "language_10051167",
+    "content": "群體攻擊，對2名敵方造成500%現實創傷；使自身脈絡點+2；然後向後位移1位"
+  },
+  {
+    "key": "language_10051168",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1200%的現實創傷"
+  },
+  {
+    "key": "language_10051169",
+    "content": "群體攻擊，對敵方全體造成350%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1400%的現實創傷"
+  },
+  {
+    "key": "language_10051170",
+    "content": "群體攻擊，對敵方全體造成400%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1600%的現實創傷"
+  },
+  {
+    "key": "language_10051171",
+    "content": "失去激情時，回復20%的最大生命；\n進入戰鬥時，自身脈絡點+3"
+  },
+  {
+    "key": "language_10051172",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1200%的現實創傷；若持有4/5/6點脈絡，則使己方所有角色獲得1/2/3層【鴻運】"
+  },
+  {
+    "key": "language_10051173",
+    "content": "群體攻擊，對敵方全體造成350%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1400%的現實創傷；若持有4/5/6點脈絡，則使己方所有角色獲得1/2/3層【鴻運】"
+  },
+  {
+    "key": "language_10051174",
+    "content": "群體攻擊，對敵方全體造成400%現實創傷；命中時賦予敵方全體1層【虛弱】；額外造成自身脈絡點*1600%的現實創傷；若持有4/5/6點脈絡，則使己方所有角色獲得1/2/3層【鴻運】"
+  },
+  {
+    "key": "language_10051175",
+    "content": ""
+  },
+  {
+    "key": "language_10051176",
+    "content": ""
+  },
+  {
+    "key": "language_10051177",
+    "content": ""
+  },
+  {
+    "key": "language_10051178",
+    "content": ""
+  },
+  {
+    "key": "language_10051179",
+    "content": ""
+  },
+  {
+    "key": "language_10051180",
+    "content": ""
+  },
+  {
+    "key": "language_10051181",
+    "content": "我方額外行動創傷加成提升20%；我方角色釋放【吟誦】或【反制】類咒語後，我方創傷加成提升20%，持續1回合"
+  },
+  {
+    "key": "language_10051182",
+    "content": "我方攻擊暴擊後，增加8%喚醒值"
+  },
+  {
+    "key": "language_10051183",
+    "content": "喚醒閾中，我方角色術法威力提升50%"
+  },
+  {
+    "key": "language_10051184",
+    "content": "我方額外行動後，增加6%喚醒值"
+  },
+  {
+    "key": "language_10051185",
+    "content": "喚醒閾中，我方角色暴擊率提升40%"
+  },
+  {
+    "key": "language_10051186",
+    "content": "敵方每獲取1層燃燒或光暈，增加1%喚醒值"
+  },
+  {
+    "key": "language_10051187",
+    "content": "喚醒閾中，我方額外行動創傷加成提升50%"
+  },
+  {
+    "key": "language_10051188",
+    "content": "存在其他友方時，受到傷害降低30%；\n回合結束時，若場上重塑之手·飛彈數量＜1，則召喚1個重塑之手·飛彈"
+  },
+  {
+    "key": "language_10051189",
+    "content": "單體攻擊，造成250%精神創傷，對目標施加【座標鎖定】，持續2回合；若目標已攜帶【座標鎖定】，則額外增加1回合持續時間"
+  },
+  {
+    "key": "language_10051190",
+    "content": "單體攻擊，造成350%精神創傷，對目標施加【座標鎖定】，持續2回合；若目標已攜帶【座標鎖定】，則額外增加1回合持續時間"
+  },
+  {
+    "key": "language_10051191",
+    "content": "群體攻擊，對敵方全體造成200%精神創傷，會對攻擊力最高的目標施加【座標鎖定】，持續2回合；"
+  },
+  {
+    "key": "language_10051192",
+    "content": "群體攻擊，對敵方全體造成300%精神創傷，會對攻擊力最高的目標施加【座標鎖定】，持續2回合；"
+  },
+  {
+    "key": "language_10051193",
+    "content": "單體攻擊，造成450%精神創傷；場上每有一個重塑之手·飛彈，額外造成傷害提升100%"
+  },
+  {
+    "key": "language_10051194",
+    "content": "攻擊時，若目標處於【狀態異常】，則攻擊暴擊率提升30%\n回合開始時，回復50%已損失生命；"
+  },
+  {
+    "key": "language_10051195",
+    "content": "單體攻擊，造成250%現實創傷；使目標陷入【致盲】，持續2回合"
+  },
+  {
+    "key": "language_10051196",
+    "content": "單體攻擊，造成350%現實創傷；使目標陷入【致盲】，持續2回合"
+  },
+  {
+    "key": "language_10051197",
+    "content": "單體增強，使自身獲得【決勝策略<id:1>】，持續2回合"
+  },
+  {
+    "key": "language_10051198",
+    "content": "單體增強，使自身獲得【決勝策略<id:2>】，持續2回合"
+  },
+  {
+    "key": "language_10051199",
+    "content": "自我吟誦，持續一回合，賦予自身最大生命*10%的護盾，持續2回合；吟誦結束時，釋放【披靡之劍】"
+  },
+  {
+    "key": "language_10051200",
+    "content": "攜帶【決勝策略】時，回合結束獲得1點激情"
+  },
+  {
+    "key": "language_10051201",
+    "content": "退場後，使貝特茜激情點+1且回復25%已損失生命值"
+  },
+  {
+    "key": "language_10051202",
+    "content": "單體增強，驅散自身的【屬性削弱】【狀態異常】【控制】；使自身獲得1層【激昂】並且激情+1"
+  },
+  {
+    "key": "language_10051203",
+    "content": "單體增強，驅散自身的【屬性削弱】【狀態異常】【控制】；使自身獲得1層【激昂】並且激情+2"
+  },
+  {
+    "key": "language_10051204",
+    "content": "群體攻擊，對2名敵方造成200%現實創傷；使自身激情+2，優先攻擊攜帶【座標鎖定】的目標"
+  },
+  {
+    "key": "language_10051205",
+    "content": "群體攻擊，對2名敵方造成300%現實創傷；使自身激情+2，優先攻擊攜帶【座標鎖定】的目標"
+  },
+  {
+    "key": "language_10051206",
+    "content": "單體攻擊，造成400%現實創傷，攻擊後使目標激情-5；釋放後退場，優先攻擊攜帶【座標鎖定】的目標"
+  },
+  {
+    "key": "language_10051207",
+    "content": "存在其他友方時，自身傷害提升30%；\n回合結束時，若場上侵蝕的意志數量＜1，則召喚2個侵蝕的意志"
+  },
+  {
+    "key": "language_10051208",
+    "content": "單體攻擊，造成250%精神創傷，若目標處於【狀態異常】，則本次攻擊造成傷害提升30%"
+  },
+  {
+    "key": "language_10051209",
+    "content": "單體攻擊，造成350%精神創傷，若目標處於【狀態異常】，則本次攻擊造成傷害提升30%"
+  },
+  {
+    "key": "language_10051210",
+    "content": "群體攻擊，對敵方全體造成200%精神創傷，本次攻擊暴擊率+20%，暴擊時，額外獲得1點激情"
+  },
+  {
+    "key": "language_10051211",
+    "content": "群體攻擊，對敵方全體造成300%精神創傷，本次攻擊暴擊率+20%，暴擊時，額外獲得1點激情"
+  },
+  {
+    "key": "language_10051212",
+    "content": "單體攻擊，造成400%精神創傷；若存在侵蝕的意志，犧牲並進行重新召喚，每犧牲1名友方，額外造成100%精神創傷；若不存在侵蝕的意志，則直接召喚2個侵蝕的意志，並回復貝特茜50%已損失生命"
+  },
+  {
+    "key": "language_10051213",
+    "content": ""
+  },
+  {
+    "key": "language_10051214",
+    "content": ""
+  },
+  {
+    "key": "language_10051215",
+    "content": ""
+  },
+  {
+    "key": "language_10051216",
+    "content": "退場時，賦予敵方全體1層【詛咒】（該效果可疊加）"
+  },
+  {
+    "key": "language_10051217",
+    "content": "自我反制，進入【壞疽】狀態2回合；"
+  },
+  {
+    "key": "language_10051218",
+    "content": "自我反制，進入【壞疽】狀態3回合；"
+  },
+  {
+    "key": "language_10051219",
+    "content": "單體攻擊，造成250%精神創傷，若目標攜帶【腐蝕】，額外造成100%精神創傷"
+  },
+  {
+    "key": "language_10051220",
+    "content": "單體攻擊，造成350%精神創傷，若目標攜帶【腐蝕】，額外造成100%精神創傷"
+  },
+  {
+    "key": "language_10051221",
+    "content": "群體攻擊，對敵方全體造成300%精神創傷；場上每存在1名友方，則額外釋放1次至終的儀式"
+  },
+  {
+    "key": "language_10051222",
+    "content": ""
+  },
+  {
+    "key": "language_10051223",
+    "content": "退場時，使其他友方進入【隱蔽】狀態，持續2回合\n【隱蔽】：閃避非至終的儀式的現實創傷攻擊"
+  },
+  {
+    "key": "language_10051224",
+    "content": "單體攻擊，造成250%現實創傷，並附加【失準】持續2回合"
+  },
+  {
+    "key": "language_10051225",
+    "content": "單體攻擊，造成350%現實創傷，並附加【失準】持續2回合"
+  },
+  {
+    "key": "language_10051226",
+    "content": "群體攻擊，對敵方全體造成280%現實創傷；自身攜帶【隱蔽】狀態，額外造成傷害提升50%"
+  },
+  {
+    "key": "language_10051227",
+    "content": "進入戰鬥時獲得2層【鬥志】；\n受到攻擊後，賦予自身1層【鬥志】"
+  },
+  {
+    "key": "language_10051228",
+    "content": "單體攻擊，造成250%現實創傷；若【鬥志】≥3層，本次攻擊穿透率提升30%，並消耗1層【鬥志】"
+  },
+  {
+    "key": "language_10051229",
+    "content": "單體攻擊，造成350%現實創傷；若【鬥志】≥3層，本次攻擊穿透率提升30%，並消耗1層【鬥志】"
+  },
+  {
+    "key": "language_10051230",
+    "content": "群體攻擊，對敵方全體造成200%現實創傷；若【鬥志】≥4層，額外造成攻擊*100%的本源創傷，並消耗2層【鬥志】"
+  },
+  {
+    "key": "language_10051231",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷；若【鬥志】≥4層，額外造成攻擊*100%的本源創傷，並消耗2層【鬥志】"
+  },
+  {
+    "key": "language_10051232",
+    "content": "單體攻擊，造成450%現實創傷，消耗所有【鬥志】層數，每消耗1層額外造成50%現實創傷，本次攻擊必定暴擊；攻擊後自身獲得最大生命*30%的護盾"
+  },
+  {
+    "key": "language_10051233",
+    "content": "回合開始時，每存在1名友方，自身獲得最大生命值10%的護盾，持續1回合"
+  },
+  {
+    "key": "language_10051234",
+    "content": "單體增強，使目標獲得最大生命*50%的護盾，持續2回合，並驅散所有【屬性削弱】【狀態異常】【控制】"
+  },
+  {
+    "key": "language_10051235",
+    "content": "單體增強，使目標獲得最大生命*50%的護盾，持續3回合，並驅散所有【屬性削弱】【狀態異常】【控制】"
+  },
+  {
+    "key": "language_10051236",
+    "content": "群體攻擊，對2名敵方造成200%精神創傷，並附加【緘默】持續2回合"
+  },
+  {
+    "key": "language_10051237",
+    "content": "群體攻擊，對2名敵方造成300%精神創傷，並附加【緘默】持續2回合"
+  },
+  {
+    "key": "language_10051238",
+    "content": "群體增益，賦予己方全體【禱言】狀態"
+  },
+  {
+    "key": "language_10051239",
+    "content": "回合結束時，若激情滿時，則消耗5點激情釋放1次至終的儀式；\n回合結束時，自身激情+1"
+  },
+  {
+    "key": "language_10051240",
+    "content": "單體攻擊，對敵方造成250%精神創傷，使目標陷入【封印】狀態，持續2回合"
+  },
+  {
+    "key": "language_10051241",
+    "content": "單體攻擊，對敵方造成350%精神創傷，使目標陷入【封印】狀態，持續2回合"
+  },
+  {
+    "key": "language_10051242",
+    "content": "群體攻擊，對2名敵方造成200%精神創傷，並賦予自身1層【鼓舞】持續2回合"
+  },
+  {
+    "key": "language_10051243",
+    "content": "群體攻擊，對2名敵方造成300%精神創傷，並賦予自身1層【鼓舞】持續2回合"
+  },
+  {
+    "key": "language_10051244",
+    "content": "群體攻擊，對敵方全體造成280%精神創傷；使生命最低的己方單體回復使用者攻擊*60%生命"
+  },
+  {
+    "key": "language_10051245",
+    "content": "耐受度存在時，受到傷害減免+90%\n耐受度清空後，自身失去20%最大生命且進入【暴風眼】狀態一回合；\n第3回合及後續每2回合開始回復全部耐受度"
+  },
+  {
+    "key": "language_10051246",
+    "content": "單體增強，淨化自身的【屬性削弱】【狀態異常】【控制】；獲得自身攻擊*160%的【護盾】，持續2回合"
+  },
+  {
+    "key": "language_10051247",
+    "content": "單體增強，淨化自身的【屬性削弱】【狀態異常】【控制】；獲得自身攻擊*250%的【護盾】，持續2回合"
+  },
+  {
+    "key": "language_10051248",
+    "content": "單體攻擊，造成250%的現實創傷，並賦予其【裂傷Ⅱ】狀態2回合；若自身處於【暴風眼】狀態，則使自身激情+2"
+  },
+  {
+    "key": "language_10051249",
+    "content": "單體攻擊，造成350%的現實創傷，並賦予其【裂傷Ⅱ】狀態2回合；若自身處於【暴風眼】狀態，則使自身激情+2"
+  },
+  {
+    "key": "language_10051250",
+    "content": "單體攻擊，對敵方目標造成400%現實創傷，若目標攜帶【裂傷Ⅱ】狀態，則命中時額外附加目標當前生命*10%的本源創傷；若自身處於【暴風眼】狀態，則額外造成200%現實創傷，且本次攻擊吸血率提升20%"
+  },
+  {
+    "key": "language_10051251",
+    "content": "每次自身行動結束後，扣除當前生命值的10%，獲得1層【絕境反擊】；每損失10%的生命，暴擊率、暴擊創傷提升10%"
+  },
+  {
+    "key": "language_10051252",
+    "content": "單體攻擊，造成250%現實創傷；若自身血量＜50%，則額外造成自身已損失生命值80%的本源創傷"
+  },
+  {
+    "key": "language_10051253",
+    "content": "單體攻擊，造成350%現實創傷；若自身血量＜50%，則額外造成自身已損失生命值80%的本源創傷"
+  },
+  {
+    "key": "language_10051254",
+    "content": "群體攻擊，對敵方全體造成200%現實創傷，每命中1名敵人，回復自身已損失生命值的10%"
+  },
+  {
+    "key": "language_10051255",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷，每命中1名敵人，回復自身已損失生命值的10%"
+  },
+  {
+    "key": "language_10051256",
+    "content": "單體攻擊，造成400%現實創傷，消耗所有【絕境反擊】層數，每消耗1層額外造成50%現實創傷，本次攻擊穿透率提升50%；若自身血量＜30%，額外釋放1次【拒不退卻】"
+  },
+  {
+    "key": "language_10051257",
+    "content": "自身回合開始時，若自身處於【護盾】狀態，對隨機敵方目標釋放1次【“本職工作。”】"
+  },
+  {
+    "key": "language_10051258",
+    "content": "單體攻擊，造成250%現實創傷，使自身獲得最大生命*15%的護盾，持續2回合"
+  },
+  {
+    "key": "language_10051259",
+    "content": "單體攻擊，造成350%現實創傷，使自身獲得最大生命*15%的護盾，持續2回合"
+  },
+  {
+    "key": "language_10051260",
+    "content": "單體攻擊，造成250%現實創傷，自身擁有護盾時，本次攻擊額外賦予目標1層【麻痹】"
+  },
+  {
+    "key": "language_10051261",
+    "content": "單體攻擊，造成350%現實創傷，自身擁有護盾時，本次攻擊額外賦予目標1層【麻痹】"
+  },
+  {
+    "key": "language_10051262",
+    "content": "群體攻擊，對敵方全體造成300%現實創傷；移除自身護盾並把剩餘護盾值的150%轉為本源創傷"
+  },
+  {
+    "key": "language_10051263",
+    "content": "每回合開始，對敵方全體目標附加1層【灼痕】"
+  },
+  {
+    "key": "language_10051264",
+    "content": "受到攜帶【灼痕】的目標攻擊時，摩根將獲得1層【龍之怒】"
+  },
+  {
+    "key": "language_10051265",
+    "content": "單體攻擊，造成250%的現實創傷，對處於【灼痕】狀態的目標額外造成60%現實傷害"
+  },
+  {
+    "key": "language_10051266",
+    "content": "單體攻擊，造成350%的現實創傷，對處於【灼痕】狀態的目標額外造成60%現實傷害"
+  },
+  {
+    "key": "language_10051267",
+    "content": "群體攻擊，對2名敵方造成200%現實創傷，【龍之怒】狀態下額外提升150%傷害"
+  },
+  {
+    "key": "language_10051268",
+    "content": "群體攻擊，對2名敵方造成300%現實創傷，【龍之怒】狀態下額外提升150%傷害"
+  },
+  {
+    "key": "language_10051269",
+    "content": "群體攻擊，對全體敵方造成400%現實創傷，使目標陷入5層【灼痕】狀態"
+  },
+  {
+    "key": "language_10051270",
+    "content": "進入戰鬥立即釋放【燎原哀歌】\n回合結束時，自身激情+2"
+  },
+  {
+    "key": "language_10051271",
+    "content": "耐受度存在時，受到傷害減免+90%，且回合末將釋放【燎原哀歌】；\n耐受度清空後，自身失去10%最大生命\n第3回合及後續每2回合開始回復全部耐受度"
+  },
+  {
+    "key": "language_10051272",
+    "content": "單體攻擊，造成250%現實創傷；命中時使其陷入【緘默】狀態，持續2回合"
+  },
+  {
+    "key": "language_10051273",
+    "content": "單體攻擊，造成350%現實創傷；命中時使其陷入【緘默】狀態，持續2回合"
+  },
+  {
+    "key": "language_10051274",
+    "content": "群體攻擊，對2名敵方造成200%現實創傷；回復自身造成傷害*50%生命"
+  },
+  {
+    "key": "language_10051275",
+    "content": "群體攻擊，對2名敵方造成300%現實創傷；回復自身造成傷害*50%生命"
+  },
+  {
+    "key": "language_10051276",
+    "content": "群體攻擊，對全體敵方造成300%現實創傷，使目標陷入10層【灼痕】狀態，若目標攜帶【灼痕】狀態，則額外造成100%的現實創傷"
+  },
+  {
+    "key": "language_10051277",
+    "content": "群體攻擊，對全體敵方造成200%現實創傷，使目標陷入5層【灼痕】狀態"
+  },
+  {
+    "key": "language_10051278",
+    "content": "瀕死時，進入階段2-童話"
+  },
+  {
+    "key": "language_10051279",
+    "content": "場地主控：指定怪物自身"
+  },
+  {
+    "key": "language_10051280",
+    "content": "使用技能將使決鬥條偏移，決鬥每3回合結算一次，決鬥條傾向一方獲得勝利，勝者將獲得增益效果，敗者將獲得減益效果"
+  },
+  {
+    "key": "language_10051281",
+    "content": "玩家決鬥對象：使用技能推動進度"
+  },
+  {
+    "key": "language_10051282",
+    "content": "怪物決鬥者：使用技能推動進度"
+  },
+  {
+    "key": "language_10051283",
+    "content": "玩家決鬥對象：計時，每回合+1層和判斷傷害來源沒有決鬥標記，沒有則受創減免+60%"
+  },
+  {
+    "key": "language_10051284",
+    "content": "怪物決鬥者：計時，每回合+1層和判斷傷害來源沒有決鬥標記，沒有則受創減免+60%"
+  },
+  {
+    "key": "language_10051285",
+    "content": "玩家決鬥對象：第3回合末結算"
+  },
+  {
+    "key": "language_10051286",
+    "content": "怪物決鬥者：第3回合末結算"
+  },
+  {
+    "key": "language_10051287",
+    "content": ""
+  },
+  {
+    "key": "language_10051288",
+    "content": ""
+  },
+  {
+    "key": "language_10051289",
+    "content": ""
+  },
+  {
+    "key": "language_10051290",
+    "content": ""
+  },
+  {
+    "key": "language_10051291",
+    "content": ""
+  },
+  {
+    "key": "language_10051292",
+    "content": ""
+  },
+  {
+    "key": "language_10051293",
+    "content": "單體攻擊，造成200%精神創傷，命中時賦予目標8層【燃燒】，並使目標陷入【蝰蛇之火<id:0>】，持續3回合"
+  },
+  {
+    "key": "language_10051294",
+    "content": "單體攻擊，造成300%精神創傷，命中時賦予目標10層【燃燒】，並使目標陷入【蝰蛇之火<id:0>】，持續3回合"
+  },
+  {
+    "key": "language_10051295",
+    "content": "單體攻擊，造成500%精神創傷，命中時賦予目標12層【燃燒】，並使目標陷入【蝰蛇之火<id:0>】，持續3回合"
+  },
+  {
+    "key": "language_10051296",
+    "content": "單體攻擊，造成200%精神創傷，命中時賦予目標8層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051297",
+    "content": "單體攻擊，造成300%精神創傷，命中時賦予目標10層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051298",
+    "content": "單體攻擊，造成500%精神創傷，命中時賦予目標12層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051299",
+    "content": "單體攻擊，造成240%精神創傷，命中時賦予目標8層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051300",
+    "content": "單體攻擊，造成360%精神創傷，命中時賦予目標10層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051301",
+    "content": "單體攻擊，造成600%精神創傷，命中時賦予目標12層【燃燒】，並使目標陷入【蝰蛇之火<id:3>】，持續3回合"
+  },
+  {
+    "key": "language_10051302",
+    "content": "受擊時，使自身附加1層【燃燒】"
+  },
+  {
+    "key": "language_10051303",
+    "content": "受擊時，使自身附加2層【燃燒】"
+  },
+  {
+    "key": "language_10051304",
+    "content": "群體增強，使己方全體獲得【真實意志<id:0>】，持續2回合，並賦予自身12層【燃燒】"
+  },
+  {
+    "key": "language_10051305",
+    "content": "群體增強，使己方全體獲得【真實意志<id:0>】，持續2回合，並賦予自身14層【燃燒】"
+  },
+  {
+    "key": "language_10051306",
+    "content": "群體增強，使己方全體獲得【真實意志<id:0>】，持續2回合，並賦予自身16層【燃燒】"
+  },
+  {
+    "key": "language_10051307",
+    "content": "群體增強，使己方全體獲得【真實意志<id:2>】，持續2回合，並賦予自身12層【燃燒】"
+  },
+  {
+    "key": "language_10051308",
+    "content": "群體增強，使己方全體獲得【真實意志<id:2>】，持續2回合，並賦予自身14層【燃燒】"
+  },
+  {
+    "key": "language_10051309",
+    "content": "群體增強，使己方全體獲得【真實意志<id:2>】，持續2回合，並賦予自身16層【燃燒】"
+  },
+  {
+    "key": "language_10051310",
+    "content": "自我吟誦，進入【叛逆之心<id:0>】狀態，並使自身進度值+20"
+  },
+  {
+    "key": "language_10051311",
+    "content": ""
+  },
+  {
+    "key": "language_10051312",
+    "content": "自我吟誦，進入【叛逆之心<id:1>】狀態，並使自身進度值+20"
+  },
+  {
+    "key": "language_10051313",
+    "content": ""
+  },
+  {
+    "key": "language_10051314",
+    "content": "自我吟誦，進入【叛逆之心<id:3>】狀態，並使自身進度值+20"
+  },
+  {
+    "key": "language_10051315",
+    "content": ""
+  },
+  {
+    "key": "language_10051316",
+    "content": "自我吟誦，進入【叛逆之心<id:4>】狀態，並使自身進度值+20"
+  },
+  {
+    "key": "language_10051317",
+    "content": ""
+  },
+  {
+    "key": "language_10051318",
+    "content": "自我吟誦，進入【叛逆之心<id:5>】狀態，並使自身進度值+20"
+  },
+  {
+    "key": "language_10051319",
+    "content": ""
+  },
+  {
+    "key": "language_10051320",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；\n若回合開始時，德雷克若處於【叛逆之行<id:0>】狀態，則德雷克每擁有1層【燃燒】，可獲得4點【餘輝】，並清除自身全部【燃燒】層數"
+  },
+  {
+    "key": "language_10051321",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；\n若回合開始時，德雷克若處於【叛逆之行<id:1>】狀態，則德雷克每擁有1層【燃燒】，可獲得4點【餘輝】，並清除自身全部【燃燒】層數"
+  },
+  {
+    "key": "language_10051322",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；\n若回合開始時，德雷克若處於【叛逆之行<id:3>】狀態，則德雷克每擁有1層【燃燒】，可獲得4點【餘輝】，並清除自身全部【燃燒】層數"
+  },
+  {
+    "key": "language_10051323",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；\n若回合開始時，德雷克若處於【叛逆之行<id:4>】狀態，則德雷克每擁有1層【燃燒】，可獲得4點【餘輝】，並清除自身全部【燃燒】層數"
+  },
+  {
+    "key": "language_10051324",
+    "content": "任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；\n回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；\n若回合開始時，德雷克若處於【叛逆之行<id:5>】狀態，則德雷克每擁有1層【燃燒】，可獲得6點【餘輝】，並清除自身全部【燃燒】層數"
+  },
+  {
+    "key": "language_10051325",
+    "content": "回合結束時，若自身處於【叛逆之心<id:0>】狀態，則使自身進度值+20；若自身處於【叛逆之行<id:0>】狀態，則釋放1次【心火不可囚<id:0>】；\n【餘輝】角色主動行動時，若自身處於【叛逆之心<id:0>】狀態，則使自身進度值+15，否則德雷克激情+1"
+  },
+  {
+    "key": "language_10051326",
+    "content": "回合結束時，若自身處於【叛逆之心<id:1>】狀態，則使自身進度值+20；若自身處於【叛逆之行<id:1>】狀態，則釋放1次【心火不可囚<id:0>】；\n【餘輝】角色主動行動時，若自身處於【叛逆之心<id:1>】狀態，則使自身進度值+15，否則德雷克激情+1"
+  },
+  {
+    "key": "language_10051327",
+    "content": "回合結束時，若自身處於【叛逆之心<id:3>】狀態，則使自身進度值+20；若自身處於【叛逆之行<id:3>】狀態，則釋放1次【心火不可囚<id:3>】；\n【餘輝】角色主動行動時，若自身處於【叛逆之心<id:3>】狀態，則使自身進度值+15，否則德雷克激情+1"
+  },
+  {
+    "key": "language_10051328",
+    "content": "回合結束時，若自身處於【叛逆之心<id:4>】狀態，則使自身進度值+20；若自身處於【叛逆之行<id:4>】狀態，則釋放1次【心火不可囚<id:4>】；\n【餘輝】角色主動行動時，若自身處於【叛逆之心<id:4>】狀態，則使自身進度值+15，否則德雷克激情+1"
+  },
+  {
+    "key": "language_10051329",
+    "content": "回合結束時，若自身處於【叛逆之心<id:5>】狀態，則使自身進度值+20；若自身處於【叛逆之行<id:5>】狀態，則釋放1次【心火不可囚<id:5>】；\n【餘輝】角色主動行動時，若自身處於【叛逆之心<id:5>】狀態，則使自身進度值+15，否則德雷克激情+1"
+  },
+  {
+    "key": "language_10051330",
+    "content": "進入戰鬥時，若己方【餘輝】角色數量在3名及以上，自身至終的儀式無需消耗行動點；\n德雷克自身【燃燒】最大疊加層數額外提升5層；\n己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得100點【餘輝】，每回合至多觸發1次"
+  },
+  {
+    "key": "language_10051331",
+    "content": "進入戰鬥時，若己方【餘輝】角色數量在3名及以上，自身至終的儀式無需消耗行動點；\n德雷克自身【燃燒】最大疊加層數額外提升30層；\n己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得185點【餘輝】，每回合至多觸發1次"
+  },
+  {
+    "key": "language_10051332",
+    "content": "進入戰鬥時，若己方【餘輝】角色數量在3名及以上，自身至終的儀式無需消耗行動點；\n德雷克自身【燃燒】最大疊加層數額外提升30層；\n己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得325點【餘輝】，每回合至多觸發1次"
+  },
+  {
+    "key": "language_10051333",
+    "content": ""
+  },
+  {
+    "key": "language_10051334",
+    "content": ""
+  },
+  {
+    "key": "language_10051335",
+    "content": ""
+  },
+  {
+    "key": "language_10051336",
+    "content": "群體攻擊，對敵方全體造成600%的精神創傷，目標每有1層【燃燒】，本次攻擊術法威力提升1%，每有10點【餘輝】，本次攻擊額外造成20%精神創傷；命中【蝰蛇之火<id:0>】目標時，額外使目標和自身附加3層【燃燒】"
+  },
+  {
+    "key": "language_10051337",
+    "content": "群體攻擊，對敵方全體造成600%的精神創傷，目標每有1層【燃燒】，本次攻擊術法威力提升1%，每有10點【餘輝】，本次攻擊額外造成20%精神創傷；命中【蝰蛇之火<id:3>】目標時，額外使目標和自身附加3層【燃燒】"
+  },
+  {
+    "key": "language_10051338",
+    "content": "群體攻擊，對敵方全體造成1000%的精神創傷，目標每有1層【燃燒】，本次攻擊術法威力提升1.2%，每有10點【餘輝】，本次攻擊額外造成20%精神創傷；命中【蝰蛇之火<id:3>】目標時，額外使目標和自身附加3層【燃燒】"
+  },
+  {
+    "key": "language_10051339",
+    "content": "群體攻擊，對敵方全體造成1000%的精神創傷，目標每有1層【燃燒】，本次攻擊術法威力提升1.2%，每有10點【餘輝】，本次攻擊額外造成35%精神創傷；命中【蝰蛇之火<id:3>】目標時，額外使目標和自身附加3層【燃燒】"
+  },
+  {
+    "key": "language_10051340",
+    "content": "自我增強，使自身獲得6層【預見<id:0>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051341",
+    "content": "自我增強，使自身獲得10層【預見<id:0>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051342",
+    "content": "自我增強，使自身獲得16層【預見<id:0>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051343",
+    "content": "自我增強，使自身獲得6層【預見<id:3>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051344",
+    "content": "自我增強，使自身獲得10層【預見<id:3>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051345",
+    "content": "自我增強，使自身獲得16層【預見<id:3>】，並獲得【前瞻<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051346",
+    "content": "自我增強，使自身獲得8層【預見<id:4>】，並獲得【前瞻<id:4>】，持續2回合"
+  },
+  {
+    "key": "language_10051347",
+    "content": "自我增強，使自身獲得12層【預見<id:4>】，並獲得【前瞻<id:4>】，持續2回合"
+  },
+  {
+    "key": "language_10051348",
+    "content": "自我增強，使自身獲得20層【預見<id:4>】，並獲得【前瞻<id:4>】，持續2回合"
+  },
+  {
+    "key": "language_10051349",
+    "content": "每回合結束時，自身獲得3層【預見<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051350",
+    "content": "每回合結束時，自身獲得4層【預見<id:0>】，持續2回合"
+  },
+  {
+    "key": "language_10051351",
+    "content": "自我增強，使自身獲得3層【預見<id:3>】"
+  },
+  {
+    "key": "language_10051352",
+    "content": "自我增強，使自身獲得5層【預見<id:3>】"
+  },
+  {
+    "key": "language_10051353",
+    "content": "自我增強，使自身獲得8層【預見<id:3>】"
+  },
+  {
+    "key": "language_10051354",
+    "content": "自我增強，使自身獲得6層【預見<id:313410>】，並獲得【前瞻<id:313410>】，持續2回合"
+  },
+  {
+    "key": "language_10051355",
+    "content": "自我增強，使自身獲得10層【預見<id:313410>】，並獲得【前瞻<id:313410>】，持續2回合"
+  },
+  {
+    "key": "language_10051356",
+    "content": "自我增強，使自身獲得16層【預見<id:313410>】，並獲得【前瞻<id:313410>】，持續2回合"
+  },
+  {
+    "key": "language_10051357",
+    "content": "自我增強，使自身獲得6層【預見<id:313413>】，並獲得【前瞻<id:313413>】，持續2回合"
+  },
+  {
+    "key": "language_10051358",
+    "content": "自我增強，使自身獲得10層【預見<id:313413>】，並獲得【前瞻<id:313413>】，持續2回合"
+  },
+  {
+    "key": "language_10051359",
+    "content": "自我增強，使自身獲得16層【預見<id:313413>】，並獲得【前瞻<id:313413>】，持續2回合"
+  },
+  {
+    "key": "language_10051360",
+    "content": "自我增強，使自身獲得8層【預見<id:313414>】，並獲得【前瞻<id:313414>】，持續2回合"
+  },
+  {
+    "key": "language_10051361",
+    "content": "自我增強，使自身獲得12層【預見<id:313414>】，並獲得【前瞻<id:313414>】，持續2回合"
+  },
+  {
+    "key": "language_10051362",
+    "content": "自我增強，使自身獲得20層【預見<id:313414>】，並獲得【前瞻<id:313414>】，持續2回合"
+  },
+  {
+    "key": "language_10051363",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:0>】時將累計【餘輝<id:0>】；\n進入戰鬥時若存在【餘輝<id:0>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:0>】每累計增加150，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313410>】"
+  },
+  {
+    "key": "language_10051364",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:1>】時將累計【餘輝<id:1>】；\n進入戰鬥時若存在【餘輝<id:1>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:1>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313411>】"
+  },
+  {
+    "key": "language_10051365",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:2>】時將累計【餘輝<id:2>】；\n進入戰鬥時若存在【餘輝<id:2>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:2>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313412>】"
+  },
+  {
+    "key": "language_10051366",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:3>】時將累計【餘輝<id:3>】；\n進入戰鬥時若存在【餘輝<id:3>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:3>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313413>】"
+  },
+  {
+    "key": "language_10051367",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:4>】時將累計【餘輝<id:4>】；\n進入戰鬥時若存在【餘輝<id:4>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:4>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313414>】"
+  },
+  {
+    "key": "language_10051368",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:5>】時將累計【餘輝<id:5>】；\n進入戰鬥時若存在【餘輝<id:5>】，選擇貝麗爾的流溢組合，總計可選擇4道流溢，每一種流溢最多選擇3道；\n【餘輝<id:5>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313415>】"
+  },
+  {
+    "key": "language_10051369",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313410>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313410>】"
+  },
+  {
+    "key": "language_10051370",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313411>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313411>】"
+  },
+  {
+    "key": "language_10051371",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313412>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313412>】"
+  },
+  {
+    "key": "language_10051372",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313413>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313413>】"
+  },
+  {
+    "key": "language_10051373",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313414>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313414>】"
+  },
+  {
+    "key": "language_10051374",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313415>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313415>】"
+  },
+  {
+    "key": "language_10051375",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313410>】累計計數；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313410>】時，額外造成35%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051376",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313410>】累計計數；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313410>】時，額外造成35%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051377",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313410>】累計計數；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313410>】時，額外造成35%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051378",
+    "content": "使貝麗爾獲得2層【預見<id:313410>】；使【前瞻<id:313410>】持續時間延長1回合；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051379",
+    "content": "使貝麗爾獲得3層【預見<id:313410>】；使【前瞻<id:313410>】持續時間延長1回合；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051380",
+    "content": "使貝麗爾獲得5層【預見<id:313410>】；使【前瞻<id:313410>】持續時間延長2回合；消耗3層【預見<id:313410>】，使本回合釋放【劫數難逃<id:313410>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051381",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313410>】，使本回合釋放的【劫數難逃<id:313410>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051382",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313410>】，使本回合釋放的【劫數難逃<id:313410>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051383",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313410>】，使本回合釋放的【劫數難逃<id:313410>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051384",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313413>】累計計數；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313413>】時，額外造成43.8%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051385",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313413>】累計計數；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313413>】時，額外造成43.8%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051386",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313413>】累計計數；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313413>】時，額外造成43.8%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051387",
+    "content": "使貝麗爾獲得2層【預見<id:313413>】；使【前瞻<id:313413>】持續時間延長1回合；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051388",
+    "content": "使貝麗爾獲得3層【預見<id:313413>】；使【前瞻<id:313413>】持續時間延長1回合；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051389",
+    "content": "使貝麗爾獲得5層【預見<id:313413>】；使【前瞻<id:313413>】持續時間延長2回合；消耗3層【預見<id:313413>】，使本回合釋放【劫數難逃<id:313413>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051390",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313413>】，使本回合釋放的【劫數難逃<id:313413>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051391",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313413>】，使本回合釋放的【劫數難逃<id:313413>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051392",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313413>】，使本回合釋放的【劫數難逃<id:313413>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051393",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313414>】累計計數；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313414>】時，額外造成43.8%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051394",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313414>】累計計數；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313414>】時，額外造成43.8%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051395",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313414>】累計計數；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313414>】時，額外造成43.8%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051396",
+    "content": "使貝麗爾獲得2層【預見<id:313414>】；使【前瞻<id:313443>】持續時間延長1回合；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051397",
+    "content": "使貝麗爾獲得3層【預見<id:313414>】；使【前瞻<id:313443>】持續時間延長1回合；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051398",
+    "content": "使貝麗爾獲得5層【預見<id:313414>】；使【前瞻<id:313443>】持續時間延長2回合；消耗3層【預見<id:313414>】，使本回合釋放【劫數難逃<id:313414>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051399",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313414>】，使本回合釋放的【劫數難逃<id:313414>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051400",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313414>】，使本回合釋放的【劫數難逃<id:313414>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051401",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313414>】，使本回合釋放的【劫數難逃<id:313414>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051402",
+    "content": ""
+  },
+  {
+    "key": "language_10051403",
+    "content": ""
+  },
+  {
+    "key": "language_10051404",
+    "content": ""
+  },
+  {
+    "key": "language_10051405",
+    "content": ""
+  },
+  {
+    "key": "language_10051406",
+    "content": ""
+  },
+  {
+    "key": "language_10051407",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:0>】層數根據當前生命值重新排序，不超過【光暈<id:0>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313410>】"
+  },
+  {
+    "key": "language_10051408",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:2>】層數根據當前生命值重新排序，不超過【光暈<id:2>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313412>】"
+  },
+  {
+    "key": "language_10051409",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:2>】層數根據當前生命值重新排序，不超過【光暈<id:2>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313413>】"
+  },
+  {
+    "key": "language_10051410",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:5>】層數根據當前生命值重新排序，不超過【光暈<id:5>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313415>】"
+  },
+  {
+    "key": "language_10051411",
+    "content": "進入戰鬥時，貝麗爾使自身激情+1，使【餘輝<id:0>】+20，並獲得10層【預見<id:313410>】；\n回合結束時，若【餘輝<id:0>】大於等於60，貝麗爾使自身激情+1"
+  },
+  {
+    "key": "language_10051412",
+    "content": "進入戰鬥時，貝麗爾使自身激情+3，使【餘輝<id:3>】+20，並獲得10層【預見<id:313413>】；\n回合結束時，若【餘輝<id:3>】大於等於60，貝麗爾使自身激情+1"
+  },
+  {
+    "key": "language_10051413",
+    "content": "自我增強，使自身獲得6層【預見<id:313440>】，並獲得【前瞻<id:313440>】，持續2回合"
+  },
+  {
+    "key": "language_10051414",
+    "content": "自我增強，使自身獲得10層【預見<id:313440>】，並獲得【前瞻<id:313440>】，持續2回合"
+  },
+  {
+    "key": "language_10051415",
+    "content": "自我增強，使自身獲得16層【預見<id:313440>】，並獲得【前瞻<id:313440>】，持續2回合"
+  },
+  {
+    "key": "language_10051416",
+    "content": "自我增強，使自身獲得6層【預見<id:313443>】，並獲得【前瞻<id:313443>】，持續2回合"
+  },
+  {
+    "key": "language_10051417",
+    "content": "自我增強，使自身獲得10層【預見<id:313443>】，並獲得【前瞻<id:313443>】，持續2回合"
+  },
+  {
+    "key": "language_10051418",
+    "content": "自我增強，使自身獲得16層【預見<id:313443>】，並獲得【前瞻<id:313443>】，持續2回合"
+  },
+  {
+    "key": "language_10051419",
+    "content": "自我增強，使自身獲得8層【預見<id:313444>】，並獲得【前瞻<id:313444>】，持續2回合"
+  },
+  {
+    "key": "language_10051420",
+    "content": "自我增強，使自身獲得12層【預見<id:313444>】，並獲得【前瞻<id:313444>】，持續2回合"
+  },
+  {
+    "key": "language_10051421",
+    "content": "自我增強，使自身獲得20層【預見<id:313444>】，並獲得【前瞻<id:313444>】，持續2回合"
+  },
+  {
+    "key": "language_10051422",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:0>】層數根據當前生命值重新排序，不超過【光暈<id:0>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313440>】"
+  },
+  {
+    "key": "language_10051423",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:2>】層數根據當前生命值重新排序，不超過【光暈<id:2>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313442>】"
+  },
+  {
+    "key": "language_10051424",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:2>】層數根據當前生命值重新排序，不超過【光暈<id:2>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313443>】"
+  },
+  {
+    "key": "language_10051425",
+    "content": "群體攻擊，對敵方全體造成1200%精神創傷，攻擊前將敵方全體持有的【光暈<id:5>】層數根據當前生命值重新排序，不超過【光暈<id:5>】最大層數；本次攻擊受到100%術法威力影響，攻擊時每有1點【餘輝】，額外造成2%精神創傷；攻擊後使自身獲得10層【預見<id:313445>】"
+  },
+  {
+    "key": "language_10051426",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:0>】時將累計【餘輝<id:0>】；\n進入戰鬥時若存在【餘輝<id:0>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:0>】每累計增加150，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313440>】"
+  },
+  {
+    "key": "language_10051427",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:1>】時將累計【餘輝<id:1>】；\n進入戰鬥時若存在【餘輝<id:1>】，選擇貝麗爾的流溢組合，總計可選擇2道流溢，每一種流溢最多選擇2道；\n【餘輝<id:1>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313441>】"
+  },
+  {
+    "key": "language_10051428",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:2>】時將累計【餘輝<id:2>】；\n進入戰鬥時若存在【餘輝<id:2>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:2>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313442>】"
+  },
+  {
+    "key": "language_10051429",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:3>】時將累計【餘輝<id:3>】；\n進入戰鬥時若存在【餘輝<id:3>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:3>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313443>】"
+  },
+  {
+    "key": "language_10051430",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:4>】時將累計【餘輝<id:4>】；\n進入戰鬥時若存在【餘輝<id:4>】，選擇貝麗爾的流溢組合，總計可選擇3道流溢，每一種流溢最多選擇2道；\n【餘輝<id:4>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313444>】"
+  },
+  {
+    "key": "language_10051431",
+    "content": "任意敵方被賦予【燃燒】【光暈<id:5>】時將累計【餘輝<id:5>】；\n進入戰鬥時若存在【餘輝<id:5>】，選擇貝麗爾的流溢組合，總計可選擇4道流溢，每一種流溢最多選擇3道；\n【餘輝<id:5>】每累計增加125，任意己方行動後，貝麗爾釋放1次【劫數難逃<id:313445>】"
+  },
+  {
+    "key": "language_10051432",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313440>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313440>】"
+  },
+  {
+    "key": "language_10051433",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313441>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313441>】"
+  },
+  {
+    "key": "language_10051434",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313442>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313442>】"
+  },
+  {
+    "key": "language_10051435",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313443>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313443>】"
+  },
+  {
+    "key": "language_10051436",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313444>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313444>】"
+  },
+  {
+    "key": "language_10051437",
+    "content": "進入戰鬥時，貝麗爾獲得【上層折射<id:313445>】；\n從第2回合開始，回合開始時，貝麗爾生成1張預備咒語【各色流溢<id:313445>】"
+  },
+  {
+    "key": "language_10051438",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313440>】累計計數；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313440>】時，額外造成35%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051439",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313440>】累計計數；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313440>】時，額外造成35%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051440",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313440>】累計計數；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313440>】時，額外造成35%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051441",
+    "content": "使貝麗爾獲得2層【預見<id:313440>】；使【前瞻<id:313440>】持續時間延長1回合；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051442",
+    "content": "使貝麗爾獲得3層【預見<id:313440>】；使【前瞻<id:313440>】持續時間延長1回合；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051443",
+    "content": "使貝麗爾獲得5層【預見<id:313440>】；使【前瞻<id:313440>】持續時間延長2回合；消耗3層【預見<id:313440>】，使本回合釋放【劫數難逃<id:313440>】時，每有1點【餘輝<id:0>】，額外造成0.4%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051444",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313440>】，使本回合釋放的【劫數難逃<id:313440>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051445",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313440>】，使本回合釋放的【劫數難逃<id:313440>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051446",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313440>】，使本回合釋放的【劫數難逃<id:313440>】在1/2/3階時，額外造成120%/180%/225%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051447",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313443>】累計計數；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313443>】時，額外造成43.8%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051448",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313443>】累計計數；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313443>】時，額外造成43.8%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051449",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313443>】累計計數；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313443>】時，額外造成43.8%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051450",
+    "content": "使貝麗爾獲得2層【預見<id:313443>】；使【前瞻<id:313443>】持續時間延長1回合；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051451",
+    "content": "使貝麗爾獲得3層【預見<id:313443>】；使【前瞻<id:313443>】持續時間延長1回合；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051452",
+    "content": "使貝麗爾獲得5層【預見<id:313443>】；使【前瞻<id:313443>】持續時間延長2回合；消耗3層【預見<id:313443>】，使本回合釋放【劫數難逃<id:313443>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051453",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313443>】，使本回合釋放的【劫數難逃<id:313443>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051454",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313443>】，使本回合釋放的【劫數難逃<id:313443>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051455",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313443>】，使本回合釋放的【劫數難逃<id:313443>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051456",
+    "content": "使貝麗爾獲得30釋放【劫數難逃<id:313444>】累計計數；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313444>】時，額外造成43.8%精神創傷，至多可消耗1次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051457",
+    "content": "使貝麗爾獲得45釋放【劫數難逃<id:313444>】累計計數；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313444>】時，額外造成43.8%精神創傷，至多可消耗2次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051458",
+    "content": "使貝麗爾獲得75釋放【劫數難逃<id:313444>】累計計數；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，額外造成175%精神創傷；釋放【劫數難逃·藍色流溢<id:313444>】時，額外造成43.8%精神創傷，至多可消耗3次；並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051459",
+    "content": "使貝麗爾獲得2層【預見<id:313444>】；使【前瞻<id:313444>】持續時間延長1回合；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051460",
+    "content": "使貝麗爾獲得3層【預見<id:313444>】；使【前瞻<id:313444>】持續時間延長1回合；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051461",
+    "content": "使貝麗爾獲得5層【預見<id:313444>】；使【前瞻<id:313444>】持續時間延長2回合；消耗3層【預見<id:313444>】，使本回合釋放【劫數難逃<id:313444>】時，每有1點【餘輝<id:0>】，額外造成0.5%精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051462",
+    "content": "行動區咒語生效前，使本咒語後方的1張咒語階次+1；消耗3層【預見<id:313444>】，使本回合釋放的【劫數難逃<id:313444>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗1次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051463",
+    "content": "行動區咒語生效前，使本咒語後方的2張咒語階次+1；消耗3層【預見<id:313444>】，使本回合釋放的【劫數難逃<id:313444>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗2次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051464",
+    "content": "行動區咒語生效前，使本咒語後方的3張咒語階次+1；消耗3層【預見<id:313444>】，使本回合釋放的【劫數難逃<id:313444>】在1/2/3階時，額外造成150%/225%/282%的精神創傷，至多可消耗3次，並在本回合結束時使自身激情+1\n該咒語是【主格特殊咒語】"
+  },
+  {
+    "key": "language_10051465",
+    "content": ""
+  },
+  {
+    "key": "language_10051466",
+    "content": ""
+  },
+  {
+    "key": "language_10051467",
+    "content": ""
+  },
+  {
+    "key": "language_10051468",
+    "content": ""
+  },
+  {
+    "key": "language_10051469",
+    "content": ""
+  },
+  {
+    "key": "language_10051470",
+    "content": "進入戰鬥時，貝麗爾使自身激情+1，使【餘輝<id:0>】+20，並獲得10層【預見<id:313440>】；\n回合結束時，若【餘輝<id:0>】大於等於60，貝麗爾使自身激情+1"
+  },
+  {
+    "key": "language_10051471",
+    "content": "進入戰鬥時，貝麗爾使自身激情+3，使【餘輝<id:3>】+20，並獲得10層【預見<id:313443>】；\n回合結束時，若【餘輝<id:3>】大於等於60，貝麗爾使自身激情+1"
+  },
+  {
+    "key": "language_10051472",
+    "content": "創傷加成▩1%s%"
+  },
+  {
+    "key": "language_10051473",
+    "content": "儀式創傷加成▩1%s%"
+  },
+  {
+    "key": "language_10051474",
+    "content": "釋放【劫數難逃<id:100>】需要累計增加的【餘輝<id:0>】降低50，【劫數難逃<id:100>】攻擊時扣除1層（效果不疊加，不可驅散）"
+  },
+  {
+    "key": "language_10051475",
+    "content": "受創減免▩1%s%"
+  },
+  {
+    "key": "language_10051476",
+    "content": "反擊創傷加成▩1%s%"
+  },
+  {
+    "key": "language_10051477",
+    "content": "每回合開始時，若自身激情達到5點，且【鬼才靈感】大於等於5層，則自身每持有1層【鬼才靈感】有6%機率獲得1層【思如湧泉】，隨後消耗5層【鬼才靈感】額外獲得1層【思如湧泉】；若【思如湧泉】已經到達4層，則不會觸發；\n【鬼才靈感】至多疊加10層"
+  },
+  {
+    "key": "language_10051478",
+    "content": "每回合開始時，若自身激情達到5點，且【鬼才靈感】大於等於5層，則自身每持有1層【鬼才靈感】有10%機率獲得1層【思如湧泉】，隨後消耗5層【鬼才靈感】額外獲得1層【思如湧泉】；若【思如湧泉】已經到達4層，則不會觸發；\n【鬼才靈感】至多疊加10層"
+  },
+  {
+    "key": "language_10051479",
+    "content": "每回合開始時，若自身激情達到5點，且【鬼才靈感】大於等於4層，則自身每持有1層【鬼才靈感】有10%機率獲得1層【思如湧泉】，隨後消耗4層【鬼才靈感】額外獲得1層【思如湧泉】；若【思如湧泉】已經到達4層，則不會觸發；\n【鬼才靈感】至多疊加10層"
+  },
+  {
+    "key": "language_10051480",
+    "content": "每回合開始時，若自身激情達到5點，且【鬼才靈感】大於等於4層，則自身每持有1層【鬼才靈感】有10%機率獲得1層【思如湧泉】，隨後消耗4層【鬼才靈感】額外獲得1層【思如湧泉】；若【思如湧泉】已經到達4層，則不會觸發；\n【鬼才靈感】至多疊加12層"
+  },
+  {
+    "key": "language_10051481",
+    "content": ""
+  },
+  {
+    "key": "language_10051482",
+    "content": ""
+  },
+  {
+    "key": "language_10051483",
+    "content": ""
+  },
+  {
+    "key": "language_10051484",
+    "content": ""
+  },
+  {
+    "key": "language_10051485",
+    "content": ""
+  },
+  {
+    "key": "language_10051486",
+    "content": ""
+  },
+  {
+    "key": "language_10051487",
+    "content": ""
+  },
+  {
+    "key": "language_10051488",
+    "content": ""
+  },
+  {
+    "key": "language_10051489",
+    "content": ""
+  },
+  {
+    "key": "language_10051490",
+    "content": ""
+  },
+  {
+    "key": "language_10051491",
+    "content": ""
+  },
+  {
+    "key": "language_10051492",
+    "content": ""
+  },
+  {
+    "key": "language_10051493",
+    "content": ""
+  },
+  {
+    "key": "language_10051494",
+    "content": ""
+  },
+  {
+    "key": "language_10051495",
+    "content": ""
+  },
+  {
+    "key": "language_10051496",
+    "content": ""
+  },
+  {
+    "key": "language_10051497",
+    "content": ""
+  },
+  {
+    "key": "language_10051498",
+    "content": ""
+  },
+  {
+    "key": "language_10051499",
+    "content": ""
+  },
+  {
+    "key": "language_10051500",
+    "content": "自我吟誦，術法威力+60%，回合結束時獲得3層【增壓】，回合開始時若【增壓】達到10層，【雷鳴引擎】變為【極限速度】，持續2回合"
+  },
+  {
+    "key": "language_10051501",
+    "content": "自我吟誦，術法威力+120%，持續時間結束時清空全部【增壓】"
+  },
+  {
+    "key": "language_10051502",
+    "content": "術法威力+6%（效果可疊加，至多疊加10層，不可驅散）"
+  },
+  {
+    "key": "language_10051503",
+    "content": "儀式威力+2.5%（效果可疊加，至多疊加20層，不可驅散）"
+  },
+  {
+    "key": "language_10051504",
+    "content": ""
+  },
+  {
+    "key": "language_10051505",
+    "content": ""
+  },
+  {
+    "key": "language_10051506",
+    "content": "自我吟誦，術法威力+100%，回合結束時獲得3層【增壓<id:1>】，回合開始時若【增壓<id:1>】達到10層，【雷鳴引擎<id:1>】變為【極限速度<id:1>】，持續2回合"
+  },
+  {
+    "key": "language_10051507",
+    "content": "自我吟誦，術法威力+200%，持續時間結束時清空全部【增壓<id:1>】"
+  },
+  {
+    "key": "language_10051508",
+    "content": "術法威力+10%（效果可疊加，至多疊加10層，不可驅散）"
+  },
+  {
+    "key": "language_10051509",
+    "content": "儀式威力+5%（效果可疊加，至多疊加20層，不可驅散）"
+  },
+  {
+    "key": "language_10051510",
+    "content": "攻擊提升▩1%s"
+  },
+  {
+    "key": "language_10051511",
+    "content": ""
+  },
+  {
+    "key": "language_10051512",
+    "content": ""
+  },
+  {
+    "key": "language_10051513",
+    "content": ""
+  },
+  {
+    "key": "language_10051514",
+    "content": ""
+  },
+  {
+    "key": "language_10051515",
+    "content": ""
+  },
+  {
+    "key": "language_10051516",
+    "content": ""
+  },
+  {
+    "key": "language_10051517",
+    "content": "洞知受創減免降低40%"
+  },
+  {
+    "key": "language_10051518",
+    "content": ""
+  },
+  {
+    "key": "language_10051519",
+    "content": "受創減免降低40%"
+  },
+  {
+    "key": "language_10051520",
+    "content": ""
+  },
+  {
+    "key": "language_10051521",
+    "content": "洞知受創減免降低70%"
+  },
+  {
+    "key": "language_10051522",
+    "content": "受創減免降低70%"
+  },
+  {
+    "key": "language_10051523",
+    "content": "咒語附加的本源傷害提高200%（生效後減少1層）"
+  },
+  {
+    "key": "language_10051524",
+    "content": ""
+  },
+  {
+    "key": "language_10051525",
+    "content": "洞知受創減免降低100%"
+  },
+  {
+    "key": "language_10051526",
+    "content": "受創減免降低100%"
+  },
+  {
+    "key": "language_10051527",
+    "content": "標記buff"
+  },
+  {
+    "key": "language_10051528",
+    "content": "術法威力提升10%(不可驅散)"
+  },
+  {
+    "key": "language_10051529",
+    "content": "術法威力提升20%(不可驅散)"
+  },
+  {
+    "key": "language_10051530",
+    "content": "術法威力提升30%(不可驅散)"
+  },
+  {
+    "key": "language_10051531",
+    "content": "術法威力提升45%(不可驅散)"
+  },
+  {
+    "key": "language_10051532",
+    "content": "創傷加成提升10%(不可驅散)"
+  },
+  {
+    "key": "language_10051533",
+    "content": "創傷加成提升30%(不可驅散)"
+  },
+  {
+    "key": "language_10051534",
+    "content": "暴擊防禦降低30%(不可驅散)"
+  },
+  {
+    "key": "language_10051535",
+    "content": "回合結束時，驅使凜冬的忠犬釋放技能2進行攻擊"
+  },
+  {
+    "key": "language_10051536",
+    "content": "抗暴率+10%；己方分攤自身受到的傷害，分攤後扣除1層（可疊加，不可驅散）"
+  },
+  {
+    "key": "language_10051537",
+    "content": "創傷減免+20%，暴擊防禦+20%（可疊加，不可驅散）"
+  },
+  {
+    "key": "language_10051538",
+    "content": "額外行動創傷加成+40%"
+  },
+  {
+    "key": "language_10051539",
+    "content": "額外行動創傷加成+50%"
+  },
+  {
+    "key": "language_10051540",
+    "content": "勇士塵釀鷹"
+  },
+  {
+    "key": "language_10051541",
+    "content": "暴擊率+75%"
+  },
+  {
+    "key": "language_10051542",
+    "content": "受創減免降低30%；回合結束時，結算失去的【光暈】層數轉化為200%層數【燃燒】，且每轉化1層【光暈】，使目標精神防禦降低1.6%，持續1回合"
+  },
+  {
+    "key": "language_10051543",
+    "content": ""
+  },
+  {
+    "key": "language_10051544",
+    "content": "精神防禦▩1%s%"
+  },
+  {
+    "key": "language_10051545",
+    "content": ""
+  },
+  {
+    "key": "language_10051546",
+    "content": ""
+  },
+  {
+    "key": "language_10051547",
+    "content": ""
+  },
+  {
+    "key": "language_10051548",
+    "content": ""
+  },
+  {
+    "key": "language_10051549",
+    "content": ""
+  },
+  {
+    "key": "language_10051550",
+    "content": ""
+  },
+  {
+    "key": "language_10051551",
+    "content": ""
+  },
+  {
+    "key": "language_10051552",
+    "content": ""
+  },
+  {
+    "key": "language_10051553",
+    "content": ""
+  },
+  {
+    "key": "language_10051554",
+    "content": "獲得脈絡點後，在自身位置以外的隨機位置生成1個自身專屬脈絡（生效後減少1層）"
+  },
+  {
+    "key": "language_10051555",
+    "content": "共有6種效果：創傷加成+20%，暴擊率+20%，暴擊創傷+20%，術法威力+30%，儀式威力+30%，穿透率+10%（優先賦予未擁有的效果）"
+  },
+  {
+    "key": "language_10051556",
+    "content": ""
+  },
+  {
+    "key": "language_10051557",
+    "content": ""
+  },
+  {
+    "key": "language_10051558",
+    "content": ""
+  },
+  {
+    "key": "language_10051559",
+    "content": ""
+  },
+  {
+    "key": "language_10051560",
+    "content": ""
+  },
+  {
+    "key": "language_10051561",
+    "content": ""
+  },
+  {
+    "key": "language_10051562",
+    "content": ""
+  },
+  {
+    "key": "language_10051563",
+    "content": "每層創傷加成+15%和受創減免-5%，上限6層（不可驅散）"
+  },
+  {
+    "key": "language_10051564",
+    "content": "吸引敵人注意，會優先成為攻擊目標"
+  },
+  {
+    "key": "language_10051565",
+    "content": "暴擊創傷提升20%，每回合結束獲得1點激情"
+  },
+  {
+    "key": "language_10051566",
+    "content": "暴擊創傷提升30%，每回合結束獲得1點激情"
+  },
+  {
+    "key": "language_10051567",
+    "content": "10%最大生命的護盾"
+  },
+  {
+    "key": "language_10051568",
+    "content": "20%最大生命的護盾"
+  },
+  {
+    "key": "language_10051569",
+    "content": "攻擊*160%的護盾"
+  },
+  {
+    "key": "language_10051570",
+    "content": "攻擊*250%的護盾"
+  },
+  {
+    "key": "language_10051571",
+    "content": "僅用於本次大招有烏鴉分支"
+  },
+  {
+    "key": "language_10051572",
+    "content": "記錄本次犧牲1隻變異烏鴉"
+  },
+  {
+    "key": "language_10051573",
+    "content": "記錄本次犧牲2隻變異烏鴉"
+  },
+  {
+    "key": "language_10051574",
+    "content": "記錄本次犧牲3隻變異烏鴉"
+  },
+  {
+    "key": "language_10051575",
+    "content": "每層創傷傷害+8%和創傷減免+10%，上限5層（不可驅散）"
+  },
+  {
+    "key": "language_10051576",
+    "content": "存在耐受度時受到傷害減免+90%（不可驅散）"
+  },
+  {
+    "key": "language_10051577",
+    "content": "受到非決鬥對手的攻擊受創減免+60%，使用技能將使決鬥條偏移，決鬥每3回合結算一次，決鬥條傾向一方獲得勝利，勝者一方獲得【激昂】2層和回復30%最大生命，敗者一方獲得【虛弱】2層（不可驅散）"
+  },
+  {
+    "key": "language_10051578",
+    "content": "隱藏計數BUFF-玩家，每回合+1層"
+  },
+  {
+    "key": "language_10051579",
+    "content": "隱藏計數BUFF-怪物，每回合+1層"
+  },
+  {
+    "key": "language_10051580",
+    "content": "受到治療效果降低15%；每回合結束時受到使用者攻擊5%的本源創傷，效果可疊加，上限99層，結算後不扣層數"
+  },
+  {
+    "key": "language_10051581",
+    "content": "【龍之怒】層數疊加到4層時，直接釋放自身至終的儀式並清空【龍之怒】層數（不可驅散）"
+  },
+  {
+    "key": "language_10051582",
+    "content": "持續吟誦，【降靈儀式】初始進度值為0，上限為100%，當進度值到達100%時，在下一回合的103節點，移除自身，並釋放1次30030111"
+  },
+  {
+    "key": "language_10051583",
+    "content": "持續吟誦，【量表】在達到200的整數倍數時，在任意己方行動後（212節點），釋放一次指定技能ID"
+  },
+  {
+    "key": "language_10051584",
+    "content": "指定BUFF類（燃燒4150001）不會因清除指定BUFF類集合而被清除"
+  },
+  {
+    "key": "language_10051585",
+    "content": "受創減免-20%，受到攻擊時，使本次攻擊額外附加1層【燃燒】；【燃燒】層數上限額外提升15層；同時只能存在1個【蝰蛇之火】"
+  },
+  {
+    "key": "language_10051586",
+    "content": "受創減免-25%，受到攻擊時，使本次攻擊額外附加2層【燃燒】；【燃燒】層數上限額外提升20層；同時只能存在1個【蝰蛇之火】"
+  },
+  {
+    "key": "language_10051587",
+    "content": "暴擊創傷提升48%，創傷加成+▩1%s（重複獲得時疊加持續時間）"
+  },
+  {
+    "key": "language_10051588",
+    "content": "暴擊創傷提升60%，創傷加成+▩1%s（重複獲得時疊加持續時間）"
+  },
+  {
+    "key": "language_10051589",
+    "content": "初始進度值為0，且吟誦期間無法獲得激情；\n累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行<id:0>】狀態1回合，同時移除自身所有【控制】效果"
+  },
+  {
+    "key": "language_10051590",
+    "content": "自身免疫【控制】效果，己方【餘輝】上限額外提升250；【餘輝】刻度每到達200，任意己方行動後，德雷克釋放1次【心火不可囚<id:0>】；吟誦期間無法獲得【叛逆之心<id:0>】"
+  },
+  {
+    "key": "language_10051591",
+    "content": "初始進度值為0，且吟誦期間無法獲得激情；\n累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行<id:1>】狀態1回合，同時移除自身所有【控制】效果"
+  },
+  {
+    "key": "language_10051592",
+    "content": "自身免疫【控制】效果，己方【餘輝】上限額外提升450；【餘輝】刻度每到達150，任意己方行動後，德雷克釋放1次【心火不可囚<id:0>】；吟誦期間無法獲得【叛逆之心<id:1>】"
+  },
+  {
+    "key": "language_10051593",
+    "content": "初始進度值為0，且吟誦期間無法獲得激情；\n累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行<id:3>】狀態1回合，同時移除自身所有【控制】效果"
+  },
+  {
+    "key": "language_10051594",
+    "content": "自身免疫【控制】效果，己方【餘輝】上限額外提升450；【餘輝】刻度每到達150，任意己方行動後，德雷克釋放1次【心火不可囚<id:3>】；吟誦期間無法獲得【叛逆之心<id:3>】"
+  },
+  {
+    "key": "language_10051595",
+    "content": "初始進度值為0，且吟誦期間無法獲得激情；\n累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行<id:4>】狀態1回合，同時移除自身所有【控制】效果"
+  },
+  {
+    "key": "language_10051596",
+    "content": "自身免疫【控制】效果，己方【餘輝】上限額外提升450；【餘輝】刻度每到達150，任意己方行動後，德雷克釋放1次【心火不可囚<id:4>】；吟誦期間無法獲得【叛逆之心<id:4>】"
+  },
+  {
+    "key": "language_10051597",
+    "content": "初始進度值為0，且吟誦期間無法獲得激情；\n累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行<id:5>】狀態1回合，同時移除自身所有【控制】效果"
+  },
+  {
+    "key": "language_10051598",
+    "content": "自身免疫【控制】效果，己方【餘輝】上限額外提升750；【餘輝】刻度每到達150，任意己方行動後，德雷克釋放1次【心火不可囚<id:5>】；吟誦期間無法獲得【叛逆之心<id:5>】"
+  },
+  {
+    "key": "language_10051599",
+    "content": ""
+  },
+  {
+    "key": "language_10051600",
+    "content": ""
+  },
+  {
+    "key": "language_10051601",
+    "content": ""
+  },
+  {
+    "key": "language_10051602",
+    "content": ""
+  },
+  {
+    "key": "language_10051603",
+    "content": ""
+  },
+  {
+    "key": "language_10051604",
+    "content": "每回合結束時，自身獲得3層【預見<id:0>】"
+  },
+  {
+    "key": "language_10051605",
+    "content": "每回合結束時，自身獲得3層【預見<id:3>】"
+  },
+  {
+    "key": "language_10051606",
+    "content": "每回合結束時，自身獲得4層【預見<id:4>】"
+  },
+  {
+    "key": "language_10051607",
+    "content": "每回合結束時，自身獲得3層【預見<id:313410>】"
+  },
+  {
+    "key": "language_10051608",
+    "content": "每回合結束時，自身獲得3層【預見<id:313413>】"
+  },
+  {
+    "key": "language_10051609",
+    "content": "每回合結束時，自身獲得4層【預見<id:313414>】"
+  },
+  {
+    "key": "language_10051610",
+    "content": "每回合結束時，自身獲得3層【預見<id:313440>】"
+  },
+  {
+    "key": "language_10051611",
+    "content": "每回合結束時，自身獲得3層【預見<id:313443>】"
+  },
+  {
+    "key": "language_10051612",
+    "content": "每回合結束時，自身獲得4層【預見<id:313444>】"
+  },
+  {
+    "key": "language_10051613",
+    "content": ""
+  },
+  {
+    "key": "language_10051614",
+    "content": ""
+  },
+  {
+    "key": "language_10051615",
+    "content": ""
+  },
+  {
+    "key": "language_10051616",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:0>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:0>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:0>】\n【劫數難逃<id:313410>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051617",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:1>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:1>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:1>】\n【劫數難逃<id:313411>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051618",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:2>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:2>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:2>】\n【劫數難逃<id:313412>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051619",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:3>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:3>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:3>】\n【劫數難逃<id:313413>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051620",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:4>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:4>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:4>】\n【劫數難逃<id:313414>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051621",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:5>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:5>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:5>】\n【劫數難逃<id:313415>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051622",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:1>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:1>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:1>】\n【劫數難逃<id:313441>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051623",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:2>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:2>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:2>】\n【劫數難逃<id:313442>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051624",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:3>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:3>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:3>】\n【劫數難逃<id:313443>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051625",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:4>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:4>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:4>】\n【劫數難逃<id:313444>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051626",
+    "content": "【力場】效果，每1道流溢賦予己方全體攻擊時效果：\n【藍色流溢】：攻擊時，若為額外行動，賦予目標1層【光暈<id:5>】\n【紫色流溢】：主動攻擊時，賦予目標2層【光暈<id:5>】\n【綠色流溢】：攻擊時，若為2/3階咒語，賦予目標1/2層【光暈<id:5>】\n【劫數難逃<id:313445>】當前累計計數：▩1%s"
+  },
+  {
+    "key": "language_10051627",
+    "content": "不曾為世界整除"
+  },
+  {
+    "key": "language_10051628",
+    "content": "一刻命運粼粼"
+  },
+  {
+    "key": "language_10051629",
+    "content": "命懸一線，滋味盎然"
+  },
+  {
+    "key": "language_10051630",
+    "content": "熠熠取勝之路"
+  },
+  {
+    "key": "language_10051631",
+    "content": "天真的預言"
+  },
+  {
+    "key": "language_10051632",
+    "content": "狩勳女巫紅弩箭"
+  },
+  {
+    "key": "language_10051633",
+    "content": "格林杜爾"
+  },
+  {
+    "key": "language_10051634",
+    "content": "殘留影像"
+  },
+  {
+    "key": "language_10051635",
+    "content": "虹色冠冕"
+  },
+  {
+    "key": "language_10051636",
+    "content": "釋命運以弦音"
+  },
+  {
+    "key": "language_10051637",
+    "content": "當宇宙潮湧"
+  },
+  {
+    "key": "language_10051638",
+    "content": "牧於晚星"
+  },
+  {
+    "key": "language_10051639",
+    "content": "最強音"
+  },
+  {
+    "key": "language_10051640",
+    "content": "礁骨迴響"
+  },
+  {
+    "key": "language_10051641",
+    "content": "建築▩1%s可解鎖"
+  },
+  {
+    "key": "language_10051642",
+    "content": "地點▩1%s可探索"
+  },
+  {
+    "key": "language_10051643",
+    "content": "資源不足"
+  },
+  {
+    "key": "language_10051644",
+    "content": "同伴已達數量上限，與現有同伴分別後可繼續結識同伴"
+  },
+  {
+    "key": "language_10051645",
+    "content": "新階段任務已解鎖"
+  },
+  {
+    "key": "language_10051646",
+    "content": "建築等級達到▩1%s時解鎖槽位"
+  },
+  {
+    "key": "language_10051647",
+    "content": "同伴需要選擇刷新後的專長才可升級"
+  },
+  {
+    "key": "language_10051648",
+    "content": "建築或地點未解鎖"
+  },
+  {
+    "key": "language_10051649",
+    "content": "專長鎖定已經達到上限"
+  },
+  {
+    "key": "language_10051650",
+    "content": "請於1ST-07焦樹林 小徑① 咒語升階解鎖"
+  },
+  {
+    "key": "language_10051651",
+    "content": "請於1ST-08槲寄生 小徑② 繳械技藝解鎖"
+  },
+  {
+    "key": "language_10051652",
+    "content": "請於1ST-12餐前甜點 小徑① 儀式蘊蓄解鎖"
+  },
+  {
+    "key": "language_10051653",
+    "content": "派遣角色數量已達上限"
+  },
+  {
+    "key": "language_10051654",
+    "content": "請於1ST-14暴雨眼 小徑① 律動·其一解鎖"
+  },
+  {
+    "key": "language_10051655",
+    "content": "請於1ST-06玫瑰特派 小徑① 靈感克制解鎖"
+  },
+  {
+    "key": "language_10051656",
+    "content": "請選擇協助角色"
+  },
+  {
+    "key": "language_10051657",
+    "content": "請先啟動前置節點"
+  },
+  {
+    "key": "language_10051658",
+    "content": "所需貨幣不足"
+  },
+  {
+    "key": "language_10051659",
+    "content": "通關▩1%s後解鎖"
+  },
+  {
+    "key": "language_10051660",
+    "content": "星數達到▩1%s解鎖"
+  },
+  {
+    "key": "language_10051661",
+    "content": "隊伍位置未解鎖"
+  },
+  {
+    "key": "language_10051662",
+    "content": "關卡將在▩1%s後解鎖"
+  },
+  {
+    "key": "language_10051663",
+    "content": "角色暫時無法行動"
+  },
+  {
+    "key": "language_10051664",
+    "content": "無法重置"
+  },
+  {
+    "key": "language_10051665",
+    "content": "夜間狂潮模式未解鎖"
+  },
+  {
+    "key": "language_10051666",
+    "content": "隊伍已調整"
+  },
+  {
+    "key": "language_10051667",
+    "content": ""
+  },
+  {
+    "key": "language_10051668",
+    "content": "僅可選擇一隊進行助戰"
+  },
+  {
+    "key": "language_10051669",
+    "content": "協助角色已失效，需要重置編隊才可挑戰"
+  },
+  {
+    "key": "language_10051670",
+    "content": "該角色已鎖定，請重新選擇"
+  },
+  {
+    "key": "language_10051671",
+    "content": "▩1%s助戰角色已達上限"
+  },
+  {
+    "key": "language_10051672",
+    "content": "▩1%s助戰角色僅能在▩2%s上陣"
+  },
+  {
+    "key": "language_10051673",
+    "content": "協助角色已失效，無法使用該存檔進行挑戰"
+  },
+  {
+    "key": "language_10051674",
+    "content": "▩1%s獲得了▩2%s新勳章"
+  },
+  {
+    "key": "language_10051675",
+    "content": "暫無可折射次數"
+  },
+  {
+    "key": "language_10051676",
+    "content": "尚未解鎖多格光影幕布Ⅱ"
+  },
+  {
+    "key": "language_10051677",
+    "content": "【洞知點】不足！"
+  },
+  {
+    "key": "language_10051678",
+    "content": "使用咒語後，不可再使用【洞知眼】，請使用回退操作！"
+  },
+  {
+    "key": "language_10051679",
+    "content": "當前無法使用【洞知眼】！"
+  },
+  {
+    "key": "language_10051680",
+    "content": "隊伍已替換，無法重複替換"
+  },
+  {
+    "key": "language_10051681",
+    "content": "尚未解鎖，無法佩戴"
+  },
+  {
+    "key": "language_10051682",
+    "content": "靈性顯影液數量不足，無法購買"
+  },
+  {
+    "key": "language_10051683",
+    "content": "需要點亮所有水晶才可解鎖"
+  },
+  {
+    "key": "language_10051684",
+    "content": "請先閱讀角色調換規則說明"
+  },
+  {
+    "key": "language_10051685",
+    "content": ""
+  },
+  {
+    "key": "language_10051686",
+    "content": "初遇的見證"
+  },
+  {
+    "key": "language_10051687",
+    "content": "塵寰消長"
+  },
+  {
+    "key": "language_10051688",
+    "content": "瑞雪熱銷"
+  },
+  {
+    "key": "language_10051689",
+    "content": "金線的饋奉Ⅳ"
+  },
+  {
+    "key": "language_10051690",
+    "content": "106#典雅之名#For Grace and Glory"
+  },
+  {
+    "key": "language_10051691",
+    "content": "“閃爍之夜”萬花筒"
+  },
+  {
+    "key": "language_10051692",
+    "content": "往日餘暉"
+  },
+  {
+    "key": "language_10051693",
+    "content": "榮耀的跡印"
+  },
+  {
+    "key": "language_10051694",
+    "content": "勇氣禮讚"
+  },
+  {
+    "key": "language_10051695",
+    "content": "浮翠流丹"
+  },
+  {
+    "key": "language_10051696",
+    "content": "泥也拜拜"
+  },
+  {
+    "key": "language_10051697",
+    "content": "晴夜與幻晝"
+  },
+  {
+    "key": "language_10051698",
+    "content": "鷹與岩之章"
+  },
+  {
+    "key": "language_10051699",
+    "content": "天空所凝"
+  },
+  {
+    "key": "language_10051700",
+    "content": "故事的兩端Ⅰ"
+  },
+  {
+    "key": "language_10051701",
+    "content": "故事的兩端Ⅱ"
+  },
+  {
+    "key": "language_10051702",
+    "content": "狩勳女巫紅弩箭的紀念旌旗"
+  },
+  {
+    "key": "language_10051703",
+    "content": "德雷克的紀念旌旗"
+  },
+  {
+    "key": "language_10051704",
+    "content": "格林杜爾的紀念旌旗"
+  },
+  {
+    "key": "language_10051705",
+    "content": "TEMP閉店通知"
+  },
+  {
+    "key": "language_10051706",
+    "content": "筆跡華麗的紳士"
+  },
+  {
+    "key": "language_10051707",
+    "content": "不知來處的邀請函"
+  },
+  {
+    "key": "language_10051708",
+    "content": "筆跡工整的編輯"
+  },
+  {
+    "key": "language_10051709",
+    "content": "送錯地址的退稿信"
+  },
+  {
+    "key": "language_10051710",
+    "content": "筆跡流暢的記者"
+  },
+  {
+    "key": "language_10051711",
+    "content": "寄給某人的採訪邀約"
+  },
+  {
+    "key": "language_10051712",
+    "content": "“不渝者的領航”結束通知"
+  },
+  {
+    "key": "language_10051713",
+    "content": "“存在之火”結束通知"
+  },
+  {
+    "key": "language_10051714",
+    "content": "箱裝友誼·益友的啟發過期通知"
+  },
+  {
+    "key": "language_10051715",
+    "content": "奇聞邀請函過期通知"
+  },
+  {
+    "key": "language_10051716",
+    "content": "旅途留影過期通知"
+  },
+  {
+    "key": "language_10051717",
+    "content": "成衣訂購惠選·不夜烏托邦過期通知"
+  },
+  {
+    "key": "language_10051718",
+    "content": "異常問題補償郵件"
+  },
+  {
+    "key": "language_10051719",
+    "content": "角色調換完成通知"
+  },
+  {
+    "key": "language_10051720",
+    "content": "調換申請過期通知"
+  },
+  {
+    "key": "language_10051721",
+    "content": "不渝者的領航"
+  },
+  {
+    "key": "language_10051722",
+    "content": "存在之火"
+  },
+  {
+    "key": "language_10051723",
+    "content": ""
+  },
+  {
+    "key": "language_10051724",
+    "content": "在“主活動”中完成故事難度戰鬥關最後一關"
+  },
+  {
+    "key": "language_10051725",
+    "content": "在“主活動”中完成厄險難度戰鬥關最後一關"
+  },
+  {
+    "key": "language_10051726",
+    "content": ""
+  },
+  {
+    "key": "language_10051727",
+    "content": ""
+  },
+  {
+    "key": "language_10051728",
+    "content": "當下之喜"
+  },
+  {
+    "key": "language_10051729",
+    "content": "優酪乳、砂糖，秘訣是一點小青檸。\n滋味躍上舌尖，比預想中更富驚喜。\n未來、過去，秘訣是一點缺憾。\n酸澀與甜蜜，皆為愛的配方。"
+  },
+  {
+    "key": "language_10051730",
+    "content": "立於風暴脊"
+  },
+  {
+    "key": "language_10051731",
+    "content": "發動機中盛滿伏特加，\n狂飲，轟鳴，衝鋒，\n每撕裂一次氣流，\n便發表一聲恣意的宣言。\n跨上不可跨越的雷暴，\n大笑著與颶風碰拳。\n勝利？噢，它正伏在我足下。"
+  },
+  {
+    "key": "language_10051732",
+    "content": "宿命之向背"
+  },
+  {
+    "key": "language_10051733",
+    "content": "宿命說：你當順從我。\n僅對其付之一哂，\n火焰怎能聽從荊棘的訓誡？\n我是，銀盃傾瀉不可撲滅的燃燒，\n芒刺也折作薪柴，\n任一萬道傷口，不能使我頭顱低垂。"
+  },
+  {
+    "key": "language_10051734",
+    "content": "靈知當齊一"
+  },
+  {
+    "key": "language_10051735",
+    "content": "洞火，星光，浪花捲攜真理。\n沙灘寫上公式，再被撫平。\n一個關於日光的猜想，\n在夜裡證而復證。\n微小的沙粒，請前行吧，\n你的足尖記得黎明。"
+  },
+  {
+    "key": "language_10051736",
+    "content": "<color=#272525>Ⅰ.【洞知咒語】不受角色的術法威力/儀式威力影響，而是受到角色的洞知創傷加成與敵方的洞知受創減免影響\n\nⅡ.【弱點洞穿】階段中，己方釋放洞知咒語不受【控制】影響，敵我雙方均無法額外行動，增益/減益效果正常生效，敵我雙方生命值歸0時進入暫時的特殊瀕死狀態，退場和退場相關效果將在退出【弱點洞穿】階段後統一結算\n\nⅢ.達成任意以下條件後，將自動退出【弱點洞穿】階段：</color>\n<color=#4D4D4D>①當前【洞知點】數量無法滿足任意角色施放【洞知咒語】\n②所有敵方進入瀕死狀態\n▪  若通過條件②退出【弱點洞穿】階段，還將清空本次剩餘的【洞知點】</color>"
+  },
+  {
+    "key": "language_10051737",
+    "content": "應門者任務"
+  },
+  {
+    "key": "language_10051738",
+    "content": "紅弩箭角色活動"
+  },
+  {
+    "key": "language_10051739",
+    "content": "德雷克角色活動"
+  },
+  {
+    "key": "language_10051740",
+    "content": "洞知遞生"
+  },
+  {
+    "key": "language_10051741",
+    "content": "儀式回饋"
+  },
+  {
+    "key": "language_10051742",
+    "content": "餘輝威力"
+  },
+  {
+    "key": "language_10051743",
+    "content": "破勢增幅"
+  },
+  {
+    "key": "language_10051744",
+    "content": "破綻顯露"
+  },
+  {
+    "key": "language_10051745",
+    "content": "所有角色攻擊提升5"
+  },
+  {
+    "key": "language_10051746",
+    "content": "所有角色防禦提升10"
+  },
+  {
+    "key": "language_10051747",
+    "content": "所有角色生命提升100"
+  },
+  {
+    "key": "language_10051748",
+    "content": "所有角色攻擊提升10"
+  },
+  {
+    "key": "language_10051749",
+    "content": "所有角色恢復力提升20"
+  },
+  {
+    "key": "language_10051750",
+    "content": "編隊中至少有1個獸靈感角色時生效，一次性連接消除至少7個獸系百貨時，本回合內傷害倍率提升"
+  },
+  {
+    "key": "language_10051751",
+    "content": "編隊中至少有2個獸靈感角色時生效，【轟趴百貨】爆炸範圍擴大4格"
+  },
+  {
+    "key": "language_10051752",
+    "content": "編隊中至少有3個獸靈感角色時生效，一次性連接消除至少5個靈感百貨時，生成一個【轟趴百貨】"
+  },
+  {
+    "key": "language_10051753",
+    "content": "編隊中至少有4個獸靈感角色時生效，獸系百貨的基礎出現機率提升至40%（同類效果不疊加）"
+  },
+  {
+    "key": "language_10051754",
+    "content": "血拼狂熱（Shopping Spree）時間+2秒"
+  },
+  {
+    "key": "language_10051755",
+    "content": "編隊中至少有1個星靈感角色時生效，初始消除時間+1秒"
+  },
+  {
+    "key": "language_10051756",
+    "content": "編隊中至少有2個星靈感角色時生效，初始消除時間+2秒"
+  },
+  {
+    "key": "language_10051757",
+    "content": "編隊中至少有3個星靈感角色時生效，一次性連接消除至少9個星系百貨時，本回合消除時間+1秒"
+  },
+  {
+    "key": "language_10051758",
+    "content": "編隊中至少有4個星靈感角色時生效，星系百貨的基礎出現機率提升至40%（同類效果不疊加）"
+  },
+  {
+    "key": "language_10051759",
+    "content": "編隊中至少有1個木靈感角色時生效，每回合結束時，恢復少量生命"
+  },
+  {
+    "key": "language_10051760",
+    "content": "編隊中至少有2個木靈感角色時生效，戰鬥開始時將隨機5個靈感百貨轉換為木系百貨"
+  },
+  {
+    "key": "language_10051761",
+    "content": "編隊中至少有3個木靈感角色時生效，一次性連接消除至少5個靈感百貨時，生成一個【貼心百貨】"
+  },
+  {
+    "key": "language_10051762",
+    "content": "編隊中至少有4個木靈感角色時生效，木系百貨的基礎出現機率提升至40%（同類效果不疊加）"
+  },
+  {
+    "key": "language_10051763",
+    "content": ""
+  },
+  {
+    "key": "language_10051764",
+    "content": ""
+  },
+  {
+    "key": "language_10051765",
+    "content": "消耗200點細胞活性"
+  },
+  {
+    "key": "language_10051766",
+    "content": "在“《應門者》”中完成“末頁與扉頁”【故事】難度"
+  },
+  {
+    "key": "language_10051767",
+    "content": "在“魔精星期五”中，通關L1-Ø。"
+  },
+  {
+    "key": "language_10051768",
+    "content": "在“鬃毛郵報”中，“子彈的冬年”的委託最佳委託評估達到A級"
+  },
+  {
+    "key": "language_10051769",
+    "content": "在“鬃毛郵報”中，“太陽的寵臣”的委託最佳委託評估達到A級"
+  },
+  {
+    "key": "language_10051770",
+    "content": "在貝麗爾軼事“天真的預言”中閱讀所有章節"
+  },
+  {
+    "key": "language_10051771",
+    "content": "一份可使用優惠的衣著訂單。可在購買衣著時抵扣880粹雨滴。此道具將於<color=#AC5320>2027年1月28日04:59:59（UTC+8）過期。</color>若道具過期時已擁有當前版本【衣著風尚】中上架的所有衣著（包含返場的衣著），且未使用【成衣訂購憑證】，此道具將在過期後自動分解為880粹雨滴。"
+  },
+  {
+    "key": "language_10051772",
+    "content": "銘記花束"
+  },
+  {
+    "key": "language_10051773",
+    "content": "國王銀禧宴會閉店通知"
+  },
+  {
+    "key": "language_10051774",
+    "content": "國王銀禧宴會閉店通知"
+  },
+  {
+    "key": "language_10051775",
+    "content": ""
+  },
+  {
+    "key": "language_90016126",
+    "content": "勝利"
+  },
+  {
+    "key": "language_90016127",
+    "content": "光輝"
+  },
+  {
+    "key": "language_90016128",
+    "content": "仁慈"
+  },
+  {
+    "key": "language_90016129",
+    "content": "美德"
+  },
+  {
+    "key": "language_90016130",
+    "content": "暴風眼"
+  },
+  {
+    "key": "language_90016131",
+    "content": "奇遇"
+  },
+  {
+    "key": "language_90016132",
+    "content": "詰問"
+  },
+  {
+    "key": "language_90016133",
+    "content": "抽獎"
+  },
+  {
+    "key": "language_90016134",
+    "content": "階段▩1%s"
+  },
+  {
+    "key": "language_90016135",
+    "content": "角色"
+  },
+  {
+    "key": "language_90016136",
+    "content": "<color=#FFFFFF><size=62>音樂會</size></color>衣著贈送"
+  },
+  {
+    "key": "language_90016137",
+    "content": "暴風眼"
+  },
+  {
+    "key": "language_90016138",
+    "content": "呼……呼……"
+  },
+  {
+    "key": "language_90016139",
+    "content": "原來如此……"
+  },
+  {
     "key": "language_90016111",
     "content": "“是嗎？”"
   },

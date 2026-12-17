@@ -141,5 +141,18 @@
     "lurkNumber": 0,
     "sort": 2,
     "offline": 0
+  },
+  {
+    "type": 115,
+    "id": 109400001,
+    "typeName": "language_10135670",
+    "minType": 9,
+    "galleryBg": "v4a0_bossrush_handbook_boss1",
+    "point": "2500000|5000000|7500000|10000000",
+    "pointExp": "200|200|50|50",
+    "recommendStrategy": "",
+    "lurkNumber": 0,
+    "sort": 1,
+    "offline": 0
   }
 ]

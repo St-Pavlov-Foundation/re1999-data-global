@@ -1,0 +1,79 @@
+[
+  {
+    "elementId": 1,
+    "type": 1,
+    "param": "1",
+    "name": "language_10017234",
+    "icon": "icon_career1"
+  },
+  {
+    "elementId": 2,
+    "type": 1,
+    "param": "2",
+    "name": "language_10017233",
+    "icon": "icon_career2"
+  },
+  {
+    "elementId": 3,
+    "type": 1,
+    "param": "3",
+    "name": "language_10017232",
+    "icon": "icon_career3"
+  },
+  {
+    "elementId": 4,
+    "type": 1,
+    "param": "4",
+    "name": "language_10017231",
+    "icon": "icon_career4"
+  },
+  {
+    "elementId": 5,
+    "type": 1,
+    "param": "5",
+    "name": "language_10017235",
+    "icon": "icon_career5"
+  },
+  {
+    "elementId": 6,
+    "type": 1,
+    "param": "6",
+    "name": "language_10017236",
+    "icon": "icon_career6"
+  },
+  {
+    "elementId": 7,
+    "type": 2,
+    "param": "0",
+    "name": "language_10137258",
+    "icon": "icon_changpian"
+  },
+  {
+    "elementId": 8,
+    "type": 3,
+    "param": "0",
+    "name": "language_10137260",
+    "icon": "icon_chuangketie"
+  },
+  {
+    "elementId": 9,
+    "type": 4,
+    "param": "1",
+    "name": "language_10138653",
+    "icon": "icon_liwuhe_1"
+  },
+  {
+    "elementId": 10,
+    "type": 4,
+    "param": "2",
+    "name": "language_10138654",
+    "icon": "icon_liwuhe_2"
+  },
+  {
+    "elementId": 11,
+    "type": 4,
+    "param": "3",
+    "name": "language_10138655",
+    "icon": "icon_liwuhe_3"
+  }
+]

@@ -74,7 +74,7 @@ function VersionActivity3_2DungeonMapNormalInteractView:addEvents()
 	self.enterDialogueBtn:AddClickListener(self._onClickEnterDialogueBtn, self)
 	self._btnnext:AddClickListener(self._btnnextOnClick, self)
 	self._btnfinishtalk:AddClickListener(self._btnfinishtalkOnClick, self)
-	self:addEventCb(VersionActivityFixedHelper.getVersionActivityDungeonController().instance, VersionActivityFixedDungeonEvent.OnClickElement, self.showInteractUI, self)
+	self:addEventCb(VersionActivityFixedDungeonController.instance, VersionActivityFixedDungeonEvent.OnClickElement, self.showInteractUI, self)
 	self:addEventCb(ViewMgr.instance, ViewEvent.OnCloseViewFinish, self.onCloseViewFinishCall, self)
 	self:addEventCb(DialogueController.instance, DialogueEvent.OnDialogueInfoChange, self.onDialogueInfoChange, self)
 	self:addEventCb(JumpController.instance, JumpEvent.BeforeJump, self.beforeJump, self)
@@ -87,7 +87,7 @@ function VersionActivity3_2DungeonMapNormalInteractView:removeEvents()
 	self.enterDialogueBtn:RemoveClickListener()
 	self._btnnext:RemoveClickListener()
 	self._btnfinishtalk:RemoveClickListener()
-	self:removeEventCb(VersionActivityFixedHelper.getVersionActivityDungeonController().instance, VersionActivityFixedDungeonEvent.OnClickElement, self.showInteractUI, self)
+	self:removeEventCb(VersionActivityFixedDungeonController.instance, VersionActivityFixedDungeonEvent.OnClickElement, self.showInteractUI, self)
 	self:removeEventCb(ViewMgr.instance, ViewEvent.OnCloseViewFinish, self.onCloseViewFinishCall, self)
 	self:removeEventCb(DialogueController.instance, DialogueEvent.OnDialogueInfoChange, self.onDialogueInfoChange, self)
 	self:removeEventCb(JumpController.instance, JumpEvent.BeforeJump, self.beforeJump, self)
@@ -176,10 +176,6 @@ function VersionActivity3_2DungeonMapNormalInteractView:hide()
 	gohelper.setActive(self._gointeractroot, false)
 	TaskDispatcher.cancelTask(self.everySecondCall, self)
 	VersionActivityFixedDungeonController.instance:dispatchEvent(VersionActivityFixedDungeonEvent.OnHideInteractUI)
-
-	if self._isRecheck and not self.isFinish then
-		DungeonController.instance:onAgainOpenRecheckView(self._config.id)
-	end
 end
 
 function VersionActivity3_2DungeonMapNormalInteractView:refreshUI()

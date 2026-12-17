@@ -96,5 +96,12 @@
     "icon": "singlebg_lang/txt_v3a7_sodache_singlebg/v3a7_sodache_banner.png",
     "sortId": 1,
     "show": 1
+  },
+  {
+    "id": 400,
+    "name": "language_10138270",
+    "icon": "modules\\matchgame\\singlebg_lang\\matchgame\\v4a0_matchgame_banner.png",
+    "sortId": 1,
+    "show": 1
   }
 ]

@@ -57,14 +57,14 @@
   },
   {
     "id": 30,
-    "name": "language_10033886",
-    "icon": "30",
+    "name": "language_10135387",
+    "icon": "32",
     "rare": 3,
     "highQuality": 0,
     "expireType": 1,
     "expireTime": "2",
-    "useDesc": "language_10033887",
-    "desc": "language_10033888",
+    "useDesc": "language_10135388",
+    "desc": "language_10135389",
     "effect": 5,
     "sources": "",
     "itemSortIdx": 99

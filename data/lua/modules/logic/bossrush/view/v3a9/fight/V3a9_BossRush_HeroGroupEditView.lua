@@ -757,6 +757,9 @@ function V3a9_BossRush_HeroGroupEditView:_editableInitView()
 	self._skillContainer = MonoHelper.addNoUpdateLuaComOnceToGo(self._goskill, CharacterSkillContainer)
 
 	self._skillContainer:setBalanceHelper(HeroGroupBalanceHelper)
+
+	self._skillContainer.viewContainer = self.viewContainer
+
 	gohelper.setActive(self._gononecharacter, false)
 	gohelper.setActive(self._gocharacterinfo, false)
 

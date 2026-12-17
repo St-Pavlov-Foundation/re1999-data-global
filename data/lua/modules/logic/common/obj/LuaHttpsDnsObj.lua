@@ -317,9 +317,9 @@ function LuaHttpsDnsObj:_dump(refStrBuf, depth)
 	local tab = string_rep("\t", depth)
 
 	if isDebugBuild then
-		ti(refStrBuf, tab .. sf("self._reqUrl=%s", tostring(self:_reqUrl())))
+		ti(refStrBuf, tab .. sf("reqUrl=%s", tostring(self:_reqUrl())))
 	else
-		ti(refStrBuf, tab .. sf("self._reqUrlForDebug=%s", tostring(self:_reqUrlForDebug())))
+		ti(refStrBuf, tab .. sf("reqUrlForDebug=%s", tostring(self:_reqUrlForDebug())))
 	end
 
 	ti(refStrBuf, tab .. sf("self._isValid=%s", tostring(self._isValid)))

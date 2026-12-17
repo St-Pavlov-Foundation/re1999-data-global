@@ -19,6 +19,13 @@ function GameLangFont:refreshFontAsset(tmpText)
 	end
 end
 
+GameLangFont.FontID_UnDefined = 0
+GameLangFont.FontID_hwzs_dynamic = 1
+GameLangFont.FontID_hkxzyt_dynamic = 2
+GameLangFont.FontID_syst_cn_b = 3
+GameLangFont.FontID_syst_cn_h = 4
+GameLangFont.FontID_syst_overseas_kr_cardtitle = 10001
+
 local NotLoad = 1
 local Loading = 2
 local Loaded = 3
@@ -115,7 +122,7 @@ function GameLangFont:_loadFontAsset()
 
 		table.insert(fontUrlList, url)
 
-		self._id2TmpFontUrlDict[3] = url
+		self._id2TmpFontUrlDict[GameLangFont.FontID_syst_cn_b] = url
 	end
 
 	fontname = "syst_cn_h"
@@ -125,7 +132,17 @@ function GameLangFont:_loadFontAsset()
 
 		table.insert(fontUrlList, url)
 
-		self._id2TmpFontUrlDict[4] = url
+		self._id2TmpFontUrlDict[GameLangFont.FontID_syst_cn_h] = url
+	end
+
+	fontname = "syst_overseas_kr_cardtitle"
+
+	if not string.nilorempty(config[fontname]) then
+		local url = string.format("font/meshpro/%s.asset", config[fontname])
+
+		table.insert(fontUrlList, url)
+
+		self._id2TmpFontUrlDict[GameLangFont.FontID_syst_overseas_kr_cardtitle] = url
 	end
 
 	if self._loader then

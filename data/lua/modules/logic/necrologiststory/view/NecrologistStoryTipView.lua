@@ -36,7 +36,10 @@ function NecrologistStoryTipView:removeEvents()
 end
 
 function NecrologistStoryTipView:_editableInitView()
-	TMPMarkTopHelper.init(self.txtDesc.gameObject)
+	self._tmpMarkTopText = TMPMarkTopHelper.create_TMPMarkTopText(self.txtDesc.gameObject)
+
+	self._tmpMarkTopText:setTopOffset(0, -6)
+	self._tmpMarkTopText:setLineSpacing(25)
 end
 
 function NecrologistStoryTipView:onClickModalMask()
@@ -63,7 +66,7 @@ function NecrologistStoryTipView:setTagTip(tagId)
 
 	self.txtTitle.text = tagCo.name
 
-	TMPMarkTopHelper.SetTextWithMarksTop(self.txtDesc, tagCo.desc)
+	self._tmpMarkTopText:onUpdateMO(tagCo.desc)
 
 	local viewHeight = recthelper.getHeight(self.viewGO.transform)
 	local txtHeight = self.txtDesc.preferredHeight
@@ -80,7 +83,7 @@ function NecrologistStoryTipView:onClose()
 end
 
 function NecrologistStoryTipView:onDestroyView()
-	return
+	GameUtil.onDestroyViewMember(self, "_tmpMarkTopText")
 end
 
 return NecrologistStoryTipView

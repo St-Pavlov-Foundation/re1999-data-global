@@ -24,16 +24,6 @@ function SwitchMainActExtraDisplay:_refreshCommonActBtn(id)
 	gohelper.setActive(self._gorolestoryred, not hasNew)
 end
 
-function SwitchMainActExtraDisplay:_roleStoryLoadImage(path, callback, callbackTarget)
-	if string.nilorempty(path) then
-		logError("MainActExtraDisplay:_roleStoryLoadImage path nil")
-
-		return
-	end
-
-	self._simagerolestory:LoadImage(path, callback, callbackTarget)
-end
-
 function SwitchMainActExtraDisplay:onInitView()
 	self._goright = gohelper.findChild(self.viewGO, "right")
 	self._btnrolestory = gohelper.findChildButton(self.viewGO, "right/#btn_rolestory")
@@ -110,8 +100,14 @@ function SwitchMainActExtraDisplay:_initActs()
 end
 
 function SwitchMainActExtraDisplay:_initDefaultHandler()
-	for _, id in pairs(ActivityEnum.MainViewActivityState) do
-		if id >= ActivityEnum.MainViewActivityState.PartyGame then
+	local tActivityConfig = ActivityConfig.instance
+	local displayCfgList = tActivityConfig:getMainActExtraDisplayList()
+
+	for _, cfg in pairs(displayCfgList) do
+		local id = cfg.id
+		local actCfg = tActivityConfig:getActivityByExtraDisplayId(id)
+
+		if actCfg and id >= ActivityEnum.MainViewActivityState.PartyGame then
 			if not self._actHandler[id] then
 				self._actHandler[id] = self._getCommonActStatus
 			end
@@ -127,6 +123,8 @@ function SwitchMainActExtraDisplay:_initDefaultHandler()
 			if not self._actRefreshBtnHandler[id] then
 				self._actRefreshBtnHandler[id] = self._refreshCommonActBtn
 			end
+		elseif not actCfg then
+			logError(string.format("【H活动表 export_主界面活动外显】id:%s ,在【H活动表 export_活动】索引不到extraDisplayId为%s的活动", id, id))
 		end
 	end
 end
@@ -249,14 +247,14 @@ function SwitchMainActExtraDisplay:_getAct178StartTime()
 end
 
 function SwitchMainActExtraDisplay:_getAct182Status()
-	local actId = self._act182ActId
+	local actId = self:_getBindActivityId(ActivityEnum.MainViewActivityState.Act182)
 	local status = actId and ActivityHelper.getActivityStatus(actId)
 
 	return status == ActivityEnum.ActivityStatus.Normal
 end
 
 function SwitchMainActExtraDisplay:_getAct182StartTime()
-	local actId = self._act182ActId
+	local actId = self:_getBindActivityId(ActivityEnum.MainViewActivityState.Act182)
 	local actMo = ActivityModel.instance:getActMO(actId)
 
 	return actMo and actMo:getRealStartTimeStamp() * 1000
@@ -394,7 +392,8 @@ end
 function SwitchMainActExtraDisplay:refreshAct182Btn()
 	gohelper.setActive(self._btnrolestory, true)
 
-	local activityConfig = ActivityConfig.instance:getActivityCo(self._act182ActId)
+	local actId = self:_getBindActivityId(ActivityEnum.MainViewActivityState.Act182)
+	local activityConfig = ActivityConfig.instance:getActivityCo(actId)
 
 	self:_roleStoryLoadImage(activityConfig.extraDisplayIcon, self.onLoadImage, self)
 

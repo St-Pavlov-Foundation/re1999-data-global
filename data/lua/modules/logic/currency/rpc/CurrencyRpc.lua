@@ -35,6 +35,22 @@ function CurrencyRpc:onReceiveCurrencyChangePush(resultCode, msg)
 	end
 
 	CurrencyModel.instance:changeCurrencyList(msg.changeCurrency)
+
+	if msg.changeCurrency then
+		local bNeedSendGetPayDiamondInfoRequest = false
+
+		for i, v in ipairs(msg.changeCurrency) do
+			if v.currencyId == CurrencyEnum.CurrencyType.Diamond then
+				bNeedSendGetPayDiamondInfoRequest = true
+
+				break
+			end
+		end
+
+		if bNeedSendGetPayDiamondInfoRequest then
+			ChargeRpc.instance:sendGetPayDiamondInfoRequest()
+		end
+	end
 end
 
 function CurrencyRpc:sendGetBuyPowerInfoRequest(callback, callbackObj)

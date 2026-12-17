@@ -9,7 +9,8 @@
     "round2Score": "0|0|0|5|10|15|25|35|50|65|80|100|120",
     "reward": 0,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -21,7 +22,8 @@
     "round2Score": "-10|-10|-10|0|5|10|15|25|35|50|65|80|100",
     "reward": 25901111,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -33,7 +35,8 @@
     "round2Score": "-20|-20|-20|-10|0|5|10|15|25|35|50|70|90",
     "reward": 25901112,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -45,7 +48,8 @@
     "round2Score": "-30|-30|-30|-20|-10|0|5|10|20|30|45|65|85",
     "reward": 25901113,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -57,7 +61,8 @@
     "round2Score": "-40|-40|-40|-35|-30|-20|-10|0|10|20|40|60|80",
     "reward": 25901114,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -69,7 +74,8 @@
     "round2Score": "-45|-45|-45|-40|-35|-30|-20|-10|0|10|30|50|70",
     "reward": 25901115,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -81,7 +87,8 @@
     "round2Score": "-50|-50|-50|-45|-40|-35|-25|-15|-5|5|20|40|60",
     "reward": 25901116,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12504,
@@ -93,7 +100,8 @@
     "round2Score": "-55|-55|-55|-50|-45|-40|-30|-20|-10|0|10|25|40",
     "reward": 25901117,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -105,7 +113,8 @@
     "round2Score": "0|0|0|5|10|15|25|35|50|65|80|100|120",
     "reward": 0,
     "isShow": false,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -117,7 +126,8 @@
     "round2Score": "0|0|0|5|10|15|25|35|50|65|80|100|120",
     "reward": 0,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -129,7 +139,8 @@
     "round2Score": "-10|-10|-10|0|5|10|15|25|35|50|65|80|100",
     "reward": 28901035,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -141,7 +152,8 @@
     "round2Score": "-20|-20|-20|-10|0|5|10|15|25|35|50|70|90",
     "reward": 28901036,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -153,7 +165,8 @@
     "round2Score": "-30|-30|-30|-20|-10|0|5|10|20|30|45|65|85",
     "reward": 28901037,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -165,7 +178,8 @@
     "round2Score": "-40|-40|-40|-35|-30|-20|-10|0|10|20|40|60|80",
     "reward": 28901038,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -177,7 +191,8 @@
     "round2Score": "-45|-45|-45|-40|-35|-30|-20|-10|0|10|30|50|70",
     "reward": 28901039,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -189,7 +204,8 @@
     "round2Score": "-50|-50|-50|-45|-40|-35|-25|-15|-5|5|20|40|60",
     "reward": 28901040,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 12807,
@@ -201,7 +217,8 @@
     "round2Score": "-55|-55|-55|-50|-45|-40|-30|-20|-10|0|10|25|40",
     "reward": 28901041,
     "isShow": true,
-    "maxRound": 0
+    "maxRound": 0,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -213,7 +230,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
     "reward": 0,
     "isShow": false,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -225,7 +243,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
     "reward": 0,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -237,7 +256,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|60|70|80|100",
     "reward": 32901031,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -249,7 +269,8 @@
     "round2Score": "0|0|0|5|10|15|20|30|40|50|60|70|90",
     "reward": 32901032,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -261,7 +282,8 @@
     "round2Score": "0|0|0|0|5|10|15|20|30|40|50|65|85",
     "reward": 32901033,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -273,7 +295,8 @@
     "round2Score": "0|0|0|0|0|5|10|15|20|30|40|60|80",
     "reward": 32901034,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -285,7 +308,8 @@
     "round2Score": "0|0|0|0|0|0|5|10|15|20|30|50|70",
     "reward": 32901035,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -297,7 +321,8 @@
     "round2Score": "0|0|0|0|0|0|0|5|10|20|30|40|60",
     "reward": 32901036,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13211,
@@ -309,7 +334,8 @@
     "round2Score": "-55|-55|-55|-50|-45|-40|-30|-20|-10|0|10|20|35",
     "reward": 32901037,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -321,7 +347,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
     "reward": 0,
     "isShow": false,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -333,7 +360,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
     "reward": 0,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -345,7 +373,8 @@
     "round2Score": "0|0|0|5|10|20|30|40|50|60|70|80|100",
     "reward": 35901031,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -357,7 +386,8 @@
     "round2Score": "0|0|0|5|10|15|20|30|40|50|60|70|90",
     "reward": 35901032,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -369,7 +399,8 @@
     "round2Score": "0|0|0|0|5|10|15|20|30|40|50|65|85",
     "reward": 35901033,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -381,7 +412,8 @@
     "round2Score": "0|0|0|0|0|5|10|15|20|30|40|60|80",
     "reward": 35901034,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -393,7 +425,8 @@
     "round2Score": "0|0|0|0|0|0|5|10|15|20|30|50|70",
     "reward": 35901035,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -405,7 +438,8 @@
     "round2Score": "0|0|0|0|0|0|0|5|10|20|30|40|60",
     "reward": 35901036,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
   },
   {
     "activityId": 13511,
@@ -417,6 +451,124 @@
     "round2Score": "-55|-55|-55|-50|-45|-40|-30|-20|-10|0|10|20|35",
     "reward": 35901037,
     "isShow": true,
-    "maxRound": 12
+    "maxRound": 12,
+    "loseStreak": 0
+  },
+  {
+    "activityId": 14011,
+    "rankId": 1,
+    "icon": "",
+    "name": "language_10079896",
+    "protection": true,
+    "score": 0,
+    "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
+    "reward": 0,
+    "isShow": false,
+    "maxRound": 12,
+    "loseStreak": 1
+  },
+  {
+    "activityId": 14011,
+    "rankId": 2,
+    "icon": "v2a5_autochess_badgeicon_1",
+    "name": "language_10065934",
+    "protection": true,
+    "score": 200,
+    "round2Score": "0|0|0|5|10|20|30|40|50|65|80|100|120",
+    "reward": 0,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 1
+  },
+  {
+    "activityId": 14011,
+    "rankId": 3,
+    "icon": "v2a5_autochess_badgeicon_2",
+    "name": "language_10065935",
+    "protection": true,
+    "score": 500,
+    "round2Score": "0|0|0|5|10|20|30|40|50|60|70|80|100",
+    "reward": 40003031,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 1
+  },
+  {
+    "activityId": 14011,
+    "rankId": 4,
+    "icon": "v2a5_autochess_badgeicon_3",
+    "name": "language_10065936",
+    "protection": true,
+    "score": 800,
+    "round2Score": "0|0|0|5|10|15|20|30|40|50|60|70|90",
+    "reward": 40003032,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 1
+  },
+  {
+    "activityId": 14011,
+    "rankId": 5,
+    "icon": "v2a5_autochess_badgeicon_4",
+    "name": "language_10065937",
+    "protection": true,
+    "score": 1200,
+    "round2Score": "0|0|0|0|5|10|15|20|30|40|50|65|85",
+    "reward": 40003033,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 1
+  },
+  {
+    "activityId": 14011,
+    "rankId": 6,
+    "icon": "v2a5_autochess_badgeicon_5",
+    "name": "language_10065938",
+    "protection": true,
+    "score": 1600,
+    "round2Score": "0|0|0|0|0|5|10|15|20|30|40|60|80",
+    "reward": 40003034,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 0
+  },
+  {
+    "activityId": 14011,
+    "rankId": 7,
+    "icon": "v2a5_autochess_badgeicon_6",
+    "name": "language_10065939",
+    "protection": true,
+    "score": 2000,
+    "round2Score": "0|0|0|0|0|0|5|10|15|20|30|50|70",
+    "reward": 40003035,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 0
+  },
+  {
+    "activityId": 14011,
+    "rankId": 8,
+    "icon": "v2a5_autochess_badgeicon_7",
+    "name": "language_10065940",
+    "protection": true,
+    "score": 2400,
+    "round2Score": "0|0|0|0|0|0|0|5|10|20|30|40|60",
+    "reward": 40003036,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 0
+  },
+  {
+    "activityId": 14011,
+    "rankId": 9,
+    "icon": "v2a5_autochess_badgeicon_8",
+    "name": "language_10065941",
+    "protection": false,
+    "score": 99999,
+    "round2Score": "-55|-55|-55|-50|-45|-40|-30|-20|-10|0|10|20|35",
+    "reward": 40003037,
+    "isShow": true,
+    "maxRound": 12,
+    "loseStreak": 0
   }
 ]

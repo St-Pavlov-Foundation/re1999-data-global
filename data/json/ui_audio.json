@@ -16628,5 +16628,870 @@
     "id": 390053,
     "eventName": "play_ui_chongran_3_9_open",
     "bankName": "ui_activity_3_9_chongran"
+  },
+  {
+    "id": 400001,
+    "eventName": "play_replay_music_theme_4_0",
+    "bankName": "ui_replay_mainmusic4_0"
+  },
+  {
+    "id": 400002,
+    "eventName": "play_replay_music_xiantan_4_0",
+    "bankName": "ui_replay_mainmusic4_0"
+  },
+  {
+    "id": 400003,
+    "eventName": "play_replay_music_gubaozhan_4_0",
+    "bankName": "ui_replay_mainmusic4_0"
+  },
+  {
+    "id": 400004,
+    "eventName": "play_replay_music_yanhui_4_0",
+    "bankName": "ui_replay_mainmusic4_0"
+  },
+  {
+    "id": 400005,
+    "eventName": "play_ui_fight_4_0ux_burn",
+    "bankName": "fight_ui_sfx_ranshaodui4_0"
+  },
+  {
+    "id": 400006,
+    "eventName": "play_ui_fight_4_0ux_beryl_burn",
+    "bankName": "fight_ui_sfx_ranshaodui4_0"
+  },
+  {
+    "id": 400007,
+    "eventName": "play_ui_fight_4_0ux_deleike_burst",
+    "bankName": "fight_ui_sfx_ranshaodui4_0"
+  },
+  {
+    "id": 400008,
+    "eventName": "play_ui_yingmen4_0_open",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400009,
+    "eventName": "play_ui_yingmen4_0_click",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400010,
+    "eventName": "play_hero313403_mainsfx_adm_action",
+    "bankName": "hero313403_mainsfx"
+  },
+  {
+    "id": 400011,
+    "eventName": "stop_hero313403_mainsfx_adm_action",
+    "bankName": "hero313403_mainsfx"
+  },
+  {
+    "id": 400012,
+    "eventName": "play_ui_molu_jlbn_open",
+    "bankName": "ui_activity_molu"
+  },
+  {
+    "id": 400013,
+    "eventName": "play_ui_wenming_cards_toushi_gone",
+    "bankName": "ui_activity_2_6_wenming_xugouji"
+  },
+  {
+    "id": 400014,
+    "eventName": "play_ui_wulu_lucky_bag_prize",
+    "bankName": "ui_activity_1_5_wulu_lucky_bag"
+  },
+  {
+    "id": 400015,
+    "eventName": "play_ui_wulu_paiqian_open",
+    "bankName": "ui_activity_1_5_wulu"
+  },
+  {
+    "id": 400016,
+    "eventName": "play_ui_role_pieces_open",
+    "bankName": "ui_role"
+  },
+  {
+    "id": 400020,
+    "eventName": "play_ui_role_get_4_0",
+    "bankName": "ui_role_4_0"
+  },
+  {
+    "id": 400021,
+    "eventName": "play_activitymusic_theme_4_0",
+    "bankName": "activity4_0_music"
+  },
+  {
+    "id": 400022,
+    "eventName": "play_activitymusic_lunxian_3_7",
+    "bankName": "activity3_7_music"
+  },
+  {
+    "id": 400023,
+    "eventName": "play_activitymusic_ruqin_3_7",
+    "bankName": "activity3_7_music"
+  },
+  {
+    "id": 400024,
+    "eventName": "play_ui_zhihuisuo_music_4_0",
+    "bankName": "ui_zhihuisuo_music_4_0"
+  },
+  {
+    "id": 400025,
+    "eventName": "play_login_interface_music_4_0",
+    "bankName": "ui_login_music_4_0"
+  },
+  {
+    "id": 400026,
+    "eventName": "play_sanxiao_main_music_4_0",
+    "bankName": "activity_sanxiao_music"
+  },
+  {
+    "id": 400027,
+    "eventName": "play_ui_yingmen_4_0_kv_open",
+    "bankName": "ui_activity_4_0_yingmen"
+  },
+  {
+    "id": 400028,
+    "eventName": "play_ui_yingmen_4_0_kv_open2",
+    "bankName": "ui_activity_4_0_yingmen"
+  },
+  {
+    "id": 400029,
+    "eventName": "play_ui_yingmen4_0_huoyue_reward",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400030,
+    "eventName": "play_ui_shengyan_yishi_rewards",
+    "bankName": "ui_activity_3_2_shengyan_yishi_matilda"
+  },
+  {
+    "id": 400031,
+    "eventName": "play_ui_activity_reward_ending",
+    "bankName": "ui_activity_lvhu"
+  },
+  {
+    "id": 400032,
+    "eventName": "play_ui_leimi_theft_open",
+    "bankName": "ui_activity"
+  },
+  {
+    "id": 400033,
+    "eventName": "play_ui_wulu_kerandian_close",
+    "bankName": "ui_activity_1_5_wulu_kerandian_interface"
+  },
+  {
+    "id": 400034,
+    "eventName": "play_ui_fight_jipo_enter",
+    "bankName": "fight_ui_sfx_jipoux4_0"
+  },
+  {
+    "id": 400035,
+    "eventName": "play_ui_fight_jipo_exit",
+    "bankName": "fight_ui_sfx_jipoux4_0"
+  },
+  {
+    "id": 400036,
+    "eventName": "play_ui_fight_jipo_click",
+    "bankName": "fight_ui_sfx_jipoux4_0"
+  },
+  {
+    "id": 400037,
+    "eventName": "play_ui_fight_sphnj_qteclick",
+    "bankName": "fight_ui_sfx_hongnujian4_0"
+  },
+  {
+    "id": 400038,
+    "eventName": "play_hero3155_mainsfx_adm_action",
+    "bankName": "hero3155_mainsfx"
+  },
+  {
+    "id": 400039,
+    "eventName": "stop_hero3155_mainsfx_adm_action",
+    "bankName": "hero3155_mainsfx"
+  },
+  {
+    "id": 400040,
+    "eventName": "play_ui_yingmen_xueyuan_open",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400041,
+    "eventName": "play_ui_yingmen_building_enter",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400042,
+    "eventName": "play_ui_yingmen_building_build",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400043,
+    "eventName": "play_ui_youyu_front_buff",
+    "bankName": "ui_activity_2_2_youyu"
+  },
+  {
+    "id": 400044,
+    "eventName": "play_ui_gudu_bubble_click",
+    "bankName": "ui_activity_1_9_gudu"
+  },
+  {
+    "id": 400045,
+    "eventName": "play_ui_wenming_cards_effect",
+    "bankName": "ui_activity_2_6_wenming_xugouji"
+  },
+  {
+    "id": 400046,
+    "eventName": "play_ui_yingmen_role_upgrade",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400047,
+    "eventName": "play_ui_yuzhou_trap_choose",
+    "bankName": "ui_activity_2_7_yuzhou_kubohuahuan"
+  },
+  {
+    "id": 400048,
+    "eventName": "play_ui_yingmen_refresh_first",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400049,
+    "eventName": "play_ui_yingmen_refresh_gear1",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400050,
+    "eventName": "play_ui_yingmen_refresh_gear2",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400051,
+    "eventName": "play_ui_yingmen_refresh_gear3",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400052,
+    "eventName": "play_ui_renmen_waiwei_shua",
+    "bankName": "ui_activity_renmen_waiwei"
+  },
+  {
+    "id": 400053,
+    "eventName": "play_ui_mln_day_night",
+    "bankName": "ui_activity"
+  },
+  {
+    "id": 400054,
+    "eventName": "play_ui_yingmen_role_upgrade",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400055,
+    "eventName": "play_ui_yingmen_scene_switch",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400056,
+    "eventName": "play_ui_resonate_close",
+    "bankName": "ui_resonate"
+  },
+  {
+    "id": 400057,
+    "eventName": "play_ui_checkpoint_chain",
+    "bankName": "ui_checkpoint"
+  },
+  {
+    "id": 400058,
+    "eventName": "stop_ui_checkpoint_chain",
+    "bankName": "ui_checkpoint"
+  },
+  {
+    "id": 400059,
+    "eventName": "play_ui_yingmen_slate_open",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400060,
+    "eventName": "play_ui_youyu_sources_lit",
+    "bankName": "ui_activity_2_2_youyu_sanxiao"
+  },
+  {
+    "id": 400061,
+    "eventName": "play_ui_yuzhou_level_lit",
+    "bankName": "ui_activity_2_7_yuzhou_kubohuahuan"
+  },
+  {
+    "id": 400062,
+    "eventName": "play_ui_yingmen_chess_move_loop",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400063,
+    "eventName": "stop_ui_yingmen_chess_move_loop",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400064,
+    "eventName": "play_ui_yingmen_candle_appear",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400065,
+    "eventName": "play_ui_yingmen_candle_disappear",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400066,
+    "eventName": "play_ui_yingmen_round_advance",
+    "bankName": "ui_activity_4_0_yingmen_xueyuan"
+  },
+  {
+    "id": 400067,
+    "eventName": "play_ui_lushang_skill_get",
+    "bankName": "ui_activity_3_0_lushang_karong"
+  },
+  {
+    "id": 400068,
+    "eventName": "play_ui_zhihuisuo_music_4_0",
+    "bankName": "ui_zhihuisuo_music_4_0"
+  },
+  {
+    "id": 400069,
+    "eventName": "play_ui_molu_target_flushed",
+    "bankName": "ui_activity_molu"
+  },
+  {
+    "id": 400070,
+    "eventName": "play_login_interface_music_4_0",
+    "bankName": "ui_login_music_4_0"
+  },
+  {
+    "id": 400071,
+    "eventName": "stop_login_interface_music_4_0",
+    "bankName": "ui_login_music_4_0"
+  },
+  {
+    "id": 400072,
+    "eventName": "play_hero315503_mainsfx_adm_action",
+    "bankName": "hero315503_mainsfx"
+  },
+  {
+    "id": 400073,
+    "eventName": "stop_hero315503_mainsfx_adm_action",
+    "bankName": "hero315503_mainsfx"
+  },
+  {
+    "id": 400074,
+    "eventName": "play_ui_yingmen_levelunlock",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400075,
+    "eventName": "play_ui_yingmen_levelpass",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400076,
+    "eventName": "play_ui_yingmen_role_unlock",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400077,
+    "eventName": "play_ui_yingmen_role_lvup",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400078,
+    "eventName": "play_ui_yingmen_mapchange",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400079,
+    "eventName": "play_ui_yingmen_skill_lvup",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400080,
+    "eventName": "play_ui_yingmen_sanxiao_win",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400081,
+    "eventName": "play_ui_yingmen_sanxiao_lose",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400082,
+    "eventName": "play_ui_yingmen_level_success",
+    "bankName": "ui_activity_4_0_yingmen_sanxiao"
+  },
+  {
+    "id": 400083,
+    "eventName": "play_ui_yingmen_adventure_get",
+    "bankName": "ui_activity_4_0_yingmen_zizouqi"
+  },
+  {
+    "id": 400084,
+    "eventName": "play_ui_yingmen_adventure_activate",
+    "bankName": "ui_activity_4_0_yingmen_zizouqi"
+  },
+  {
+    "id": 400085,
+    "eventName": "play_ui_yingmen4_0_bp_open",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400086,
+    "eventName": "play_ui_yingmen4_0_bp_show",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400087,
+    "eventName": "play_ui_yingmen4_0_open",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400088,
+    "eventName": "play_ui_yingmen4_0_xingjian_open",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400089,
+    "eventName": "play_ui_resonate_unlock_02",
+    "bankName": "ui_resonate_2_0"
+  },
+  {
+    "id": 400090,
+    "eventName": "play_ui_resonate_fm",
+    "bankName": "ui_resonate_2_0"
+  },
+  {
+    "id": 400091,
+    "eventName": "stop_ui_yingmen4_0_bp_show",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400092,
+    "eventName": "play_ui_yuanzheng_mrs_pause",
+    "bankName": "ui_activity_3_3_yuanzheng_marsha"
+  },
+  {
+    "id": 400093,
+    "eventName": "play_ui_yuanzheng_mrs_win",
+    "bankName": "ui_activity_3_3_yuanzheng_marsha"
+  },
+  {
+    "id": 400094,
+    "eventName": "play_ui_yuanzheng_mrs_fail",
+    "bankName": "ui_activity_3_3_yuanzheng_marsha"
+  },
+  {
+    "id": 400095,
+    "eventName": "play_ui_shiji3_8_djs_level",
+    "bankName": "ui_activity_3_8_shiji_dianjishi"
+  },
+  {
+    "id": 400096,
+    "eventName": "play_ui_yingmen_hnj_fashe",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400097,
+    "eventName": "play_ui_yingmen_hnj_boom",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400098,
+    "eventName": "play_ui_yingmen_hnj_level",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400099,
+    "eventName": "play_ui_yingmen_xiaochu_ordinary",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400100,
+    "eventName": "play_ui_yingmen_xiaochu_bubble",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400101,
+    "eventName": "play_ui_yingmen_xiaochu_ribbon",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400102,
+    "eventName": "play_ui_yingmen_sanxiao_treat",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400103,
+    "eventName": "play_ui_yingmen_sanxiao_purify",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400104,
+    "eventName": "play_ui_yingmen_sanxiao_explode",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400105,
+    "eventName": "play_ui_yingmen_sanxiao_poison",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400106,
+    "eventName": "play_ui_yingmen_sanxiao_seal",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400107,
+    "eventName": "play_ui_yingmen_sanxiao_connect",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400108,
+    "eventName": "play_ui_yingmen_sanxiao_reward",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400109,
+    "eventName": "play_ui_yingmen_sanxiao_reward_loop",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400110,
+    "eventName": "stop_ui_yingmen_sanxiao_reward_loop",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400111,
+    "eventName": "play_ui_yingmen_sanxiao_comment",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400112,
+    "eventName": "play_ui_yingmen_sanxiao_bonus",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400113,
+    "eventName": "play_ui_yingmen_skill_fly",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400114,
+    "eventName": "play_ui_yingmen_hit_critical",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400115,
+    "eventName": "play_ui_yingmen_hit_ordinary",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400116,
+    "eventName": "play_ui_yingmen_sanxiao_death",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400117,
+    "eventName": "play_ui_yingmen_bead_fall",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400118,
+    "eventName": "play_ui_yingmen_skill_fullof",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400119,
+    "eventName": "play_ui_yingmen_skill_release",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400120,
+    "eventName": "play_ui_yingmen_role_poisoning",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400121,
+    "eventName": "play_ui_yingmen_sanxiao_countdown",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400122,
+    "eventName": "stop_ui_yingmen_sanxiao_countdown",
+    "bankName": "ui_activity_4_0_yingmen_sxfight"
+  },
+  {
+    "id": 400123,
+    "eventName": "play_ui_gt_yishi_shua",
+    "bankName": "ui_getian_yishi_sfx3_4"
+  },
+  {
+    "id": 400124,
+    "eventName": "play_ui_activity_jump",
+    "bankName": "ui_activity"
+  },
+  {
+    "id": 400125,
+    "eventName": "play_ui_molu_fire_hurt",
+    "bankName": "ui_activity_molu"
+  },
+  {
+    "id": 400126,
+    "eventName": "play_ui_molu_jlbn_move",
+    "bankName": "ui_activity_molu"
+  },
+  {
+    "id": 400127,
+    "eventName": "play_ui_yuzhou_ball_fall",
+    "bankName": "ui_activity_2_7_yuzhou_kubohuahuan"
+  },
+  {
+    "id": 400128,
+    "eventName": "play_ui_deleike4_0_candle_burning_lp",
+    "bankName": "ui_activity_4_0_yingmen_deleike"
+  },
+  {
+    "id": 400129,
+    "eventName": "play_ui_yuzhou_trap_dispel",
+    "bankName": "ui_activity_2_7_yuzhou_kubohuahuan"
+  },
+  {
+    "id": 400130,
+    "eventName": "play_ui_pkls_enemy_move",
+    "bankName": "ui_activity"
+  },
+  {
+    "id": 400131,
+    "eventName": "play_ui_leimi_souvenir_open",
+    "bankName": "ui_activity"
+  },
+  {
+    "id": 400132,
+    "eventName": "play_ui_molu_fire_spread",
+    "bankName": "ui_activity_molu"
+  },
+  {
+    "id": 400133,
+    "eventName": "play_ui_deleike4_0_destroy",
+    "bankName": "ui_activity_4_0_yingmen_deleike"
+  },
+  {
+    "id": 400134,
+    "eventName": "play_ui_deleike4_0_cut",
+    "bankName": "ui_activity_4_0_yingmen_deleike"
+  },
+  {
+    "id": 400135,
+    "eventName": "play_ui_qiutu_list_maintain",
+    "bankName": "ui_activity_1_4_qiutu"
+  },
+  {
+    "id": 400136,
+    "eventName": "play_ui_langchao_decrypt_success",
+    "bankName": "ui_activity_s02_langchao"
+  },
+  {
+    "id": 400137,
+    "eventName": "play_ui_yingmen4_0_open_music",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400138,
+    "eventName": "stop_ui_yingmen4_0_open_music",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400139,
+    "eventName": "play_ui_yingmen4_0_open_game",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400140,
+    "eventName": "play_ui_yingmen4_0_do",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400141,
+    "eventName": "play_ui_yingmen4_0_re",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400142,
+    "eventName": "play_ui_yingmen4_0_mi",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400143,
+    "eventName": "play_ui_yingmen4_0_fa",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400144,
+    "eventName": "play_ui_yingmen4_0_sol",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400145,
+    "eventName": "play_ui_yingmen4_0_la",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400146,
+    "eventName": "play_ui_yingmen4_0_si",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400147,
+    "eventName": "play_ui_yingmen4_0_do_high",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400148,
+    "eventName": "play_ui_yingmen4_0_one_stage",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400149,
+    "eventName": "play_ui_yingmen4_0_two_stage",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400150,
+    "eventName": "play_ui_yingmen4_0_three_stage",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400151,
+    "eventName": "play_ui_yingmen4_0_roll_back",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400152,
+    "eventName": "play_ui_yingmen4_0_reset",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400153,
+    "eventName": "play_ui_yingmen4_0_short_music",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400154,
+    "eventName": "stop_ui_yingmen4_0_short_music",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400155,
+    "eventName": "play_ui_yingmen4_0_open",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400156,
+    "eventName": "play_ui_yingmen4_0_click",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400157,
+    "eventName": "play_ui_yingmen4_0_grand_prize",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400158,
+    "eventName": "play_ui_yingmen4_0_general_prize",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400159,
+    "eventName": "play_ui_yingmen4_0_switch",
+    "bankName": "ui_activity_4_0_yingmen_yunying"
+  },
+  {
+    "id": 400160,
+    "eventName": "play_ui_yingmen_hnj_fu",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400161,
+    "eventName": "play_ui_yingmen_hnj_xuli2",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400162,
+    "eventName": "play_ui_yingmen_hnj_xuli3",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400163,
+    "eventName": "play_ui_yingmen_hnj_xuliall",
+    "bankName": "ui_activity_4_0_yingmen_hnj"
+  },
+  {
+    "id": 400164,
+    "eventName": "play_ui_yingmen_tanguowu_entry",
+    "bankName": "ui_activity_4_0_yingmen_tanguowu"
+  },
+  {
+    "id": 400165,
+    "eventName": "play_ui_langchao_role_open",
+    "bankName": "ui_activity_s02_langchao_kachi"
+  },
+  {
+    "id": 400166,
+    "eventName": "play_ui_langchao_page_open",
+    "bankName": "ui_activity_s02_langchao_kachi"
+  },
+  {
+    "id": 400167,
+    "eventName": "play_ui_fuleyuan_tansuo_bag_open",
+    "bankName": "ui_activity_2_8_fuleyuan_tansuo"
+  },
+  {
+    "id": 400168,
+    "eventName": "play_ui_yingmen_tanguowu_rotate",
+    "bankName": "ui_activity_4_0_yingmen_tanguowu"
+  },
+  {
+    "id": 400169,
+    "eventName": "stop_ui_yingmen_tanguowu_rotate",
+    "bankName": "ui_activity_4_0_yingmen_tanguowu"
+  },
+  {
+    "id": 400170,
+    "eventName": "play_ui_yingmen_tanguowu_prize",
+    "bankName": "ui_activity_4_0_yingmen_tanguowu"
+  },
+  {
+    "id": 400171,
+    "eventName": "play_hero313403_skin_store",
+    "bankName": "hero313403_skin_store4_0"
+  },
+  {
+    "id": 400172,
+    "eventName": "play_hero315503_skin_store",
+    "bankName": "hero315503_skin_store4_0"
+  },
+  {
+    "id": 400173,
+    "eventName": "play_hero305305_skin_store",
+    "bankName": "hero305305_skin_store4_0"
+  },
+  {
+    "id": 400174,
+    "eventName": "play_hero311003_skin_store",
+    "bankName": "hero311003_skin_store4_0"
+  },
+  {
+    "id": 400175,
+    "eventName": "play_ui_tujianskin_qimeide_open",
+    "bankName": "ui_tujianskin_4_0"
+  },
+  {
+    "id": 400176,
+    "eventName": "play_ui_yingmen_tanguowu_rotate_single",
+    "bankName": "ui_activity_4_0_yingmen_tanguowu"
   }
 ]

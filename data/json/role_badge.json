@@ -1,0 +1,74 @@
+[
+  {
+    "id": 10000201,
+    "groupId": 100002,
+    "badgeTitle": "language_10137468",
+    "desc": "language_10137473",
+    "listenerType": "DungeonResult",
+    "listenerParam": "2",
+    "maxProgress": 1000,
+    "sortId": 99,
+    "level": 1,
+    "icon": "10000201"
+  },
+  {
+    "id": 10000301,
+    "groupId": 100003,
+    "badgeTitle": "language_10087239",
+    "desc": "language_10137474",
+    "listenerType": "DungeonResult",
+    "listenerParam": "1",
+    "maxProgress": 4000,
+    "sortId": 98,
+    "level": 1,
+    "icon": "10000301"
+  },
+  {
+    "id": 10000401,
+    "groupId": 100004,
+    "badgeTitle": "language_10137469",
+    "desc": "language_10137475",
+    "listenerType": "DungeonResult",
+    "listenerParam": "4",
+    "maxProgress": 12,
+    "sortId": 97,
+    "level": 1,
+    "icon": "10000401"
+  },
+  {
+    "id": 10000501,
+    "groupId": 100005,
+    "badgeTitle": "language_10137470",
+    "desc": "language_10137476",
+    "listenerType": "AssistCount",
+    "listenerParam": "",
+    "maxProgress": 10,
+    "sortId": 96,
+    "level": 1,
+    "icon": "10000501"
+  },
+  {
+    "id": 10000601,
+    "groupId": 100006,
+    "badgeTitle": "language_10137471",
+    "desc": "language_10137477",
+    "listenerType": "AssistCount",
+    "listenerParam": "",
+    "maxProgress": 50,
+    "sortId": 95,
+    "level": 1,
+    "icon": "10000502"
+  },
+  {
+    "id": 10000701,
+    "groupId": 100007,
+    "badgeTitle": "language_10137472",
+    "desc": "language_10137478",
+    "listenerType": "AssistCount",
+    "listenerParam": "",
+    "maxProgress": 150,
+    "sortId": 94,
+    "level": 1,
+    "icon": "10000503"
+  }
+]

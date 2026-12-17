@@ -68,7 +68,7 @@ function ProjBooter:start()
 end
 
 function ProjBooter:isUseBigZip()
-	return SLFramework.GameUpdate.UpdateListInfo.UseBigZip
+	return false
 end
 
 function ProjBooter:checkWidowsBackGroundSound()
@@ -105,15 +105,7 @@ function ProjBooter:checkSystemLanguage()
 end
 
 function ProjBooter:_checkUseBigZip()
-	local regionType = GameConfig:GetCurRegionType()
-
-	if regionType == 4 or regionType == 5 then
-		return false
-	end
-
-	local key = "UpdateListInfo_UseBigZip"
-
-	return UnityEngine.PlayerPrefs.GetFloat(key, 0) == 1
+	return false
 end
 
 function ProjBooter:UseBigZipDownload()

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "language_10138785",
+    "icon": "matchgame_talent_tabicon_7",
+    "nodeBg": "matchgame_talentbg_01"
+  },
+  {
+    "id": 2,
+    "name": "language_10138786",
+    "icon": "matchgame_talent_tabicon_4",
+    "nodeBg": "matchgame_talentbg_04"
+  },
+  {
+    "id": 3,
+    "name": "language_10138787",
+    "icon": "matchgame_talent_tabicon_2",
+    "nodeBg": "matchgame_talentbg_03"
+  },
+  {
+    "id": 4,
+    "name": "language_10138788",
+    "icon": "matchgame_talent_tabicon_3",
+    "nodeBg": "matchgame_talentbg_05"
+  }
+]

@@ -202,12 +202,12 @@
     "highId": 10008,
     "show": 1,
     "des": "language_10103715",
-    "skinContain": "301202|300904|308303|309803|307703|307304",
+    "skinContain": "301202|300904|308303|309803|307703|307304|301303|303903|300305|300703|302403",
     "backImg": "",
     "spineParams": "308303|roles_bust/v3a2_308303_qn_skinsuit/308303_qn_skinsuit.prefab|0,0|1.4",
     "tarotCardPath": "",
     "festivalParams": "",
-    "includeSuit": ""
+    "includeSuit": "20006"
   },
   {
     "id": 20016,
@@ -258,10 +258,10 @@
     "highId": 11001,
     "show": 1,
     "des": "language_10089256",
-    "skinContain": "300306|305104|309203|305604|312703|307905|312606|304704|312803|310003|308004|304804|308804|300731|310703|306204",
+    "skinContain": "309203|305604|315503|312703|307905|312606|304704|312803|310003|308004|304804|308804|300731|310703|306204|300306|305104",
     "backImg": "",
     "spineParams": "",
-    "tarotCardPath": "card02|card03|card04|card06|card08|card09|card11|card12|card13|card15|card16|card17|card18|card20|card21|card01",
+    "tarotCardPath": "card04|card06|card07|card08|card09|card11|card12|card13|card15|card16|card17|card18|card20|card21|card01|card02|card03",
     "festivalParams": "",
     "includeSuit": ""
   },
@@ -342,7 +342,7 @@
     "highId": 10001,
     "show": 1,
     "des": "language_10103716",
-    "skinContain": "307004|308104|309602|306403",
+    "skinContain": "307004|308104|309602|306403|309103",
     "backImg": "",
     "spineParams": "",
     "tarotCardPath": "",
@@ -459,6 +459,34 @@
     "spineParams": "",
     "tarotCardPath": "",
     "festivalParams": "",
+    "includeSuit": ""
+  },
+  {
+    "id": 20028,
+    "name": "language_10138104",
+    "nameEn": "Utopia Aglow",
+    "highId": 10005,
+    "show": 1,
+    "des": "language_10138105",
+    "skinContain": "302507|313403|304805",
+    "backImg": "",
+    "spineParams": "313403|roles_bust/v4a0_313403_ble_skinsuit/313403_ble_skinsuit.prefab|-30,-340|0.75",
+    "tarotCardPath": "",
+    "festivalParams": "",
+    "includeSuit": ""
+  },
+  {
+    "id": 24001,
+    "name": "language_10138103",
+    "nameEn": "The Seven Precepts",
+    "highId": 14001,
+    "show": 1,
+    "des": "language_10089256",
+    "skinContain": "311705",
+    "backImg": "",
+    "spineParams": "",
+    "tarotCardPath": "card06",
+    "festivalParams": "handbookskin_thesevenvirtues_hope",
     "includeSuit": ""
   }
 ]

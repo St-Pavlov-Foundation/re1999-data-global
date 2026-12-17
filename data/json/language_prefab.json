@@ -13841,7 +13841,7 @@
   },
   {
     "id": "p_rougelimiterbuffview_txt_equip",
-    "lang": "language_10051237"
+    "lang": "language_10100652"
   },
   {
     "id": "p_rougelimiterbuffview_txt_speedup",
@@ -20385,7 +20385,7 @@
   },
   {
     "id": "p_bpfaceview2_txt_dec1",
-    "lang": "language_10100440"
+    "lang": "language_10137654"
   },
   {
     "id": "p_bpfaceview2_txt_dec2",
@@ -24233,7 +24233,7 @@
   },
   {
     "id": "p_activity_giftbuypanelview2_txt_title",
-    "lang": "language_10100637"
+    "lang": "language_10137655"
   },
   {
     "id": "p_activity_giftbuypanelview2_txt_title2",
@@ -25265,7 +25265,7 @@
   },
   {
     "id": "p_bpface_skinfestivalview_txt_title2",
-    "lang": "language_10134406"
+    "lang": "language_10137656"
   },
   {
     "id": "p_bpface_skinfestivalview_txt_title3",
@@ -27097,7 +27097,7 @@
   },
   {
     "id": "p_warmup_txt_title",
-    "lang": "language_10125351"
+    "lang": "language_10137657"
   },
   {
     "id": "p_warmup_txt_reward",
@@ -27973,7 +27973,7 @@
   },
   {
     "id": "p_v3a7_goldenmilletpresentfull_txt_desc",
-    "lang": "language_10131286"
+    "lang": "language_10137658"
   },
   {
     "id": "p_v3a7_cumulativerecharge_maintxt1",
@@ -28149,7 +28149,7 @@
   },
   {
     "id": "p_bpfaceview_txt_desc",
-    "lang": "language_10125449"
+    "lang": "language_10137654"
   },
   {
     "id": "p_bpfaceview_txt_title",
@@ -29673,7 +29673,7 @@
   },
   {
     "id": "p_v3a9_activityinsightshowview_txt_item1",
-    "lang": "language_10120488"
+    "lang": "language_10135306"
   },
   {
     "id": "p_v3a9_activityinsightshowview_txt_item2",
@@ -30164,6 +30164,1030 @@
     "lang": "language_10030540"
   },
   {
+    "id": "p_v4a0_dungeontaskview_txt_desc",
+    "lang": "language_10137659"
+  },
+  {
+    "id": "p_v4a0_concert_mainview_txt_name1",
+    "lang": "language_10136286"
+  },
+  {
+    "id": "p_v4a0_concert_mainview_txt_name2",
+    "lang": "language_10136284"
+  },
+  {
+    "id": "p_v4a0_concert_mainview_txt_name3",
+    "lang": "language_10136280"
+  },
+  {
+    "id": "p_v4a0_concert_mainview_txt_name4",
+    "lang": "language_10137660"
+  },
+  {
+    "id": "p_v4a0_concert_mainview_txt_desc",
+    "lang": "language_10137661"
+  },
+  {
+    "id": "p_matchgameresultview_txt_tag1",
+    "lang": "language_10137662"
+  },
+  {
+    "id": "p_matchgameresultview_txt_return",
+    "lang": "language_10137663"
+  },
+  {
+    "id": "p_matchgameresultview_txt_next",
+    "lang": "language_10137664"
+  },
+  {
+    "id": "p_matchgameresultview_txt_nextMap",
+    "lang": "language_10137665"
+  },
+  {
+    "id": "p_a21_reappear_mainactivity_enterview_txt_EntranceRole1",
+    "lang": "language_10137666"
+  },
+  {
+    "id": "p_a21_reappear_mainactivity_enterview_txt_EntranceRole2",
+    "lang": "language_10137667"
+  },
+  {
+    "id": "p_v4a0_dungeonenterview_txt_Board",
+    "lang": "language_10135646"
+  },
+  {
+    "id": "p_v4a0_dungeonenterview_txt_BoardEn",
+    "lang": ""
+  },
+  {
+    "id": "p_college_rolerecruitview_txt1",
+    "lang": "language_10137668"
+  },
+  {
+    "id": "p_college_rolerecruitsuccview_txt1",
+    "lang": "language_10137669"
+  },
+  {
+    "id": "p_college_rolerecruitsuccview_txt2",
+    "lang": "language_10137670"
+  },
+  {
+    "id": "p_college_rolerecruitsuccview_txt3",
+    "lang": "language_10137671"
+  },
+  {
+    "id": "p_college_roleview_txt1",
+    "lang": "language_10137668"
+  },
+  {
+    "id": "p_college_milestoneview_txt1",
+    "lang": "language_10029366"
+  },
+  {
+    "id": "p_college_milestoneview_txt2",
+    "lang": "language_10107278"
+  },
+  {
+    "id": "p_v4a0_observerboxview_txt",
+    "lang": "language_10137672"
+  },
+  {
+    "id": "p_v4a0_observerboxview_txt_Descr",
+    "lang": "language_10137673"
+  },
+  {
+    "id": "p_v4a0_observerboxview_txt_LockedTips",
+    "lang": "language_10137674"
+  },
+  {
+    "id": "p_v4a0_observerboxrewardview_txt_title",
+    "lang": "language_10137675"
+  },
+  {
+    "id": "p_v4a0_observerboxrewardview_txt_Descr",
+    "lang": "language_10137676"
+  },
+  {
+    "id": "p_v4a0_concert_enterview_txt_desc",
+    "lang": "language_10137677"
+  },
+  {
+    "id": "p_college_taskview_txt_tile",
+    "lang": "language_10137678"
+  },
+  {
+    "id": "p_v4a0_concert_enterview_txt_title",
+    "lang": "language_10137679"
+  },
+  {
+    "id": "p_college_relationshipboardpage_team1",
+    "lang": "language_10134684"
+  },
+  {
+    "id": "p_college_relationshipboardpage_team2",
+    "lang": "language_10056564"
+  },
+  {
+    "id": "p_college_relationshipboardpage_team3",
+    "lang": "language_10134685"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_tip",
+    "lang": "language_10137680"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_tip2",
+    "lang": "language_10137681"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_title",
+    "lang": "language_10137682"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_desc2",
+    "lang": "language_10137683"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_quitgame",
+    "lang": "language_10137684"
+  },
+  {
+    "id": "p_v4a0_concert_gameresultview_txt_continue",
+    "lang": "language_10137685"
+  },
+  {
+    "id": "p_v4a0_candy_rewardspanelview_txt_title",
+    "lang": "language_10137686"
+  },
+  {
+    "id": "p_v4a0_versionsummonbeilierhalfview_txt_name",
+    "lang": "language_10097646"
+  },
+  {
+    "id": "p_v4a0_versionsummonhongnujianhalfview_txt_name",
+    "lang": "language_10005333"
+  },
+  {
+    "id": "p_v4a0_versionsummonhongnujianhalfview_txt_namesp",
+    "lang": "language_10137495"
+  },
+  {
+    "id": "p_v4a0_concertgameview_txt_Rules",
+    "lang": "language_10137687"
+  },
+  {
+    "id": "p_v4a0_concertgameview_txt_finish",
+    "lang": "language_10137688"
+  },
+  {
+    "id": "p_v4a0_concertgameview_#txt_RulesDesc",
+    "lang": "language_10137689"
+  },
+  {
+    "id": "p_v4a0_concertgameview_#txt_first",
+    "lang": "language_10137690"
+  },
+  {
+    "id": "p_v4a0_concertgameview_#txt_score",
+    "lang": "language_10137683"
+  },
+  {
+    "id": "p_college_mainview_txt",
+    "lang": "language_10137671"
+  },
+  {
+    "id": "p_v4a0_observerboxrewardview_txt_title_02",
+    "lang": "language_10137691"
+  },
+  {
+    "id": "p_college_mainview_txt_goto",
+    "lang": "language_10027556"
+  },
+  {
+    "id": "p_college_mainview_txt_backcity",
+    "lang": "language_10030189"
+  },
+  {
+    "id": "p_college_mainview_txt_end",
+    "lang": "language_10137692"
+  },
+  {
+    "id": "p_college_mainview_txt_empty",
+    "lang": "language_10137693"
+  },
+  {
+    "id": "p_college_mainview_txt_progress",
+    "lang": "language_10137694"
+  },
+  {
+    "id": "p_college_mainview_Text (TMP)",
+    "lang": "language_10029366"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_BuildingLevelLabel",
+    "lang": "language_10137695"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_DispatchLabel",
+    "lang": "language_10137696"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_Refresh",
+    "lang": "language_10137671"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_Recruit",
+    "lang": "language_10137668"
+  },
+  {
+    "id": "p_v4a0_splevelview_txt_desc",
+    "lang": "language_10137697"
+  },
+  {
+    "id": "p_v4a0_splevelview_txt_tag",
+    "lang": "language_10137698"
+  },
+  {
+    "id": "p_college_currencytipsview_round",
+    "lang": "language_10137699"
+  },
+  {
+    "id": "p_v4a0_candymainview_txt_cn",
+    "lang": "language_90016133"
+  },
+  {
+    "id": "p_v4a0_candymainview_txt_cn_1",
+    "lang": "language_10137700"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_name",
+    "lang": "language_10137701"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward5_1",
+    "lang": "language_10137702"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward5_2",
+    "lang": "language_10137703"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward8_1",
+    "lang": "language_10137704"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward8_2",
+    "lang": "language_10002996"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_title",
+    "lang": "language_90016136"
+  },
+  {
+    "id": "p_v4a0_candyrewarditem_txt_use",
+    "lang": "language_10137706"
+  },
+  {
+    "id": "p_v4a0_hongnujianfightview_txt_name",
+    "lang": "language_10137707"
+  },
+  {
+    "id": "p_assistrecordview_detail",
+    "lang": "language_10137708"
+  },
+  {
+    "id": "p_assistrecordview_totalcount",
+    "lang": "language_10137709"
+  },
+  {
+    "id": "p_assistrecordview_reward",
+    "lang": "language_10137710"
+  },
+  {
+    "id": "p_assistrecordview_type",
+    "lang": "language_10069474"
+  },
+  {
+    "id": "p_assistrecordview_type_1",
+    "lang": "language_10107280"
+  },
+  {
+    "id": "p_assistrecordview_type_2",
+    "lang": "language_10058499"
+  },
+  {
+    "id": "p_assistrecordview_type_3",
+    "lang": "language_10000065"
+  },
+  {
+    "id": "p_assistrecordview_type_4",
+    "lang": "language_10118665"
+  },
+  {
+    "id": "p_assistrecordview_count",
+    "lang": "language_10137711"
+  },
+  {
+    "id": "p_assistrecordview_top3",
+    "lang": "language_10137712"
+  },
+  {
+    "id": "p_matchgameenterview_txt_name1",
+    "lang": "language_10137713"
+  },
+  {
+    "id": "p_matchgameenterview_txt_name2",
+    "lang": "language_10137714"
+  },
+  {
+    "id": "p_matchgameenterview_txt_allsocre",
+    "lang": "language_10137715"
+  },
+  {
+    "id": "p_v4a0_hongnujianfightview_txt_tips_1",
+    "lang": "language_10100810"
+  },
+  {
+    "id": "p_v4a0_hongnujianfightview_txt_tips_2",
+    "lang": "language_10137716"
+  },
+  {
+    "id": "p_v4a0_concert_giftview_txt_desc",
+    "lang": "language_10137717"
+  },
+  {
+    "id": "p_v4a0_concert_giftview_txt_desc2",
+    "lang": "language_10137718"
+  },
+  {
+    "id": "p_v4a0_sixstargift_fullview_txt_tag1",
+    "lang": "language_10137719"
+  },
+  {
+    "id": "p_v4a0_sixstargift_fullview_txt_tag2",
+    "lang": "language_10137720"
+  },
+  {
+    "id": "p_v4a0_sixstargift_fullview_txt_tag3",
+    "lang": "language_10055931"
+  },
+  {
+    "id": "p_matchgamemapview_txt_1",
+    "lang": "language_10137721"
+  },
+  {
+    "id": "p_matchgamemapview_txt_2",
+    "lang": "language_10137722"
+  },
+  {
+    "id": "p_matchgamemapview_txt_3",
+    "lang": "language_10137723"
+  },
+  {
+    "id": "p_autochessbookview_txt_tab3",
+    "lang": "language_90016131"
+  },
+  {
+    "id": "p_autochessadventureview_tip",
+    "lang": "language_10137724"
+  },
+  {
+    "id": "p_matchgamerewardview_txt_title",
+    "lang": "language_10137725"
+  },
+  {
+    "id": "p_matchgamerewardview_txt_allscore",
+    "lang": "language_10137715"
+  },
+  {
+    "id": "p_matchgamechallengerewardview_txt_title",
+    "lang": "language_10137726"
+  },
+  {
+    "id": "p_matchgametalentview_reset",
+    "lang": "language_10030501"
+  },
+  {
+    "id": "p_skinsuitdetailview_4_0_1_txt_tagname",
+    "lang": "language_10137727"
+  },
+  {
+    "id": "p_versionsummonpanel_txt_tip",
+    "lang": "language_10137728"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_GoUpgrade",
+    "lang": "language_10031475"
+  },
+  {
+    "id": "p_college_bottominfoview_txt_GoBuild",
+    "lang": "language_10029366"
+  },
+  {
+    "id": "p_v4a0_versionsummondeleikehalfview_txt_name",
+    "lang": "language_10134682"
+  },
+  {
+    "id": "p_v4a0_deleikegameview_name",
+    "lang": "language_10137729"
+  },
+  {
+    "id": "p_v4a0_deleikegameview_name_1",
+    "lang": "language_90016132"
+  },
+  {
+    "id": "p_v4a0_deleikegameview_txt_Confirm",
+    "lang": "language_10137730"
+  },
+  {
+    "id": "p_v4a0_deleikegameview_txt_DragTip1",
+    "lang": "language_10137731"
+  },
+  {
+    "id": "p_v4a0_deleikegameview_txt_DragTip2",
+    "lang": "language_10137732"
+  },
+  {
+    "id": "p_v4a0_dungeonentrance_txt_name",
+    "lang": "language_10137733"
+  },
+  {
+    "id": "p_v4a0_dungeonbookview_txt_empty",
+    "lang": "language_10137734"
+  },
+  {
+    "id": "character_type_unknownspecies",
+    "lang": "language_10137735"
+  },
+  {
+    "id": "character_type_mysteriouscreature",
+    "lang": "language_10137736"
+  },
+  {
+    "id": "p_v4a0_concertfliprewardview_txt_bigreward",
+    "lang": "language_10137737"
+  },
+  {
+    "id": "p_v4a0_versionsummonnuodikahalfview_txt_tip",
+    "lang": "language_10137738"
+  },
+  {
+    "id": "p_v4a0_versionsummonnuodikahalfview_txt_name",
+    "lang": "language_10080231"
+  },
+  {
+    "id": "p_v4a0_sixstargift_fullview_txt_desc",
+    "lang": "language_10137739"
+  },
+  {
+    "id": "p_mainsceneswitchnewview_txt",
+    "lang": "language_10137740"
+  },
+  {
+    "id": "p_v4a0_casualskingift_fullview_txt_desc",
+    "lang": "language_10137741"
+  },
+  {
+    "id": "p_v4a0_concertenterview_txt_desc",
+    "lang": "language_10137742"
+  },
+  {
+    "id": "p_v4a0_concertenterview_txt_desc1",
+    "lang": "language_10137743"
+  },
+  {
+    "id": "p_v4a0_concertenterview_txt_desc2",
+    "lang": "language_10137744"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_desc",
+    "lang": "language_10137745"
+  },
+  {
+    "id": "p_matchgamechallengeresultview_title",
+    "lang": "language_10137726"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward4",
+    "lang": "language_10137746"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward6",
+    "lang": "language_10137747"
+  },
+  {
+    "id": "p_matchgamechallengeresultview_allreward",
+    "lang": "language_10137748"
+  },
+  {
+    "id": "p_matchgamechallengeresultview_txt_score",
+    "lang": "language_10137749"
+  },
+  {
+    "id": "p_v4a0_candy_skinpanelview_txt_desc",
+    "lang": "language_10137750"
+  },
+  {
+    "id": "p_v4a0_candy_skinpanelview_txt_name",
+    "lang": "language_10137701"
+  },
+  {
+    "id": "p_v4a0_candy_skinpanelview_txt_name2",
+    "lang": "language_10005352"
+  },
+  {
+    "id": "p_fightbreakthroughqteview_txt_title",
+    "lang": "language_10086472"
+  },
+  {
+    "id": "p_fightbreakthroughtipsview_txt_title",
+    "lang": "language_10137213"
+  },
+  {
+    "id": "p_fightbreakthroughtipsview_txt_title_1",
+    "lang": "language_10137214"
+  },
+  {
+    "id": "p_decoratebundletype2_txt_desc",
+    "lang": "language_10137751"
+  },
+  {
+    "id": "p_decoratebundletype1_txt_desc",
+    "lang": "language_10137752"
+  },
+  {
+    "id": "p_v4a0_37stonegift_panelview_txt_claim",
+    "lang": "language_10030183"
+  },
+  {
+    "id": "p_v4a0_37stonegift_panelview_txt_use",
+    "lang": "language_10030390"
+  },
+  {
+    "id": "p_v4a0_rolestorygameview_txt_review",
+    "lang": "language_10137753"
+  },
+  {
+    "id": "p_assistrolebadgeview_txt_Title",
+    "lang": "language_10137754"
+  },
+  {
+    "id": "p_autochessleaderselectview_title1",
+    "lang": "language_10137755"
+  },
+  {
+    "id": "p_autochessleaderselectview_title2",
+    "lang": "language_10100364"
+  },
+  {
+    "id": "p_autochessleaderselectview_txt_tips",
+    "lang": "language_10137756"
+  },
+  {
+    "id": "p_autochessleaderselectview_txt_start",
+    "lang": "language_10043246"
+  },
+  {
+    "id": "p_autochessleaderselectview_losestreak_tip",
+    "lang": "language_10137757"
+  },
+  {
+    "id": "p_autochessadventureview_txt_Title_1",
+    "lang": "language_10137758"
+  },
+  {
+    "id": "p_autochessadventureview_Level",
+    "lang": "language_10137759"
+  },
+  {
+    "id": "p_autochessadventureview_txt_effect",
+    "lang": "language_10137760"
+  },
+  {
+    "id": "p_autochessadventureview_txt_unEffect",
+    "lang": "language_10137761"
+  },
+  {
+    "id": "p_v4a0_candyoncepanelview_txt_reward7",
+    "lang": "language_10137762"
+  },
+  {
+    "id": "p_matchgameherogroupview_txt_recommend",
+    "lang": "language_10137763"
+  },
+  {
+    "id": "p_matchgameherogroupview_txt_teamhp",
+    "lang": "language_10137764"
+  },
+  {
+    "id": "p_matchgameherogroupview_Text",
+    "lang": "language_10137765"
+  },
+  {
+    "id": "p_matchgameresultview_txt_role",
+    "lang": "language_10137766"
+  },
+  {
+    "id": "p_matchgameresultview_txt_talent",
+    "lang": "language_10071252"
+  },
+  {
+    "id": "p_matchgameresultview_txt_herogroup",
+    "lang": "language_10137767"
+  },
+  {
+    "id": "p_v4a0_hongnujianlevelview_txt_desc",
+    "lang": "language_10135473"
+  },
+  {
+    "id": "p_settingscurrencyview_txt_title",
+    "lang": "language_10137768"
+  },
+  {
+    "id": "p_settingscurrencyview_txt_title_1",
+    "lang": "language_10137769"
+  },
+  {
+    "id": "p_settingscurrencyview_txt_title_2",
+    "lang": "language_10137770"
+  },
+  {
+    "id": "p_settingscurrencyview_txt_title_3",
+    "lang": "language_10137771"
+  },
+  {
+    "id": "p_settingscurrencyview_txt_tips",
+    "lang": "language_10137772"
+  },
+  {
+    "id": "p_storeskingoodsview2_txt_total",
+    "lang": "language_10137773"
+  },
+  {
+    "id": "p_storeskingoodsview2_txt_desc",
+    "lang": "language_10137774"
+  },
+  {
+    "id": "p_settingsaccountview_name2",
+    "lang": "language_10137775"
+  },
+  {
+    "id": "p_settingsaccountview_name2_enter",
+    "lang": "language_10137776"
+  },
+  {
+    "id": "p_characterswitchview_txt_desc",
+    "lang": "language_10137777"
+  },
+  {
+    "id": "handbookskin_festival_Halloween",
+    "lang": "language_10131945"
+  },
+  {
+    "id": "p_matchgamechallengemapview_txt_open",
+    "lang": "language_10137778"
+  },
+  {
+    "id": "p_matchgamechallengemapview_txt_enter",
+    "lang": "language_10137723"
+  },
+  {
+    "id": "p_matchgamechallengemapview_txt_spreward",
+    "lang": "language_10137779"
+  },
+  {
+    "id": "p_matchgamecharacterview_txt_develop",
+    "lang": "language_10137713"
+  },
+  {
+    "id": "p_matchgamecharacterview_txt_talent",
+    "lang": "language_10137714"
+  },
+  {
+    "id": "p_matchgamefightview_txt",
+    "lang": "language_10137780"
+  },
+  {
+    "id": "p_v4a0_dungeonbookview_txt_book",
+    "lang": "language_10137781"
+  },
+  {
+    "id": "p_v4a0_dungeonbookview_txt_name",
+    "lang": "language_10137782"
+  },
+  {
+    "id": "p_settingsdelunusedresview_txt",
+    "lang": "language_10137783"
+  },
+  {
+    "id": "p_v4a0_candymainview_#go_summontips",
+    "lang": "language_10137784"
+  },
+  {
+    "id": "p_v4a0_candymainview_txt_title",
+    "lang": "language_10137785"
+  },
+  {
+    "id": "p_v4a0_candymainview_txt_desc",
+    "lang": "language_10137786"
+  },
+  {
+    "id": "p_college_rolerecruitview_txt_Title",
+    "lang": "language_10137670"
+  },
+  {
+    "id": "p_college_rolegainview_txt_Title",
+    "lang": "language_10137787"
+  },
+  {
+    "id": "p_college_currencytipsview_txt_Desc",
+    "lang": "language_10137788"
+  },
+  {
+    "id": "p_characterskingainview_cn",
+    "lang": "language_10137789"
+  },
+  {
+    "id": "p_mainsceneskinmaterialtipview_txt_empty",
+    "lang": "language_10137790"
+  },
+  {
+    "id": "p_decoratestoreitem_txt_empty",
+    "lang": "language_10090101"
+  },
+  {
+    "id": "p_autochessmallview_txt_event",
+    "lang": "language_10137791"
+  },
+  {
+    "id": "p_v4a0_concert_cocoonofmyths_desc",
+    "lang": "language_10137792"
+  },
+  {
+    "id": "p_matchgamerewardview_txt_skin",
+    "lang": "language_10137793"
+  },
+  {
+    "id": "p_matchgamerewardview_txt_name",
+    "lang": "language_10137794"
+  },
+  {
+    "id": "p_bpface_skinfestivalview2_txt_click",
+    "lang": "language_10137795"
+  },
+  {
+    "id": "p_decoratestoregoodsview_txt_title",
+    "lang": "language_10137796"
+  },
+  {
+    "id": "p_matchgameherogroupview_talenttips",
+    "lang": "language_10137797"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text",
+    "lang": "language_10137798"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (3)",
+    "lang": "language_10137799"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (1)",
+    "lang": "language_10137800"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (2)",
+    "lang": "language_10137801"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (6)",
+    "lang": "language_10137802"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (5)",
+    "lang": "language_10137803"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (7)",
+    "lang": "language_10137804"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (4)",
+    "lang": "language_10137805"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (8)",
+    "lang": "language_10137258"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (11)",
+    "lang": "language_10137806"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (9)",
+    "lang": "language_10137260"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (12)",
+    "lang": "language_10137807"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (10)",
+    "lang": "language_10137808"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp1_Text (13)",
+    "lang": "language_10137809"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (1)",
+    "lang": "language_10137810"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (2)",
+    "lang": "language_10137811"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (3)",
+    "lang": "language_10137812"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (4)",
+    "lang": "language_10137813"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (5)",
+    "lang": "language_10137814"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (6)",
+    "lang": "language_10137815"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (7)",
+    "lang": "language_10137816"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (8)",
+    "lang": "language_10137817"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (9)",
+    "lang": "language_10137818"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp2_Text (10)",
+    "lang": "language_10137819"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (2)",
+    "lang": "language_10137820"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (3)",
+    "lang": "language_10137821"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (4)",
+    "lang": "language_10137822"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (5)",
+    "lang": "language_10137823"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (6)",
+    "lang": "language_10137824"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp3_Text (7)",
+    "lang": "language_10137825"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (1)",
+    "lang": "language_10137826"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (2)",
+    "lang": "language_10137827"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (3)",
+    "lang": "language_10137828"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (4)",
+    "lang": "language_10137829"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (5)",
+    "lang": "language_10137830"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (6)",
+    "lang": "language_10137831"
+  },
+  {
+    "id": "p_v4a0_matchgamehelp4_Text (7)",
+    "lang": "language_10137832"
+  },
+  {
+    "id": "p_matchgamecharactergainview_title",
+    "lang": "language_10137833"
+  },
+  {
+    "id": "p_v4a0_concertgameview_txt",
+    "lang": "language_10137834"
+  },
+  {
+    "id": "p_v4a0_deleikehelp1_Text",
+    "lang": "language_10137835"
+  },
+  {
+    "id": "p_v4a0_deleikehelp2_Text",
+    "lang": "language_10137836"
+  },
+  {
+    "id": "p_v4a0_deleikehelp3_Text",
+    "lang": "language_10137837"
+  },
+  {
+    "id": "p_v4a0_deleikehelp4_Text",
+    "lang": "language_10137838"
+  },
+  {
+    "id": "p_v4a0_deleikehelp4_Text (1)",
+    "lang": "language_10137839"
+  },
+  {
+    "id": "p_v4a0_deleikehelp5_Text (1)",
+    "lang": "language_10137840"
+  },
+  {
+    "id": "p_v4a0_deleikehelp5_Text (2)",
+    "lang": "language_10137841"
+  },
+  {
+    "id": "p_matchgamefightview_txt_info",
+    "lang": "language_10137842"
+  },
+  {
+    "id": "p_matchgamefightview_txt_start",
+    "lang": "language_10137843"
+  },
+  {
+    "id": "p_matchgamecharactergainview_txt_title",
+    "lang": "language_10137833"
+  },
+  {
+    "id": "p_matchgamecareertipview_desc2",
+    "lang": "language_10137844"
+  },
+  {
+    "id": "p_characterview_txt_spxiaochunque",
+    "lang": "language_10137845"
+  },
+  {
+    "id": "p_herorecoverytipsview_txt_title",
+    "lang": "language_10137846"
+  },
+  {
+    "id": "p_herorecoverytipsview_txt_title_1",
+    "lang": "language_10137847"
+  },
+  {
+    "id": "p_herorecoverytipsview_txt_Title",
+    "lang": "language_10137848"
+  },
+  {
+    "id": "p_herorecoverytipsview_txt_Tips",
+    "lang": "language_10137849"
+  },
+  {
+    "id": "p_herorecoverywindowview_txt_Tips",
+    "lang": "language_10137850"
+  },
+  {
+    "id": "p_herorecoverywindowview_txt_Title",
+    "lang": "language_10137851"
+  },
+  {
+    "id": "p_v4a0_versionsummonmaershahalfview_txt_name",
+    "lang": "language_10089758"
+  },
+  {
+    "id": "p_v4a0_casualskingift_fullview_txt_desc_overseas1",
+    "lang": "language_10138960"
+  },
+  {
+    "id": "p_v4a0_casualskingift_fullview_txt_desc_overseas2",
+    "lang": "language_10138961"
+  },
+  {
+    "id": "p_v4a0_v4a2_signinview_txt_overseas",
+    "lang": "language_10138962"
+  },
+  {
     "id": "p_v3a9_flappybirdmainview_txt_scoremax_single",
     "lang": "language_90016113"
   },
@@ -30196,16 +31220,16 @@
     "lang": "language_90016108"
   },
   {
-    "id": "handbookskin_festival_Halloween",
-    "lang": "language_10131945"
-  },
-  {
     "id": "p_overseas_txt_review2",
     "lang": "language_90016099"
   },
   {
     "id": "p_scopost_version_task_s02_overseas_tip",
     "lang": "language_10019847"
+  },
+  {
+    "id": "p_CollegeMainView_txt_person_overseas",
+    "lang": "language_90016135"
   },
   {
     "id": "p_SodacheEscapeView_btn_retreat_txt_overseas",

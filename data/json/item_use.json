@@ -190,5 +190,17 @@
     "name": "language_10120588",
     "useType": 2,
     "use_max": 1
+  },
+  {
+    "id": 401,
+    "name": "language_10135399",
+    "useType": 2,
+    "use_max": 1
+  },
+  {
+    "id": 402,
+    "name": "language_10135400",
+    "useType": 2,
+    "use_max": 1
   }
 ]

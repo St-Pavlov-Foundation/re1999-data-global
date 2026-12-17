@@ -25,4 +25,12 @@ function TMPMarkTopHelper.SetTextWithMarksTop(txt, curDesc)
 	end, nil, 0.01)
 end
 
+function TMPMarkTopHelper.create_TMPMarkTopText(srcTxtGo)
+	local item = TMPMarkTopText.New()
+
+	item:init(srcTxtGo)
+
+	return item
+end
+
 return TMPMarkTopHelper

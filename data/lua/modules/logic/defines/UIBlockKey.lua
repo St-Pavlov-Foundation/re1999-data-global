@@ -33,5 +33,6 @@ UIBlockKey.SurvivalBagInfoPart = "SurvivalBagInfoPart"
 UIBlockKey.SurvivalCommon = "SurvivalCommon"
 UIBlockKey.SimpleListComp = "SimpleListComp"
 UIBlockKey.PayFinish = "PayFinish"
+UIBlockKey.Fight_WaitEnterQte = "Fight_WaitEnterQte"
 
 return UIBlockKey

@@ -229,6 +229,8 @@ function FightNameUI:_onLoaded()
 	self:initToughnessIconMgr()
 	self:initYaMiShieldMgr()
 	self:initMeiLeiErMgr()
+	self:initDeLeiKeSliderMgr()
+	self:initSpHNJMgr()
 
 	self._opContainerGO = gohelper.findChild(self._uiGO, "layout/top/op")
 	self._opContainerTr = self._opContainerGO.transform
@@ -412,6 +414,16 @@ function FightNameUI:initMeiLeiErMgr()
 	self.meiLeiErMgr = self:newClass(FightNameUIMeiLeiErMgr, self.entity, self._uiGO)
 end
 
+function FightNameUI:initDeLeiKeSliderMgr()
+	self.deLeiKeSliderMgr = self:newClass(FightNameUIDeLeiKeSliderMgr, self.entity, self._uiGO)
+end
+
+function FightNameUI:initSpHNJMgr()
+	self.spHNJMgr = FightNameUISpHNJMgr.New()
+
+	self.spHNJMgr:init(self.entity, self._uiGO)
+end
+
 function FightNameUI:initStressMgr()
 	local entityMo = self.entity:getMO()
 
@@ -462,6 +474,12 @@ function FightNameUI:onDestructor()
 		self.rouge2RevivalComp:beforeDestroy()
 
 		self.rouge2RevivalComp = nil
+	end
+
+	if self.spHNJMgr then
+		self.spHNJMgr:dispose()
+
+		self.spHNJMgr = nil
 	end
 
 	self.buffMgr:beforeDestroy()
@@ -595,6 +613,10 @@ function FightNameUI:_updateFollow(unitSpine)
 			self._uiFollower:Set(unitCamera, uiCamera, plane, self.entity.go.transform, 0 + worldOffsetX - 5, 0, 0, uiOffsetX, uiOffsetY + 15)
 		else
 			self._uiFollower:Set(unitCamera, uiCamera, plane, hangPointGO.transform, 0 + worldOffsetX, boxHeight + spineY - middleY + worldOffsetY * scaleY, 0, uiOffsetX, uiOffsetY + 15)
+
+			if self.entity and self.entity.entityData and self.entity.entityData.skin == 630414 then
+				self._uiFollower:Set(unitCamera, uiCamera, plane, hangPointGO.transform, 0 + worldOffsetX, 1.5102339267731, 0, uiOffsetX, uiOffsetY + 15)
+			end
 		end
 	end
 

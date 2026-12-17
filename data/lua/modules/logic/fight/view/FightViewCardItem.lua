@@ -52,6 +52,10 @@ function FightViewCardItem:init(go)
 		self.skillIconBg[i] = obj
 		self.highlightEffect[i] = gohelper.findChild(lvGO, "#pc_highlighted")
 
+		if i == 0 then
+			self.goHeDuoNieRoot = gohelper.findChild(lvGO, "go_heduonie")
+		end
+
 		if self.useSkin == 672802 then
 			recthelper.setAnchorX(lvImgComp.transform, 0)
 		end
@@ -228,7 +232,6 @@ function FightViewCardItem:init(go)
 	self.go3_7Rouge2FuMo = gohelper.findChild(go, "3_7rouge2fumo")
 	self.xingtiTxt = gohelper.findChildText(go, "txt_xingti")
 	self.xingtiGo = self.xingtiTxt.gameObject
-	self.goHeDuoNieRoot = gohelper.findChild(self.go, "go_heduonie")
 	self.alfLoadStatus = FightViewCardItem.AlfLoadStatus.None
 	self.useCardCopyLoadStatus = FightViewCardItem.AlfLoadStatus.None
 
@@ -736,8 +739,15 @@ end
 
 function FightViewCardItem:onLoadHeDuoNieUiDone()
 	local prefab = self.heDuoNieUiLoader:getFirstAssetItem():GetResource()
+	local parent = self.goHeDuoNieRoot
 
-	self.goHeDuoNieUi = gohelper.clone(prefab, self.goHeDuoNieRoot)
+	if not parent then
+		logError("he duo nie root not exist")
+
+		parent = self.go
+	end
+
+	self.goHeDuoNieUi = gohelper.clone(prefab, parent)
 	self.heDuoNieAnimator = ZProj.ProjAnimatorPlayer.Get(self.goHeDuoNieUi)
 	self.heDuoNie_GoLockBg = gohelper.findChild(self.goHeDuoNieUi, "root/go_bg/lock")
 	self.heDuoNie_GoUnlockBg = gohelper.findChild(self.goHeDuoNieUi, "root/go_bg/unlock")

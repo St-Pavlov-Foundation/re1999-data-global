@@ -781,6 +781,20 @@ function SDKMgr:setShareEnabled(enabled)
 	end
 end
 
+function SDKMgr:switchVulkan(enabled)
+	if BootNativeUtil.isAndroid() then
+		self.csharpInst:CallVoidFuncWithParams("switchVulkan", enabled)
+	end
+end
+
+function SDKMgr:isVulkanEnable()
+	if BootNativeUtil.isAndroid() then
+		return self.csharpInst:isVulkanEnable()
+	end
+
+	return false
+end
+
 SDKMgr.instance = SDKMgr.New()
 
 return SDKMgr

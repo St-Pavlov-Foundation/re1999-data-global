@@ -7,7 +7,8 @@
     "textfontasset1": "regular.ttf",
     "textfontasset2": "regular.ttf",
     "syst_cn_h": "syst_cn_h_en",
-    "syst_cn_b": "syst_cn_b_en"
+    "syst_cn_b": "syst_cn_b_en",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_en"
   },
   {
     "shortcuts": "jp",
@@ -17,7 +18,8 @@
     "textfontasset1": "japan.otf",
     "textfontasset2": "japankot.otf",
     "syst_cn_h": "syst_cn_h_jp",
-    "syst_cn_b": "syst_cn_b_jp"
+    "syst_cn_b": "syst_cn_b_jp",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_jp"
   },
   {
     "shortcuts": "zh",
@@ -27,7 +29,8 @@
     "textfontasset1": "hwzs.ttf",
     "textfontasset2": "hkxzyt.ttf",
     "syst_cn_h": "syst_cn_h",
-    "syst_cn_b": "syst_cn_b"
+    "syst_cn_b": "syst_cn_b",
+    "syst_overseas_kr_cardtitle": "syst_cn_b"
   },
   {
     "shortcuts": "kr",
@@ -37,7 +40,8 @@
     "textfontasset1": "korea.ttf",
     "textfontasset2": "korea.ttf",
     "syst_cn_h": "syst_cn_h_kr",
-    "syst_cn_b": "syst_cn_b_kr"
+    "syst_cn_b": "syst_cn_b_kr",
+    "syst_overseas_kr_cardtitle": "koreapro"
   },
   {
     "shortcuts": "thai",
@@ -47,7 +51,8 @@
     "textfontasset1": "thaittf.ttf",
     "textfontasset2": "thaittf.ttf",
     "syst_cn_h": "syst_cn_h_thai",
-    "syst_cn_b": "syst_cn_b_thai"
+    "syst_cn_b": "syst_cn_b_thai",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_thai"
   },
   {
     "shortcuts": "tw",
@@ -57,7 +62,8 @@
     "textfontasset1": "hwzs.ttf",
     "textfontasset2": "hwzs.ttf",
     "syst_cn_h": "syst_cn_h_tw",
-    "syst_cn_b": "syst_cn_b_tw"
+    "syst_cn_b": "syst_cn_b_tw",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_tw"
   },
   {
     "shortcuts": "de",
@@ -67,7 +73,8 @@
     "textfontasset1": "hwzs.ttf",
     "textfontasset2": "hwzs.ttf",
     "syst_cn_h": "syst_cn_h_de",
-    "syst_cn_b": "syst_cn_b_de"
+    "syst_cn_b": "syst_cn_b_de",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_de"
   },
   {
     "shortcuts": "fr",
@@ -77,6 +84,7 @@
     "textfontasset1": "hwzs.ttf",
     "textfontasset2": "hwzs.ttf",
     "syst_cn_h": "syst_cn_h_fr",
-    "syst_cn_b": "syst_cn_b_fr"
+    "syst_cn_b": "syst_cn_b_fr",
+    "syst_overseas_kr_cardtitle": "syst_cn_b_fr"
   }
 ]

@@ -15,7 +15,9 @@ function ActivityType101Config:reqConfigNames()
 		"activity101_sp_bonus",
 		"v2a1_activity101_moonfestivalsign",
 		"linkage_activity",
-		"activity101_festival_const"
+		"activity101_festival_const",
+		"dialogue_const",
+		"dialogue_text"
 	}
 end
 
@@ -36,6 +38,8 @@ function ActivityType101Config:onConfigLoaded(configName, configTable)
 		self.__linkage_activity = nil
 
 		self:__linkageActivity()
+	elseif configName == "dialogue_text" then
+		self:__dialogueTextActivity()
 	end
 end
 
@@ -289,6 +293,63 @@ end
 
 function ActivityType101Config:getDoubleDanActId()
 	return ActivityConfig.instance:getConstAsNum(8, 13311)
+end
+
+function ActivityType101Config:getSixStarGiftActId()
+	local actIds = ActivityConfig.instance:getConstAsNumList(40000, "#", {})
+	local actId1 = actIds[1] or 14032
+	local actId2 = actIds[2]
+
+	return actId1, actId2
+end
+
+function ActivityType101Config:getCasualSkinGiftActId()
+	return ActivityConfig.instance:getConstAsNum(40001, 14034)
+end
+
+function ActivityType101Config:getLinkGiftActId()
+	return ActivityConfig.instance:getConstAsNum(41002, 14115)
+end
+
+function ActivityType101Config:getActivitySignInDialogMos(actId, type)
+	local mos = self._dialogTextDict and self._dialogTextDict[actId]
+
+	if not mos then
+		return
+	end
+
+	return mos[type]
+end
+
+function ActivityType101Config:__dialogueTextActivity()
+	self._dialogTextDict = {}
+
+	for _, co in ipairs(lua_dialogue_text.configList) do
+		if not self._dialogTextDict[co.actId] then
+			self._dialogTextDict[co.actId] = {}
+		end
+
+		if not string.nilorempty(co.condition) then
+			local mo = {}
+
+			mo.co = co
+
+			local condition = string.splitToNumber(co.condition, "#")
+			local type = condition[1]
+
+			mo.condition = condition
+
+			if not self._dialogTextDict[co.actId][type] then
+				self._dialogTextDict[co.actId][type] = {}
+			end
+
+			table.insert(self._dialogTextDict[co.actId][type], mo)
+		end
+	end
+end
+
+function ActivityType101Config:getActivitySignInDialogConst(id)
+	return lua_dialogue_const.configDict[id]
 end
 
 ActivityType101Config.instance = ActivityType101Config.New()

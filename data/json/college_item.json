@@ -1,0 +1,42 @@
+[
+  {
+    "id": 4001001,
+    "name": "language_10135168",
+    "desc": "language_10135169",
+    "icon": "college_currencyicon_4",
+    "max": 25,
+    "type": 1
+  },
+  {
+    "id": 4002001,
+    "name": "language_10135170",
+    "desc": "language_10135171",
+    "icon": "college_currencyicon_1",
+    "max": 50000,
+    "type": 2
+  },
+  {
+    "id": 4002002,
+    "name": "language_10135172",
+    "desc": "language_10135173",
+    "icon": "college_currencyicon_2",
+    "max": 25000,
+    "type": 2
+  },
+  {
+    "id": 4002003,
+    "name": "language_10135174",
+    "desc": "language_10135175",
+    "icon": "college_currencyicon_3",
+    "max": 5000,
+    "type": 2
+  },
+  {
+    "id": 4003001,
+    "name": "language_10135176",
+    "desc": "language_10135177",
+    "icon": "college_currencyicon_5",
+    "max": 999,
+    "type": 3
+  }
+]

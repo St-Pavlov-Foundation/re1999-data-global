@@ -1,0 +1,210 @@
+[
+  {
+    "id": 4020001,
+    "name": "language_10000321",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_11",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_wrt"
+  },
+  {
+    "id": 4020002,
+    "name": "language_10134671",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_1",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_aisilin"
+  },
+  {
+    "id": 4020003,
+    "name": "language_10134672",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_2",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_ximiusi"
+  },
+  {
+    "id": 4020004,
+    "name": "language_10101788",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_12",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_falangyan"
+  },
+  {
+    "id": 4020005,
+    "name": "language_10134669",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_3",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_bozedi"
+  },
+  {
+    "id": 4020006,
+    "name": "language_10134674",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_4",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_helilian"
+  },
+  {
+    "id": 4020007,
+    "name": "language_10134673",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_5",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_alian"
+  },
+  {
+    "id": 4020008,
+    "name": "language_10120028",
+    "type": "unique",
+    "rarity": 3,
+    "avatar": "headicon_small_13",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xranong"
+  },
+  {
+    "id": 4021001,
+    "name": "language_10135150",
+    "type": "npc",
+    "rarity": 1,
+    "avatar": "headicon_small_15",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021002,
+    "name": "language_10135151",
+    "type": "npc",
+    "rarity": 1,
+    "avatar": "headicon_small_17",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021003,
+    "name": "language_10135152",
+    "type": "npc",
+    "rarity": 1,
+    "avatar": "headicon_small_16",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021004,
+    "name": "language_10135153",
+    "type": "npc",
+    "rarity": 1,
+    "avatar": "headicon_small_14",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021005,
+    "name": "language_10135154",
+    "type": "npc",
+    "rarity": 1,
+    "avatar": "headicon_small_14",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021006,
+    "name": "language_10135155",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_16",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021007,
+    "name": "language_10135156",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_14",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021008,
+    "name": "language_10135157",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_16",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021009,
+    "name": "language_10135158",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_17",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021010,
+    "name": "language_10135159",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_15",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021011,
+    "name": "language_10135160",
+    "type": "npc",
+    "rarity": 2,
+    "avatar": "headicon_small_17",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021012,
+    "name": "language_10135161",
+    "type": "npc",
+    "rarity": 3,
+    "avatar": "headicon_small_16",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021013,
+    "name": "language_10135162",
+    "type": "npc",
+    "rarity": 3,
+    "avatar": "headicon_small_17",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021014,
+    "name": "language_10135163",
+    "type": "npc",
+    "rarity": 3,
+    "avatar": "headicon_small_15",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4021015,
+    "name": "language_10135164",
+    "type": "npc",
+    "rarity": 3,
+    "avatar": "headicon_small_14",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  },
+  {
+    "id": 4021016,
+    "name": "language_10135165",
+    "type": "npc",
+    "rarity": 3,
+    "avatar": "headicon_small_15",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4022001,
+    "name": "language_10135166",
+    "type": "unique",
+    "rarity": 1,
+    "avatar": "headicon_small_16",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_man"
+  },
+  {
+    "id": 4022002,
+    "name": "language_10135167",
+    "type": "unique",
+    "rarity": 1,
+    "avatar": "headicon_small_14",
+    "pieceAsset": "v4a0_m_s08_hddt_qz_xt_woman"
+  }
+]

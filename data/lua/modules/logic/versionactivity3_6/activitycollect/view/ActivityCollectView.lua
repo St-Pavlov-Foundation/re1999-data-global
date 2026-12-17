@@ -335,6 +335,9 @@ function ActivityCollectView:_refreshAct1Time()
 	local co = ActivityCollectConfig.instance:getPublicityCfg(1, self._actId)
 
 	if not co or not co.activityId or LuaUtil.isEmptyStr(co.activityId) then
+		gohelper.setActive(self._goact1opentime, false)
+		gohelper.setActive(self._goact1limittime, false)
+
 		return
 	end
 
@@ -387,6 +390,9 @@ function ActivityCollectView:_refreshAct2Time()
 	local co = ActivityCollectConfig.instance:getPublicityCfg(2, self._actId)
 
 	if not co or not co.activityId or co.activityId == 0 then
+		gohelper.setActive(self._goact2opentime, false)
+		gohelper.setActive(self._goact2limittime, false)
+
 		return
 	end
 

@@ -173,7 +173,7 @@ function AutoChessWarnUpView:refreshUI()
 			end
 		end
 	elseif self.index == 4 then
-		local chesCfg = AutoChessConfig.instance:getChessCfg(self.bossId)
+		local chesCfg = AutoChessConfig.instance:getChessCfgAnyway(self.bossId)
 		local meshComp = MonoHelper.addNoUpdateLuaComOnceToGo(self._goBMesh, AutoChessMeshComp)
 
 		meshComp:setData(chesCfg.image, true)
@@ -198,8 +198,6 @@ function AutoChessWarnUpView:_checkCardpack(cardpackId)
 		index = checkIndex,
 		configs = self.cardpackCfgs
 	}
-
-	ViewMgr.instance:openView(ViewName.AutoChessCardpackInfoView, param)
 end
 
 return AutoChessWarnUpView

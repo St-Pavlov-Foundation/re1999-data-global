@@ -1,0 +1,197 @@
+[
+  {
+    "id": 117409001,
+    "activeSkill": "117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117409002,
+    "activeSkill": "117407203#117407100",
+    "passiveSkill": "117408401"
+  },
+  {
+    "id": 117409003,
+    "activeSkill": "117407203#117407100",
+    "passiveSkill": "117408401"
+  },
+  {
+    "id": 117401101,
+    "activeSkill": "117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401102,
+    "activeSkill": "117407101#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401103,
+    "activeSkill": "117407102#117407200",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401104,
+    "activeSkill": "117407202#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401105,
+    "activeSkill": "117407601#117407200",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401106,
+    "activeSkill": "117407702#117407203#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401107,
+    "activeSkill": "117407601#117407202#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401201,
+    "activeSkill": "117407400",
+    "passiveSkill": "117408301"
+  },
+  {
+    "id": 117401202,
+    "activeSkill": "117407400",
+    "passiveSkill": "117408302"
+  },
+  {
+    "id": 117401203,
+    "activeSkill": "117407402#117407100",
+    "passiveSkill": "117408302"
+  },
+  {
+    "id": 117401204,
+    "activeSkill": "117407403#117407400",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401205,
+    "activeSkill": "117407402#117407400",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401206,
+    "activeSkill": "117407400",
+    "passiveSkill": "117408303"
+  },
+  {
+    "id": 117401207,
+    "activeSkill": "117407400",
+    "passiveSkill": "117408302"
+  },
+  {
+    "id": 117401208,
+    "activeSkill": "117407400",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401209,
+    "activeSkill": "117407400",
+    "passiveSkill": "117408303"
+  },
+  {
+    "id": 117401301,
+    "activeSkill": "117407301#117407100",
+    "passiveSkill": "117408101"
+  },
+  {
+    "id": 117401302,
+    "activeSkill": "117407100",
+    "passiveSkill": "117408101#117408201"
+  },
+  {
+    "id": 117401303,
+    "activeSkill": "117407300",
+    "passiveSkill": "117408102"
+  },
+  {
+    "id": 117401304,
+    "activeSkill": "117407303#117407300",
+    "passiveSkill": "117408103"
+  },
+  {
+    "id": 117401305,
+    "activeSkill": "117407303#117407300",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401306,
+    "activeSkill": "117407304#117407100",
+    "passiveSkill": "117408201"
+  },
+  {
+    "id": 117401401,
+    "activeSkill": "117407501#117407201#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401402,
+    "activeSkill": "117407502#117407201#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401403,
+    "activeSkill": "117407202#117407500",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401404,
+    "activeSkill": "117407501#117407400",
+    "passiveSkill": "117408303"
+  },
+  {
+    "id": 117401405,
+    "activeSkill": "117407501#117407401#117407100",
+    "passiveSkill": "117408303"
+  },
+  {
+    "id": 117401501,
+    "activeSkill": "117407601#117407400",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401502,
+    "activeSkill": "117407702#117407400",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401503,
+    "activeSkill": "117407501#117407300",
+    "passiveSkill": "117408102"
+  },
+  {
+    "id": 117401504,
+    "activeSkill": "117407502#117407401#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401505,
+    "activeSkill": "117407602#117407703#117407100",
+    "passiveSkill": ""
+  },
+  {
+    "id": 117401506,
+    "activeSkill": "117407602#117407303#117407300",
+    "passiveSkill": "117408201#117408104"
+  },
+  {
+    "id": 117402001,
+    "activeSkill": "117409101#117409102#117409100",
+    "passiveSkill": "117409401"
+  },
+  {
+    "id": 117402002,
+    "activeSkill": "117409201#117409202#117409200",
+    "passiveSkill": "117409402#117409203#117409204"
+  },
+  {
+    "id": 117402003,
+    "activeSkill": "117409301#117409302#117409303#117409300",
+    "passiveSkill": "117409403#117409304"
+  }
+]

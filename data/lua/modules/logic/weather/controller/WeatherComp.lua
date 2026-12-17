@@ -151,6 +151,10 @@ function WeatherComp:playWeatherVoice(force)
 		return
 	end
 
+	if not ViewHelper.instance:checkViewOnTheTop(ViewName.MainView) then
+		return
+	end
+
 	local prevWeatherVoice = false
 	local curWeatherVoice = false
 	local heroId = self._heroId
@@ -1217,8 +1221,9 @@ function WeatherComp:initRoleParam(targetReport)
 	end
 
 	local hero = HeroModel.instance:getByHeroId(heroId)
+	local isPastSkin = CharacterPastModel.instance:isPastSkin(heroId, skinId)
 
-	if not hero then
+	if not hero and not isPastSkin then
 		return
 	end
 

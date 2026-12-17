@@ -70,5 +70,45 @@
     "desc": "language_10121325",
     "rulesTarget": 1,
     "rules": "1#116390009"
+  },
+  {
+    "id": 1010,
+    "name": "language_10138646",
+    "icon": "1010",
+    "desc": "language_10136582",
+    "rulesTarget": 1,
+    "rules": "6#116400001"
+  },
+  {
+    "id": 1011,
+    "name": "language_10138647",
+    "icon": "1011",
+    "desc": "language_10136583",
+    "rulesTarget": 1,
+    "rules": "1#116400002"
+  },
+  {
+    "id": 1012,
+    "name": "language_10138648",
+    "icon": "1002",
+    "desc": "language_10136584",
+    "rulesTarget": 1,
+    "rules": "1#116400003"
+  },
+  {
+    "id": 1201,
+    "name": "language_10138649",
+    "icon": "1201",
+    "desc": "language_10136585",
+    "rulesTarget": 1,
+    "rules": "1#116400004"
+  },
+  {
+    "id": 1202,
+    "name": "language_10138650",
+    "icon": "1202",
+    "desc": "language_10136586",
+    "rulesTarget": 1,
+    "rules": "1#116400005"
   }
 ]

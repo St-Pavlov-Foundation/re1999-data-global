@@ -11,19 +11,37 @@ function FightWorkTimelineItem:onConstructor(entity, timelineName, fightStepData
 	self.timelineUrl = ResUrl.getSkillTimeline(self.timelineName)
 	self.skillId = self.fightStepData.actId
 
-	FightMsgMgr.sendMsg(FightMsgId.BeforePlayTimeline, self.entity.id, self.skillId, self.fightStepData, self.timelineName)
+	FightMsgMgr.sendMsg(FightMsgId.OnTimelineWorkCreated, self.entity.id, self.skillId, self.fightStepData, self.timelineName)
+end
+
+function FightWorkTimelineItem.getTimelineAssetUrl(timelineName)
+	local path
+
+	path = not GameResMgr.IsFromEditorDir and "rolestimeline" or ResUrl.getSkillTimeline(timelineName)
+
+	return path
 end
 
 function FightWorkTimelineItem:onStart()
 	local entityMo = self.entity and self.entity:getMO()
 	local skin = entityMo and entityMo.skin
 	local flow = self:com_registFlowSequence()
-	local work = FightPreloadOneTimelineRefWork.New(self.timelineName, skin, self)
+	local loaderComp = self:addComponent(FightLoaderComponent)
 
-	flow:addWork(work)
+	flow:registWork(FightWorkTimelineAssetItem, loaderComp, entityMo, self.timelineName, self.fightStepData)
+	flow:registWork(FightWorkFunction, self.setTimelineAsset, self)
 	flow:registFinishCallback(self.onLoadTimelineDone, self)
-	flow:onStart()
+	flow:start()
 	self:cancelFightWorkSafeTimer()
+end
+
+function FightWorkTimelineItem:setTimelineAsset()
+	local url = FightWorkTimelineItem.getTimelineAssetUrl(self.timelineName)
+	local fightAssetItem = FightGameMgr.loaderMgr:getAsset(url)
+
+	if fightAssetItem then
+		self:setTimelineAssetItem(fightAssetItem.assetItem)
+	end
 end
 
 function FightWorkTimelineItem:onLoadTimelineDone()
@@ -36,32 +54,35 @@ function FightWorkTimelineItem:onLoadTimelineDone()
 	FightHelper.logForPCSkillEditor("播放timeline:" .. tostring(self.timelineName))
 
 	local flow = self:com_registFlowSequence()
-	local jsonArr = FightTLHelper.getTLJsonData(self.timelineAssetItem, self.timelineUrl)
 
-	for i = 1, #jsonArr, 2 do
-		local tlType = tonumber(jsonArr[i])
-		local paramList = jsonArr[i + 1]
+	if FightGameMgr.sceneLevelMgr.levelId == 35201 then
+		local jsonArr = FightTLHelper.getTLJsonData(self.timelineAssetItem, self.timelineUrl)
 
-		if tlType == 36 then
-			local param1 = paramList[1]
+		for i = 1, #jsonArr, 2 do
+			local tlType = tonumber(jsonArr[i])
+			local paramList = jsonArr[i + 1]
 
-			if not string.nilorempty(param1) then
-				local arr = string.splitToNumber(param1, ",")
+			if tlType == 36 then
+				local param1 = paramList[1]
 
-				if param1 == "0,0,0" then
-					local config = lua_fight_camera_player_turn_offset.configDict[FightGameMgr.sceneLevelMgr.levelId]
+				if not string.nilorempty(param1) then
+					local arr = string.splitToNumber(param1, ",")
 
-					if config then
-						arr[1] = config.offset[1]
-						arr[2] = config.offset[2]
-						arr[3] = config.offset[3]
+					if param1 == "0,0,0" then
+						local config = lua_fight_camera_player_turn_offset.configDict[FightGameMgr.sceneLevelMgr.levelId]
+
+						if config then
+							arr[1] = config.offset[1]
+							arr[2] = config.offset[2]
+							arr[3] = config.offset[3]
+						end
 					end
+
+					local virsualCamerasGO = CameraMgr.instance:getVirtualCameraGO()
+
+					transformhelper.setLocalPos(virsualCamerasGO.transform, arr[1], arr[2], arr[3])
+					flow:registWork(FightWorkDelayTimer, 0.1)
 				end
-
-				local virsualCamerasGO = CameraMgr.instance:getVirtualCameraGO()
-
-				transformhelper.setLocalPos(virsualCamerasGO.transform, arr[1], arr[2], arr[3])
-				flow:registWork(FightWorkDelayTimer, 0.1)
 			end
 		end
 	end
@@ -280,6 +301,7 @@ end
 
 function FightWorkTimelineItem:onDestructor()
 	FightMsgMgr.sendMsg(FightMsgId.OnTimelineWorkDestroyed, self.entity.id, self.skillId, self.fightStepData, self.timelineName)
+	FightMsgMgr.sendMsg(FightMsgId.ReleasePreloadTimelineAssetByStepId, self.fightStepData.stepUid)
 
 	if FightScene.isLowMemory then
 		FightHelper.clearNoUseEffect()

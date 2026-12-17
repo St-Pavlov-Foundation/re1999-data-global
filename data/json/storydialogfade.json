@@ -482,5 +482,17 @@
   {
     "id": 121,
     "skipvideo": "3_9_activity_04"
+  },
+  {
+    "id": 122,
+    "skipvideo": "4_0_chapter14_01"
+  },
+  {
+    "id": 123,
+    "skipvideo": "4_0_chapter14_02"
+  },
+  {
+    "id": 124,
+    "skipvideo": "4_0_chapter14_03"
   }
 ]

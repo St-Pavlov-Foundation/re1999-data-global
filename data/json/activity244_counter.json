@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "attackerCareer": 4,
+    "defenderCareer": 3,
+    "multiplier": "1.5",
+    "desc": "language_10138656"
+  },
+  {
+    "id": 2,
+    "attackerCareer": 3,
+    "defenderCareer": 2,
+    "multiplier": "1.5",
+    "desc": "language_10138657"
+  },
+  {
+    "id": 3,
+    "attackerCareer": 2,
+    "defenderCareer": 1,
+    "multiplier": "1.5",
+    "desc": "language_10138658"
+  },
+  {
+    "id": 4,
+    "attackerCareer": 1,
+    "defenderCareer": 4,
+    "multiplier": "1.5",
+    "desc": "language_10138659"
+  },
+  {
+    "id": 5,
+    "attackerCareer": 5,
+    "defenderCareer": 6,
+    "multiplier": "1.1",
+    "desc": "language_10138660"
+  },
+  {
+    "id": 6,
+    "attackerCareer": 6,
+    "defenderCareer": 5,
+    "multiplier": "1.1",
+    "desc": "language_10138661"
+  },
+  {
+    "id": 7,
+    "attackerCareer": 4,
+    "defenderCareer": 3,
+    "multiplier": "0.5",
+    "desc": "language_10138662"
+  },
+  {
+    "id": 8,
+    "attackerCareer": 3,
+    "defenderCareer": 5,
+    "multiplier": "0.5",
+    "desc": "language_10138663"
+  },
+  {
+    "id": 9,
+    "attackerCareer": 2,
+    "defenderCareer": 1,
+    "multiplier": "0.5",
+    "desc": "language_10138664"
+  },
+  {
+    "id": 10,
+    "attackerCareer": 1,
+    "defenderCareer": 4,
+    "multiplier": "0.5",
+    "desc": "language_10138665"
+  }
+]

@@ -390,5 +390,29 @@
     "name": "language_10133286",
     "nameEn": "Broadcast to the World",
     "year": ""
+  },
+  {
+    "id": 1034,
+    "type": 2,
+    "order": 0,
+    "name": "language_10137479",
+    "nameEn": "Auguries of Innocence",
+    "year": ""
+  },
+  {
+    "id": 16,
+    "type": 1,
+    "order": 0,
+    "name": "language_10134607",
+    "nameEn": "Pa gur yv y porthaur?",
+    "year": "1935"
+  },
+  {
+    "id": 17,
+    "type": 1,
+    "order": 0,
+    "name": "language_10135408",
+    "nameEn": "Ship of State",
+    "year": "1935"
   }
 ]

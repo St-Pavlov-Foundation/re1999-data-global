@@ -4,14 +4,15 @@ module("modules.configs.excel2json.lua_setting_lang", package.seeall)
 
 local lua_setting_lang = {}
 local fields = {
-	fontasset2 = 4,
 	lang = 2,
+	fontasset2 = 4,
 	syst_cn_h = 7,
+	syst_overseas_kr_cardtitle = 9,
+	textfontasset1 = 5,
+	syst_cn_b = 8,
 	textfontasset2 = 6,
 	shortcuts = 1,
-	textfontasset1 = 5,
-	fontasset1 = 3,
-	syst_cn_b = 8
+	fontasset1 = 3
 }
 local primaryKey = {
 	"shortcuts"

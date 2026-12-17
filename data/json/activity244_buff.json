@@ -1,0 +1,130 @@
+[
+  {
+    "buffId": 117401501,
+    "name": "language_10138766",
+    "buffType": 4,
+    "durationType": "1#1",
+    "buffEffect": "104#4#600",
+    "effect": ""
+  },
+  {
+    "buffId": 117401502,
+    "name": "language_10138767",
+    "buffType": 4,
+    "durationType": "2#3",
+    "buffEffect": "104#4#800",
+    "effect": ""
+  },
+  {
+    "buffId": 117401503,
+    "name": "language_10138768",
+    "buffType": 4,
+    "durationType": "1#1",
+    "buffEffect": "104#2#600",
+    "effect": ""
+  },
+  {
+    "buffId": 117401504,
+    "name": "language_10138769",
+    "buffType": 4,
+    "durationType": "3#3",
+    "buffEffect": "104#2#900",
+    "effect": ""
+  },
+  {
+    "buffId": 117401505,
+    "name": "language_10138770",
+    "buffType": 4,
+    "durationType": "1#1",
+    "buffEffect": "104#3#600",
+    "effect": ""
+  },
+  {
+    "buffId": 117401506,
+    "name": "language_10138771",
+    "buffType": 5,
+    "durationType": "1#1",
+    "buffEffect": "106#4",
+    "effect": ""
+  },
+  {
+    "buffId": 117401507,
+    "name": "language_10138772",
+    "buffType": 5,
+    "durationType": "1#1",
+    "buffEffect": "106#3",
+    "effect": ""
+  },
+  {
+    "buffId": 117400100,
+    "name": "language_10138773",
+    "buffType": 4,
+    "durationType": "0",
+    "buffEffect": "104#4#400",
+    "effect": ""
+  },
+  {
+    "buffId": 117400200,
+    "name": "language_10138774",
+    "buffType": 4,
+    "durationType": "0",
+    "buffEffect": "104#2#400",
+    "effect": ""
+  },
+  {
+    "buffId": 117400300,
+    "name": "language_10138775",
+    "buffType": 4,
+    "durationType": "0",
+    "buffEffect": "104#3#400",
+    "effect": ""
+  },
+  {
+    "buffId": 117400202,
+    "name": "language_10138776",
+    "buffType": 8,
+    "durationType": "1#1",
+    "buffEffect": "112#50",
+    "effect": ""
+  },
+  {
+    "buffId": 117400301,
+    "name": "language_10138777",
+    "buffType": 6,
+    "durationType": "0",
+    "buffEffect": "108#2",
+    "effect": ""
+  },
+  {
+    "buffId": 117400302,
+    "name": "language_10138778",
+    "buffType": 5,
+    "durationType": "0",
+    "buffEffect": "106#1",
+    "effect": ""
+  },
+  {
+    "buffId": 117400303,
+    "name": "language_10138778",
+    "buffType": 5,
+    "durationType": "1#1",
+    "buffEffect": "106#1",
+    "effect": ""
+  },
+  {
+    "buffId": 117400304,
+    "name": "language_10138778",
+    "buffType": 5,
+    "durationType": "1#1",
+    "buffEffect": "106#1",
+    "effect": ""
+  },
+  {
+    "buffId": 117400305,
+    "name": "language_10138778",
+    "buffType": 5,
+    "durationType": "0",
+    "buffEffect": "106#2",
+    "effect": ""
+  }
+]

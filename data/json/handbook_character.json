@@ -40,5 +40,11 @@
     "name": "language_10129215",
     "nameEng": "UNCLASSIFIED",
     "icon": 7
+  },
+  {
+    "id": 8,
+    "name": "language_10137736",
+    "nameEng": "MYTHICAL CREATURES",
+    "icon": 8
   }
 ]

@@ -28,6 +28,14 @@ function MainUISwitchModel:getCurUseUI()
 	return self._curUseUI or self:_getUseUIDefaultId()
 end
 
+function MainUISwitchModel:getCurUseRedDotNewStyle()
+	local switchReddotCo = MainUISwitchConfig.instance:getUIReddotNewStyleCO(self:getCurUseUI())
+
+	if switchReddotCo then
+		return switchReddotCo.style
+	end
+end
+
 function MainUISwitchModel:_getUseUIDefaultId()
 	for _, co in ipairs(lua_scene_ui.configList) do
 		if co.defaultUnlock == 1 then
@@ -72,18 +80,6 @@ function MainUISwitchModel.canJump(itemId)
 	end
 
 	return false
-end
-
-function MainUISwitchModel:getUIReddotType(uiId)
-	local cos = lua_scene_ui_reddot.configDict[uiId]
-
-	if cos then
-		local _, co = next(cos)
-
-		if co then
-			return co.style
-		end
-	end
 end
 
 MainUISwitchModel.instance = MainUISwitchModel.New()

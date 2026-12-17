@@ -1,0 +1,20 @@
+[
+  {
+    "itemId": 410002,
+    "name": "language_10138666",
+    "itemType": "2",
+    "maxNum": 999,
+    "quality": 4,
+    "icon": "410001",
+    "desc": "language_10138667"
+  },
+  {
+    "itemId": 410003,
+    "name": "language_10138668",
+    "itemType": "3",
+    "maxNum": 999,
+    "quality": 3,
+    "icon": "410003",
+    "desc": "language_10138669"
+  }
+]

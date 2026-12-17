@@ -1,0 +1,186 @@
+[
+  {
+    "id": 4031001,
+    "stageId": 4030001,
+    "description": "language_10134724",
+    "maxProgress": 1,
+    "reward": "4003001:1&4002001:1000",
+    "jumpId": "Building#4010001#401008"
+  },
+  {
+    "id": 4031002,
+    "stageId": 4030001,
+    "description": "language_10134725",
+    "maxProgress": 1,
+    "reward": "4002001:1500&4002002:300",
+    "jumpId": "Building#4010004#401008"
+  },
+  {
+    "id": 4031003,
+    "stageId": 4030002,
+    "description": "language_10134726",
+    "maxProgress": 6,
+    "reward": "4003001:1&4002001:1000",
+    "jumpId": "Building#4010004#401008"
+  },
+  {
+    "id": 4031004,
+    "stageId": 4030002,
+    "description": "language_10134727",
+    "maxProgress": 1,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010002#401008"
+  },
+  {
+    "id": 4031005,
+    "stageId": 4030003,
+    "description": "language_10134728",
+    "maxProgress": 1,
+    "reward": "4003001:2&4002001:2000",
+    "jumpId": "Building#4011001#401008"
+  },
+  {
+    "id": 4031006,
+    "stageId": 4030003,
+    "description": "language_10134729",
+    "maxProgress": 2,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010001#401008"
+  },
+  {
+    "id": 4031007,
+    "stageId": 4030004,
+    "description": "language_10134730",
+    "maxProgress": 2,
+    "reward": "4003001:2&4002001:1500",
+    "jumpId": "Building#4010002#401008"
+  },
+  {
+    "id": 4031008,
+    "stageId": 4030004,
+    "description": "language_10134731",
+    "maxProgress": 200,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010002#401008"
+  },
+  {
+    "id": 4031009,
+    "stageId": 4030004,
+    "description": "language_10134732",
+    "maxProgress": 1,
+    "reward": "4002001:4000&4002002:1000",
+    "jumpId": "Building#4011002#401008"
+  },
+  {
+    "id": 4031010,
+    "stageId": 4030004,
+    "description": "language_10134733",
+    "maxProgress": 1,
+    "reward": "4003001:1&4002002:1000",
+    "jumpId": "Building#4010003#401008"
+  },
+  {
+    "id": 4031011,
+    "stageId": 4030005,
+    "description": "language_10134734",
+    "maxProgress": 2,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010004#401008"
+  },
+  {
+    "id": 4031012,
+    "stageId": 4030005,
+    "description": "language_10134735",
+    "maxProgress": 15,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010004#401008"
+  },
+  {
+    "id": 4031013,
+    "stageId": 4030005,
+    "description": "language_10134736",
+    "maxProgress": 1,
+    "reward": "4002001:5000&4002002:2000",
+    "jumpId": "Building#4011003#401008"
+  },
+  {
+    "id": 4031014,
+    "stageId": 4030005,
+    "description": "language_10134737",
+    "maxProgress": 1,
+    "reward": "4002001:1000&4002003:100",
+    "jumpId": "Building#4010005#401008"
+  },
+  {
+    "id": 4031015,
+    "stageId": 4030006,
+    "description": "language_10134738",
+    "maxProgress": 2,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010003#401008"
+  },
+  {
+    "id": 4031016,
+    "stageId": 4030006,
+    "description": "language_10134739",
+    "maxProgress": 1,
+    "reward": "4003001:1",
+    "jumpId": "Building#4011004#401008"
+  },
+  {
+    "id": 4031017,
+    "stageId": 4030006,
+    "description": "language_10134740",
+    "maxProgress": 25,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010004#401008"
+  },
+  {
+    "id": 4031018,
+    "stageId": 4030006,
+    "description": "language_10134741",
+    "maxProgress": 3,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010001#401008"
+  },
+  {
+    "id": 4031019,
+    "stageId": 4030007,
+    "description": "language_10134742",
+    "maxProgress": 2,
+    "reward": "4002001:3000&4002003:300",
+    "jumpId": "Building#4010005#401008"
+  },
+  {
+    "id": 4031020,
+    "stageId": 4030007,
+    "description": "language_10134743",
+    "maxProgress": 1,
+    "reward": "4003001:1",
+    "jumpId": "Building#4011005#401008"
+  },
+  {
+    "id": 4031021,
+    "stageId": 4030007,
+    "description": "language_10134744",
+    "maxProgress": 2000,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010001#401008"
+  },
+  {
+    "id": 4031022,
+    "stageId": 4030007,
+    "description": "language_10134745",
+    "maxProgress": 1000,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010002#401008"
+  },
+  {
+    "id": 4031023,
+    "stageId": 4030007,
+    "description": "language_10134746",
+    "maxProgress": 100,
+    "reward": "4003001:1",
+    "jumpId": "Building#4010003#401008"
+  }
+]

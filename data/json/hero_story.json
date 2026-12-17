@@ -24,7 +24,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 2,
@@ -51,7 +52,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 3,
@@ -78,7 +80,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 4,
@@ -105,7 +108,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 5,
@@ -132,7 +136,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 6,
@@ -159,7 +164,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 7,
@@ -186,7 +192,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 8,
@@ -213,7 +220,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 9,
@@ -240,7 +248,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 10,
@@ -267,7 +276,8 @@
     "mainviewName": "",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 11,
@@ -294,7 +304,8 @@
     "mainviewName": "language_10041624",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 12,
@@ -321,7 +332,8 @@
     "mainviewName": "language_10041623",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 13,
@@ -348,7 +360,8 @@
     "mainviewName": "language_10045760",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 14,
@@ -375,7 +388,8 @@
     "mainviewName": "language_10045761",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 15,
@@ -402,7 +416,8 @@
     "mainviewName": "language_10050439",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 16,
@@ -429,7 +444,8 @@
     "mainviewName": "language_10050441",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 17,
@@ -456,7 +472,8 @@
     "mainviewName": "language_10055309",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 18,
@@ -483,7 +500,8 @@
     "mainviewName": "language_10055310",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 19,
@@ -510,7 +528,8 @@
     "mainviewName": "language_10060911",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 20,
@@ -537,7 +556,8 @@
     "mainviewName": "language_10063894",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 21,
@@ -564,7 +584,8 @@
     "mainviewName": "language_10068190",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 22,
@@ -591,7 +612,8 @@
     "mainviewName": "language_10071478",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 23,
@@ -618,7 +640,8 @@
     "mainviewName": "language_10073125",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 24,
@@ -645,7 +668,8 @@
     "mainviewName": "language_10082395",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 25,
@@ -672,7 +696,8 @@
     "mainviewName": "language_10088911",
     "permanentUnlock": "2#24#1",
     "signature": "",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 26,
@@ -699,7 +724,8 @@
     "mainviewName": "language_10093577",
     "permanentUnlock": "2#24#1",
     "signature": "3037",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 27,
@@ -726,7 +752,8 @@
     "mainviewName": "language_10100277",
     "permanentUnlock": "2#24#1",
     "signature": "3041",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 28,
@@ -753,7 +780,8 @@
     "mainviewName": "language_10107114",
     "permanentUnlock": "2#24#1",
     "signature": "3121",
-    "preStoryId": 305101
+    "preStoryId": 305101,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 29,
@@ -780,7 +808,8 @@
     "mainviewName": "language_10112539",
     "permanentUnlock": "2#24#1",
     "signature": "3084",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 30,
@@ -807,7 +836,8 @@
     "mainviewName": "language_10117477",
     "permanentUnlock": "2#24#1",
     "signature": "3032",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 31,
@@ -834,7 +864,8 @@
     "mainviewName": "language_10124916",
     "permanentUnlock": "2#24#1",
     "signature": "3154",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 32,
@@ -861,7 +892,8 @@
     "mainviewName": "language_10005346",
     "permanentUnlock": "2#24#1",
     "signature": "3020",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
   },
   {
     "id": 33,
@@ -888,6 +920,35 @@
     "mainviewName": "language_10017945",
     "permanentUnlock": "2#24#1",
     "signature": "3054",
-    "preStoryId": 0
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 0
+  },
+  {
+    "id": 34,
+    "chapterId": 0,
+    "unlock": "2#24#0",
+    "bonus": "",
+    "heroName": "language_10097646",
+    "photo": "313402",
+    "cgBg": "313401",
+    "order": 34,
+    "name": "language_10137479",
+    "nameEn": "Auguries of Innocence",
+    "queryVersion": "4.0",
+    "episodeId": 0,
+    "main_pic": "rolestory_img_34",
+    "monster_pic": "",
+    "challengeBonus": "",
+    "activityId": 14028,
+    "activity_pic": "",
+    "cgUnlockEpisodeId": 0,
+    "cgUnlockStoryId": 0,
+    "cgPos": "771.6#-18.4",
+    "cgScale": "1",
+    "mainviewName": "language_10137480",
+    "permanentUnlock": "2#24#1",
+    "signature": "3134",
+    "preStoryId": 0,
+    "cgUnlockGameComplete": 1
   }
 ]

@@ -53,7 +53,7 @@ end
 
 function StoryBranchOptionSpClickSelectItem:_setOptionUnselect()
 	if self._anim then
-		self._anim:SetBool("isUnselect", true)
+		self._anim:SetBool("isSelect", true)
 	end
 end
 

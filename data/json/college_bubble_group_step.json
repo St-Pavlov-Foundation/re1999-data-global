@@ -1,0 +1,782 @@
+[
+  {
+    "groupId": 1,
+    "step": 1,
+    "name": "",
+    "text": "language_10135071",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 2,
+    "name": "",
+    "text": "language_10135072",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 3,
+    "name": "language_10135073",
+    "text": "language_90016139",
+    "actorId": 4021001,
+    "pos": "33.28#-20.69",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 1,
+    "step": 4,
+    "name": "",
+    "text": "language_10135074",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 5,
+    "name": "language_10135073",
+    "text": "language_10135075",
+    "actorId": 4021001,
+    "pos": "33.28#-20.69",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 1,
+    "step": 6,
+    "name": "",
+    "text": "language_10135076",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 7,
+    "name": "",
+    "text": "language_10135077",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 8,
+    "name": "",
+    "text": "language_10135078",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 9,
+    "name": "",
+    "text": "language_10135079",
+    "actorId": 4020002,
+    "pos": "32.96#-21.52",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 1,
+    "step": 10,
+    "name": "language_10135073",
+    "text": "language_10135080",
+    "actorId": 4021001,
+    "pos": "33.28#-20.69",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 1,
+    "step": 11,
+    "name": "",
+    "text": "language_10135081",
+    "actorId": 4020002,
+    "pos": "32.96#-21.52",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 1,
+    "step": 12,
+    "name": "",
+    "text": "language_10135082",
+    "actorId": 4020006,
+    "pos": "32.22#-21.03",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 1,
+    "step": 13,
+    "name": "language_10135073",
+    "text": "language_10135083",
+    "actorId": 4021001,
+    "pos": "33.28#-20.69",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 1,
+    "name": "",
+    "text": "language_10135084",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 2,
+    "step": 2,
+    "name": "",
+    "text": "language_10135085",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 2,
+    "step": 3,
+    "name": "",
+    "text": "language_10135086",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 4,
+    "name": "",
+    "text": "language_10135087",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 2,
+    "step": 5,
+    "name": "",
+    "text": "language_10135088",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 6,
+    "name": "",
+    "text": "language_10135089",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 2,
+    "step": 7,
+    "name": "",
+    "text": "language_10135090",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 8,
+    "name": "",
+    "text": "language_10135091",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 9,
+    "name": "",
+    "text": "language_10135092",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 2,
+    "step": 10,
+    "name": "",
+    "text": "language_10135093",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 11,
+    "name": "",
+    "text": "language_10135094",
+    "actorId": 4020004,
+    "pos": "67.71#-11.88",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 2,
+    "step": 12,
+    "name": "",
+    "text": "language_10135095",
+    "actorId": 4020005,
+    "pos": "66.47#-11.87",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 1,
+    "name": "language_10135096",
+    "text": "language_10135097",
+    "actorId": 4021001,
+    "pos": "48.28#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 2,
+    "name": "language_10135098",
+    "text": "language_10135099",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 3,
+    "step": 3,
+    "name": "language_10135096",
+    "text": "language_10135100",
+    "actorId": 4021001,
+    "pos": "48.28#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 4,
+    "name": "language_10135098",
+    "text": "language_10135101",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 3,
+    "step": 5,
+    "name": "language_10135098",
+    "text": "language_10135102",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 3,
+    "step": 6,
+    "name": "language_10135096",
+    "text": "language_10135103",
+    "actorId": 4021001,
+    "pos": "48.28#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 7,
+    "name": "language_10135098",
+    "text": "language_10135104",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 3,
+    "step": 8,
+    "name": "language_10135096",
+    "text": "language_10135105",
+    "actorId": 4021001,
+    "pos": "48.28#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 9,
+    "name": "language_10135098",
+    "text": "language_10135106",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 3,
+    "step": 10,
+    "name": "language_10135096",
+    "text": "language_10135107",
+    "actorId": 4021001,
+    "pos": "48.28#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 3,
+    "step": 11,
+    "name": "language_10135098",
+    "text": "language_10135108",
+    "actorId": 4021002,
+    "pos": "49.02#-23.9",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 1,
+    "name": "",
+    "text": "language_10135109",
+    "actorId": 4020004,
+    "pos": "48.6#-24.1",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 2,
+    "name": "language_10135096",
+    "text": "language_10135110",
+    "actorId": 4021001,
+    "pos": "48.1#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 4,
+    "step": 3,
+    "name": "language_10135096",
+    "text": "language_10135111",
+    "actorId": 4021001,
+    "pos": "48.1#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 4,
+    "step": 4,
+    "name": "language_10135096",
+    "text": "language_10135112",
+    "actorId": 4021001,
+    "pos": "48.1#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 4,
+    "step": 5,
+    "name": "",
+    "text": "language_10135113",
+    "actorId": 4020005,
+    "pos": "49.1#-23.7",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 6,
+    "name": "",
+    "text": "language_10135114",
+    "actorId": 4020004,
+    "pos": "48.6#-24.1",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 7,
+    "name": "",
+    "text": "language_10135115",
+    "actorId": 4020004,
+    "pos": "48.6#-24.1",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 8,
+    "name": "",
+    "text": "language_10135116",
+    "actorId": 4020005,
+    "pos": "49.1#-23.7",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 9,
+    "name": "",
+    "text": "language_10135117",
+    "actorId": 4020005,
+    "pos": "49.1#-23.7",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 10,
+    "name": "language_10135096",
+    "text": "language_10135118",
+    "actorId": 4021001,
+    "pos": "48.1#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 4,
+    "step": 11,
+    "name": "",
+    "text": "language_10135119",
+    "actorId": 4020004,
+    "pos": "48.6#-24.1",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 4,
+    "step": 12,
+    "name": "language_10135096",
+    "text": "language_10135120",
+    "actorId": 4021001,
+    "pos": "48.1#-24.4",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 5,
+    "step": 1,
+    "name": "language_10134669",
+    "text": "language_10135121",
+    "actorId": -1,
+    "pos": "70.88#-10.5",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 5,
+    "step": 2,
+    "name": "language_10101788",
+    "text": "language_10135122",
+    "actorId": -1,
+    "pos": "70.88#-10.5",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 5,
+    "step": 3,
+    "name": "language_10134674",
+    "text": "language_10135123",
+    "actorId": -1,
+    "pos": "70.88#-10.5",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 6,
+    "step": 1,
+    "name": "",
+    "text": "language_10135124",
+    "actorId": 4020007,
+    "pos": "69.33#-10.91",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 7,
+    "step": 1,
+    "name": "",
+    "text": "language_10135125",
+    "actorId": 4022002,
+    "pos": "40.84#-15.18",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 7,
+    "step": 2,
+    "name": "",
+    "text": "language_10135126",
+    "actorId": 4021012,
+    "pos": "42.62#-14.58",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 8,
+    "step": 1,
+    "name": "",
+    "text": "language_10135127",
+    "actorId": 4022002,
+    "pos": "40.84#-15.18",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 8,
+    "step": 2,
+    "name": "",
+    "text": "language_10135128",
+    "actorId": 4021012,
+    "pos": "42.62#-14.58",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 9,
+    "step": 1,
+    "name": "",
+    "text": "language_10135129",
+    "actorId": 4022002,
+    "pos": "40.84#-15.18",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 9,
+    "step": 2,
+    "name": "",
+    "text": "language_10135130",
+    "actorId": 4021012,
+    "pos": "42.62#-14.58",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 10,
+    "step": 1,
+    "name": "",
+    "text": "language_10135131",
+    "actorId": 4021010,
+    "pos": "42.62#-14.58",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 11,
+    "step": 1,
+    "name": "",
+    "text": "language_10135132",
+    "actorId": 4021016,
+    "pos": "42.68#-12.8",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 11,
+    "step": 2,
+    "name": "",
+    "text": "language_10135133",
+    "actorId": 4021004,
+    "pos": "44.32#-12.43",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 12,
+    "step": 1,
+    "name": "",
+    "text": "language_10135134",
+    "actorId": 4021001,
+    "pos": "42.68#-12.8",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 12,
+    "step": 2,
+    "name": "",
+    "text": "language_10135135",
+    "actorId": 4021008,
+    "pos": "44.32#-12.43",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 13,
+    "step": 1,
+    "name": "",
+    "text": "language_10135136",
+    "actorId": 4021003,
+    "pos": "42.68#-12.8",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 13,
+    "step": 2,
+    "name": "",
+    "text": "language_10135137",
+    "actorId": 4021015,
+    "pos": "44.32#-12.43",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 14,
+    "step": 1,
+    "name": "",
+    "text": "language_10135138",
+    "actorId": 4021006,
+    "pos": "57.39#-18.21",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 14,
+    "step": 2,
+    "name": "",
+    "text": "language_10135139",
+    "actorId": 4021002,
+    "pos": "58.91#-17.75",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 15,
+    "step": 1,
+    "name": "",
+    "text": "language_10135140",
+    "actorId": 4021015,
+    "pos": "57.39#-18.21",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 15,
+    "step": 2,
+    "name": "",
+    "text": "language_10135141",
+    "actorId": 4021004,
+    "pos": "58.91#-17.75",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 16,
+    "step": 1,
+    "name": "",
+    "text": "language_10135142",
+    "actorId": 4021013,
+    "pos": "57.39#-18.21",
+    "position": 1,
+    "chessPosition": -1
+  },
+  {
+    "groupId": 16,
+    "step": 2,
+    "name": "",
+    "text": "language_10135143",
+    "actorId": 4021015,
+    "pos": "58.91#-17.75",
+    "position": 2,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 17,
+    "step": 1,
+    "name": "",
+    "text": "language_10135144",
+    "actorId": 4020005,
+    "pos": "51.61#-24.32",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 18,
+    "step": 1,
+    "name": "",
+    "text": "language_10135145",
+    "actorId": 4020004,
+    "pos": "51.61#-24.32",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 19,
+    "step": 1,
+    "name": "",
+    "text": "language_10135146",
+    "actorId": 4020005,
+    "pos": "51.61#-24.32",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 20,
+    "step": 1,
+    "name": "",
+    "text": "language_10135147",
+    "actorId": 4020004,
+    "pos": "51.61#-24.32",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 21,
+    "step": 1,
+    "name": "",
+    "text": "language_90016138",
+    "actorId": 4020005,
+    "pos": "51.61#-24.32",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 22,
+    "step": 1,
+    "name": "",
+    "text": "language_10135148",
+    "actorId": 4020004,
+    "pos": "65.25#-11.57",
+    "position": 1,
+    "chessPosition": 1
+  },
+  {
+    "groupId": 23,
+    "step": 1,
+    "name": "",
+    "text": "language_10135149",
+    "actorId": 4020004,
+    "pos": "65.25#-11.57",
+    "position": 1,
+    "chessPosition": 1
+  }
+]

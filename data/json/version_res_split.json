@@ -503,7 +503,9 @@
       307901
     ],
     "folderPath": [],
-    "videoPath": [],
+    "videoPath": [
+      "1_4_pv"
+    ],
     "path": [],
     "uiFolder": [
       "ui/viewres/versionactivity_1_4/v1a4_6role",
@@ -771,7 +773,9 @@
       1960308
     ],
     "folderPath": [],
-    "videoPath": [],
+    "videoPath": [
+      "1_9_pv"
+    ],
     "path": [],
     "uiFolder": [
       "ui/viewres/versionactivity_1_9/v1a9_dungeon",
@@ -1429,7 +1433,7 @@
     "uiFolder": [],
     "uiPath": [],
     "packName": "oppartygame",
-    "ignore": 1
+    "ignore": 0
   },
   {
     "id": 30,
@@ -1619,6 +1623,7 @@
     ],
     "guide": [],
     "story": [
+      203100,
       313201,
       313202,
       313203,
@@ -1642,7 +1647,8 @@
     ],
     "folderPath": [],
     "videoPath": [
-      "3_1_pv"
+      "3_1_pv",
+      "v3a1_kv_loop"
     ],
     "path": [],
     "uiFolder": [
@@ -1651,6 +1657,86 @@
     ],
     "uiPath": [],
     "packName": "opveract",
+    "ignore": 0
+  },
+  {
+    "id": 35,
+    "audio": [
+      3320001,
+      3320002,
+      3320003
+    ],
+    "chapter": [
+      32101,
+      32201,
+      32301,
+      32401,
+      32601,
+      32501
+    ],
+    "guide": [],
+    "story": [
+      313401,
+      313402,
+      313403,
+      313404,
+      313405,
+      313406,
+      313411,
+      313407,
+      313408,
+      313409,
+      313410,
+      313501,
+      313509,
+      313502,
+      313510,
+      313503,
+      313504,
+      313511,
+      313505,
+      313506,
+      313507,
+      313508,
+      203200
+    ],
+    "folderPath": [],
+    "videoPath": [
+      "3_2_pv",
+      "v3a2_kv_loop"
+    ],
+    "path": [],
+    "uiFolder": [
+      "ui/viewres/versionactivity_3_2/v3a2_dungeon",
+      "ui/viewres/versionactivity_3_2/v3a2_enter"
+    ],
+    "uiPath": [],
+    "packName": "opveract",
+    "ignore": 0
+  },
+  {
+    "id": 999,
+    "audio": [],
+    "chapter": [],
+    "guide": [],
+    "story": [],
+    "folderPath": [],
+    "videoPath": [
+      "v3a8_kv_loop",
+      "v3a8_kv_open",
+      "v3a9_101Movie",
+      "V3a9_102Movie",
+      "V3a9_103Movie",
+      "V3a9_104Movie",
+      "V3a9_105Movie",
+      "V3a9_106Movie",
+      "V3a9_107Movie",
+      "V3a9_108Movie"
+    ],
+    "path": [],
+    "uiFolder": [],
+    "uiPath": [],
+    "packName": "opvideos",
     "ignore": 0
   },
   {

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1001,
+    "levelTplId": 1,
+    "level": 1,
+    "needItem": "410003#5",
+    "atkAdd": 0,
+    "hpAdd": 0,
+    "defAdd": 0,
+    "healAdd": 0
+  },
+  {
+    "id": 1002,
+    "levelTplId": 1,
+    "level": 2,
+    "needItem": "410003#5",
+    "atkAdd": 8,
+    "hpAdd": 65,
+    "defAdd": 3,
+    "healAdd": 2
+  },
+  {
+    "id": 1003,
+    "levelTplId": 1,
+    "level": 3,
+    "needItem": "410003#10",
+    "atkAdd": 9,
+    "hpAdd": 70,
+    "defAdd": 5,
+    "healAdd": 2
+  },
+  {
+    "id": 1004,
+    "levelTplId": 1,
+    "level": 4,
+    "needItem": "410003#20",
+    "atkAdd": 10,
+    "hpAdd": 75,
+    "defAdd": 6,
+    "healAdd": 2
+  },
+  {
+    "id": 1005,
+    "levelTplId": 1,
+    "level": 5,
+    "needItem": "410003#25",
+    "atkAdd": 12,
+    "hpAdd": 80,
+    "defAdd": 6,
+    "healAdd": 3
+  },
+  {
+    "id": 1006,
+    "levelTplId": 1,
+    "level": 6,
+    "needItem": "410003#35",
+    "atkAdd": 14,
+    "hpAdd": 85,
+    "defAdd": 7,
+    "healAdd": 3
+  },
+  {
+    "id": 1007,
+    "levelTplId": 1,
+    "level": 7,
+    "needItem": "410003#50",
+    "atkAdd": 16,
+    "hpAdd": 90,
+    "defAdd": 7,
+    "healAdd": 3
+  },
+  {
+    "id": 1008,
+    "levelTplId": 1,
+    "level": 8,
+    "needItem": "410003#70",
+    "atkAdd": 17,
+    "hpAdd": 95,
+    "defAdd": 8,
+    "healAdd": 4
+  },
+  {
+    "id": 1009,
+    "levelTplId": 1,
+    "level": 9,
+    "needItem": "410003#85",
+    "atkAdd": 18,
+    "hpAdd": 100,
+    "defAdd": 8,
+    "healAdd": 4
+  },
+  {
+    "id": 1010,
+    "levelTplId": 1,
+    "level": 10,
+    "needItem": "410003#100",
+    "atkAdd": 20,
+    "hpAdd": 110,
+    "defAdd": 8,
+    "healAdd": 4
+  },
+  {
+    "id": 2001,
+    "levelTplId": 2,
+    "level": 1,
+    "needItem": "410003#5",
+    "atkAdd": 0,
+    "hpAdd": 0,
+    "defAdd": 0,
+    "healAdd": 0
+  },
+  {
+    "id": 2002,
+    "levelTplId": 2,
+    "level": 2,
+    "needItem": "410003#5",
+    "atkAdd": 5,
+    "hpAdd": 65,
+    "defAdd": 7,
+    "healAdd": 3
+  },
+  {
+    "id": 2003,
+    "levelTplId": 2,
+    "level": 3,
+    "needItem": "410003#10",
+    "atkAdd": 7,
+    "hpAdd": 70,
+    "defAdd": 7,
+    "healAdd": 3
+  },
+  {
+    "id": 2004,
+    "levelTplId": 2,
+    "level": 4,
+    "needItem": "410003#20",
+    "atkAdd": 8,
+    "hpAdd": 75,
+    "defAdd": 8,
+    "healAdd": 4
+  },
+  {
+    "id": 2005,
+    "levelTplId": 2,
+    "level": 5,
+    "needItem": "410003#25",
+    "atkAdd": 9,
+    "hpAdd": 80,
+    "defAdd": 8,
+    "healAdd": 4
+  },
+  {
+    "id": 2006,
+    "levelTplId": 2,
+    "level": 6,
+    "needItem": "410003#35",
+    "atkAdd": 11,
+    "hpAdd": 85,
+    "defAdd": 9,
+    "healAdd": 4
+  },
+  {
+    "id": 2007,
+    "levelTplId": 2,
+    "level": 7,
+    "needItem": "410003#50",
+    "atkAdd": 12,
+    "hpAdd": 90,
+    "defAdd": 9,
+    "healAdd": 5
+  },
+  {
+    "id": 2008,
+    "levelTplId": 2,
+    "level": 8,
+    "needItem": "410003#70",
+    "atkAdd": 13,
+    "hpAdd": 95,
+    "defAdd": 10,
+    "healAdd": 5
+  },
+  {
+    "id": 2009,
+    "levelTplId": 2,
+    "level": 9,
+    "needItem": "410003#85",
+    "atkAdd": 15,
+    "hpAdd": 100,
+    "defAdd": 10,
+    "healAdd": 5
+  },
+  {
+    "id": 2010,
+    "levelTplId": 2,
+    "level": 10,
+    "needItem": "410003#100",
+    "atkAdd": 17,
+    "hpAdd": 110,
+    "defAdd": 11,
+    "healAdd": 6
+  },
+  {
+    "id": 3001,
+    "levelTplId": 3,
+    "level": 1,
+    "needItem": "410003#5",
+    "atkAdd": 0,
+    "hpAdd": 0,
+    "defAdd": 0,
+    "healAdd": 0
+  },
+  {
+    "id": 3002,
+    "levelTplId": 3,
+    "level": 2,
+    "needItem": "410003#5",
+    "atkAdd": 6,
+    "hpAdd": 80,
+    "defAdd": 6,
+    "healAdd": 7
+  },
+  {
+    "id": 3003,
+    "levelTplId": 3,
+    "level": 3,
+    "needItem": "410003#10",
+    "atkAdd": 8,
+    "hpAdd": 90,
+    "defAdd": 6,
+    "healAdd": 8
+  },
+  {
+    "id": 3004,
+    "levelTplId": 3,
+    "level": 4,
+    "needItem": "410003#20",
+    "atkAdd": 10,
+    "hpAdd": 100,
+    "defAdd": 7,
+    "healAdd": 8
+  },
+  {
+    "id": 3005,
+    "levelTplId": 3,
+    "level": 5,
+    "needItem": "410003#25",
+    "atkAdd": 10,
+    "hpAdd": 120,
+    "defAdd": 7,
+    "healAdd": 9
+  },
+  {
+    "id": 3006,
+    "levelTplId": 3,
+    "level": 6,
+    "needItem": "410003#35",
+    "atkAdd": 12,
+    "hpAdd": 125,
+    "defAdd": 7,
+    "healAdd": 10
+  },
+  {
+    "id": 3007,
+    "levelTplId": 3,
+    "level": 7,
+    "needItem": "410003#50",
+    "atkAdd": 13,
+    "hpAdd": 140,
+    "defAdd": 7,
+    "healAdd": 10
+  },
+  {
+    "id": 3008,
+    "levelTplId": 3,
+    "level": 8,
+    "needItem": "410003#70",
+    "atkAdd": 15,
+    "hpAdd": 155,
+    "defAdd": 9,
+    "healAdd": 11
+  },
+  {
+    "id": 3009,
+    "levelTplId": 3,
+    "level": 9,
+    "needItem": "410003#85",
+    "atkAdd": 15,
+    "hpAdd": 170,
+    "defAdd": 9,
+    "healAdd": 15
+  },
+  {
+    "id": 3010,
+    "levelTplId": 3,
+    "level": 10,
+    "needItem": "410003#100",
+    "atkAdd": 16,
+    "hpAdd": 200,
+    "defAdd": 9,
+    "healAdd": 17
+  }
+]

@@ -4,6 +4,49 @@ module("modules.common.utils.GameUtil", package.seeall)
 
 local GameUtil = {}
 
+function GameUtil.isSymbolChar(ch)
+	if string.nilorempty(ch) then
+		return false
+	end
+
+	local b = string.byte(ch, 1)
+
+	if GameUtil.charsize(b) >= 2 then
+		return false
+	end
+
+	return not string.match(ch, "[%w]")
+end
+
+function GameUtil.setFirstStrSize_overseas(str, size)
+	if string.nilorempty(str) then
+		return ""
+	end
+
+	local totalLen = GameUtil.utf8len(str)
+	local firstCharIdx
+
+	for i = 1, totalLen do
+		local ch = GameUtil.utf8sub(str, i, 1)
+
+		if not GameUtil.isSymbolChar(ch) then
+			firstCharIdx = i
+
+			break
+		end
+	end
+
+	if not firstCharIdx then
+		return str
+	end
+
+	local prefix = firstCharIdx > 1 and GameUtil.utf8sub(str, 1, firstCharIdx - 1) or ""
+	local target = GameUtil.utf8sub(str, firstCharIdx, 1)
+	local suffix = firstCharIdx < totalLen and GameUtil.utf8sub(str, firstCharIdx + 1, totalLen - firstCharIdx) or ""
+
+	return string.format("%s<size=%s>%s</size>%s", prefix, size, target, suffix)
+end
+
 function GameUtil.getBriefName(str, charCount, suffix)
 	if LuaUtil.isEmptyStr(str) then
 		return ""
@@ -59,34 +102,6 @@ function GameUtil.getUCharArrWithoutRichTxt(str)
 			local tag = table.remove(richTags) or ""
 
 			tag = string.gsub(ucharArr[i], "▩", tag)
-
-			if ucharArr[i + 1] then
-				ucharArr[i + 1] = tag .. ucharArr[i + 1]
-
-				table.remove(ucharArr, i)
-			else
-				ucharArr[i] = tag
-			end
-		end
-	end
-
-	return ucharArr
-end
-
-function GameUtil.getUCharArrWithLineFeedWithoutRichTxt(str)
-	local richTags = {}
-
-	str = string.gsub(str, "(<[^>]+>)", function(s)
-		table.insert(richTags, s)
-
-		return "▩"
-	end)
-
-	local ucharArr = LuaUtil.getUCharArrWithLineFeed(str) or {}
-
-	for i = #ucharArr, 1, -1 do
-		if ucharArr[i] == "▩" then
-			local tag = table.remove(richTags) or ""
 
 			if ucharArr[i + 1] then
 				ucharArr[i + 1] = tag .. ucharArr[i + 1]
@@ -362,6 +377,20 @@ function GameUtil.numberDisplay(number)
 	if num <= 99999 then
 		return num
 	elseif num <= 99999999 and num > 99999 then
+		return math.floor(num / 1000) .. "K"
+	else
+		return math.floor(num / 1000000) .. "M"
+	end
+end
+
+function GameUtil.numberDisplayCustom(number, kCount, mCount)
+	local num = tonumber(number)
+	local kStart = 10^kCount - 1
+	local mStart = 10^mCount - 1
+
+	if num <= kStart then
+		return num
+	elseif num <= mStart and kStart < num then
 		return math.floor(num / 1000) .. "K"
 	else
 		return math.floor(num / 1000000) .. "M"
@@ -1197,6 +1226,8 @@ function GameUtil.remap01(value, fromMin, fromMax)
 end
 
 function GameUtil.setFirstStrSize(str, size)
+	do return GameUtil.setFirstStrSize_overseas(str, size) end
+
 	if string.nilorempty(str) then
 		return
 	end
@@ -1347,6 +1378,27 @@ function GameUtil.setTbValue(t, k, ...)
 	end
 
 	return GameUtil.setTbValue(tb, ...)
+end
+
+function GameUtil.listToDict(list, dictKey, usePairs)
+	if type(list) ~= "table" then
+		return nil
+	end
+
+	local func = usePairs and pairs or ipairs
+	local dict = {}
+
+	for k, v in func(list) do
+		if not dictKey or dictKey and type(v) == "table" then
+			local key = dictKey and v[dictKey] or v
+
+			if key ~= nil then
+				dict[key] = k
+			end
+		end
+	end
+
+	return dict
 end
 
 function GameUtil.rpcInfoToMo(info, cls, oldMo)

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "camp": "language_10083505",
+    "location": 1,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 2,
+    "camp": "language_10056564",
+    "location": 2,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 3,
+    "camp": "language_10125503",
+    "location": 3,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 4,
+    "camp": "language_10134684",
+    "location": 4,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 5,
+    "camp": "language_10072903",
+    "location": 5,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 6,
+    "camp": "language_10134685",
+    "location": 6,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  },
+  {
+    "id": 7,
+    "camp": "language_10003456",
+    "location": 7,
+    "textId": 0,
+    "text": "",
+    "unlockId": 0
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "actId": 14228,
+    "id": 1001,
+    "condition": "1",
+    "desc": "language_10138950",
+    "weight": 100
+  },
+  {
+    "actId": 14228,
+    "id": 1002,
+    "condition": "2#11#14212",
+    "desc": "language_10138964",
+    "weight": 100
+  },
+  {
+    "actId": 14228,
+    "id": 1003,
+    "condition": "2",
+    "desc": "language_10138952",
+    "weight": 100
+  },
+  {
+    "actId": 14228,
+    "id": 1004,
+    "condition": "3",
+    "desc": "language_10138953",
+    "weight": 70
+  },
+  {
+    "actId": 14228,
+    "id": 1005,
+    "condition": "3",
+    "desc": "language_10138954",
+    "weight": 30
+  }
+]

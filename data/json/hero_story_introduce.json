@@ -262,5 +262,53 @@
     "name": "language_10122363",
     "resource": "NecrologistStoryTipView2",
     "desc": ""
+  },
+  {
+    "id": 3134001,
+    "name": "language_10038288",
+    "resource": "",
+    "desc": "language_10136261"
+  },
+  {
+    "id": 3134002,
+    "name": "language_10136262",
+    "resource": "",
+    "desc": "language_10136263"
+  },
+  {
+    "id": 3134003,
+    "name": "language_10136264",
+    "resource": "",
+    "desc": "language_10136265"
+  },
+  {
+    "id": 3134004,
+    "name": "language_10136266",
+    "resource": "",
+    "desc": "language_10136267"
+  },
+  {
+    "id": 3134005,
+    "name": "language_10136268",
+    "resource": "",
+    "desc": "language_10136269"
+  },
+  {
+    "id": 3134006,
+    "name": "language_10136270",
+    "resource": "",
+    "desc": "language_10136271"
+  },
+  {
+    "id": 3134007,
+    "name": "language_10136264",
+    "resource": "",
+    "desc": "language_10136265"
+  },
+  {
+    "id": 3134901,
+    "name": "language_10122356",
+    "resource": "",
+    "desc": "language_10136272"
   }
 ]

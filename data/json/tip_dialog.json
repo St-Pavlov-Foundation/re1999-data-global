@@ -4795,5 +4795,104 @@
     "icon": "304701",
     "content": "language_10115825",
     "audio": 0
+  },
+  {
+    "id": 40001,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135292",
+    "audio": 0
+  },
+  {
+    "id": 40001,
+    "stepId": 2,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135293",
+    "audio": 0
+  },
+  {
+    "id": 40002,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135294",
+    "audio": 0
+  },
+  {
+    "id": 40002,
+    "stepId": 2,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135295",
+    "audio": 0
+  },
+  {
+    "id": 40003,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135296",
+    "audio": 0
+  },
+  {
+    "id": 40003,
+    "stepId": 2,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302302",
+    "content": "language_10135297",
+    "audio": 0
+  },
+  {
+    "id": 40004,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135298",
+    "audio": 0
+  },
+  {
+    "id": 40004,
+    "stepId": 2,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135299",
+    "audio": 0
+  },
+  {
+    "id": 40005,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135300",
+    "audio": 0
+  },
+  {
+    "id": 40005,
+    "stepId": 2,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302301",
+    "content": "language_10135301",
+    "audio": 0
+  },
+  {
+    "id": 40006,
+    "stepId": 1,
+    "type": "talk",
+    "pos": "30#-350",
+    "icon": "302311",
+    "content": "language_10135302",
+    "audio": 0
   }
 ]

@@ -83,7 +83,7 @@ function JumpController:jumpToStoreView(jumpParam)
 			table.insert(self.remainViewNames, ViewName.PackageStoreGoodsView)
 		end
 
-		if jumpTab == StoreEnum.StoreId.NewDecorateStore or jumpTab == StoreEnum.StoreId.OldDecorateStore then
+		if jumpTab == StoreEnum.StoreId.NewDecorateStore or jumpTab == StoreEnum.StoreId.OldDecorateStore or jumpTab == StoreEnum.StoreId.SpiritualityDecorateStore then
 			if jumpGoodsId then
 				table.insert(self.remainViewNames, ViewName.DecorateStoreGoodsView)
 			end
@@ -213,6 +213,7 @@ function JumpController:jumpToDungeonViewWithEpisode(jumpParam)
 	table.insert(self.closeViewNames, ViewName.DungeonPuzzleChangeColorView)
 	table.insert(self.closeViewNames, ViewName.InvestigateOpinionView)
 	table.insert(self.closeViewNames, ViewName.InvestigateView)
+	table.insert(self.closeViewNames, ViewName.SonnetInterchapterTaskView)
 
 	for viewName in pairs(ActivityHelper.getJumpNeedCloseViewDict()) do
 		table.insert(self.closeViewNames, viewName)
@@ -363,6 +364,18 @@ end
 
 function JumpController:jumpToHeroGroupPreView(jumpParam)
 	HeroGroupPresetController.instance:openHeroGroupPresetTeamView()
+
+	return JumpEnum.JumpResult.Success
+end
+
+function JumpController:jumpToCollege(jumpParam)
+	if not OpenModel.instance:isFunctionUnlock(OpenEnum.UnlockFunc.College) then
+		GameFacade.showToast(OpenModel.instance:getFuncUnlockDesc(OpenEnum.UnlockFunc.College))
+
+		return JumpEnum.JumpResult.Fail
+	end
+
+	CollegeController.instance:enterCollegeCity()
 
 	return JumpEnum.JumpResult.Success
 end
@@ -741,7 +754,7 @@ function JumpController:jumpToActivityView(jumpParam)
 				VersionActivityDungeonController.instance:openVersionActivityDungeonMapView(VersionActivityEnum.DungeonChapterId.LeiMiTeBei)
 			end
 		end, nil, actId)
-	elseif actId == ActivityEnum.Activity.Work_SignView_1_8 or actId == ActivityEnum.Activity.V3a0_SummerSign or actId == VersionActivity3_1Enum.ActivityId.NationalGift or actId == ActivityEnum.Activity.V2a0_SummerSign or actId == ActivityEnum.Activity.V2a1_MoonFestival or actId == ActivityEnum.Activity.V2a2_RedLeafFestival_PanelView or actId == VersionActivity2_2Enum.ActivityId.LimitDecorate or actId == ActivityEnum.Activity.V2a2_TurnBack_H5 or actId == ActivityEnum.Activity.V2a2_SummonCustomPickNew or actId == ActivityEnum.Activity.V2a3_NewCultivationGift or actId == ActivityEnum.Activity.V2a7_Labor_Sign or actId == ActivityEnum.Activity.V2a9_FreeMonthCard or actId == ActivityEnum.Activity.V2a8_DragonBoat or actId == ActivityEnum.Activity.V3a0_SummerSign or actId == ActivityEnum.Activity.V3a1_AutumnSign or actId == BpModel.instance:getCurVersionOperActId() or actId == NationalGiftModel.instance:getCurVersionActId() then
+	elseif actId == ActivityEnum.Activity.Work_SignView_1_8 or actId == ActivityEnum.Activity.V2a0_SummerSign or actId == ActivityEnum.Activity.V2a1_MoonFestival or actId == ActivityEnum.Activity.V2a2_RedLeafFestival_PanelView or actId == VersionActivity2_2Enum.ActivityId.LimitDecorate or actId == ActivityEnum.Activity.V2a2_TurnBack_H5 or actId == ActivityEnum.Activity.V2a2_SummonCustomPickNew or actId == ActivityEnum.Activity.V2a3_NewCultivationGift or actId == ActivityEnum.Activity.V2a7_Labor_Sign or actId == ActivityEnum.Activity.V2a9_FreeMonthCard or actId == ActivityEnum.Activity.V2a8_DragonBoat or actId == ActivityEnum.Activity.V3a0_SummerSign or actId == ActivityEnum.Activity.V3a1_AutumnSign or actId == BpModel.instance:getCurVersionOperActId() or actId == NationalGiftModel.instance:getCurVersionActId() then
 		if ActivityHelper.getActivityStatus(actId, true) ~= ActivityEnum.ActivityStatus.Normal then
 			return JumpEnum.JumpResult.Fail
 		end
@@ -1323,6 +1336,12 @@ function JumpController:jumpToV3a9BossRush(jumpParam)
 	return JumpEnum.JumpResult.Success
 end
 
+function JumpController:jumpToCandyRoom(jumpParam)
+	ConcertLimitController.instance:openCandyRoomView()
+
+	return JumpEnum.JumpResult.Success
+end
+
 function JumpController:jumpToAct1_5EnterView(jumpParam, paramList)
 	table.insert(self.waitOpenViewNames, ViewName.VersionActivity1_5EnterView)
 	VersionActivity1_5EnterController.instance:openVersionActivityEnterView()
@@ -1570,23 +1589,39 @@ end
 function JumpController:jumpToVersionEnterView(jumpParam)
 	local paramsList = string.splitToNumber(jumpParam, "#")
 	local actId = paramsList[2]
+	local versionActId = actId
 
 	if not actId then
-		local controller = VersionActivityFixedHelper.getVersionActivityEnterController()
-
-		controller.instance:openVersionActivityEnterView()
-
-		return JumpEnum.JumpResult.Success
+		for i = #ActivityEnum.VersionActivityIdList, 1, -1 do
+			versionActId = ActivityEnum.VersionActivityIdList[i]
+		end
 	end
 
-	local version = ActivityHelper.getActivityVersion(actId)
+	if not versionActId then
+		return JumpEnum.JumpResult.Fail
+	end
+
+	local version = ActivityHelper.getActivityVersion(versionActId)
+	local controllerName = string.format("VersionActivity%sEnterController", version)
+	local controller = _G[controllerName]
 
 	if not version then
 		return JumpEnum.JumpResult.Fail
 	end
 
-	local controllerName = string.format("VersionActivity%sEnterController", version)
-	local controller = _G[controllerName] or VersionActivityFixedEnterController
+	if not controller then
+		local enum = VersionActivityFixedHelper.getVersionActivityEnum()
+
+		if enum and enum.ActivityId.EnterView == versionActId then
+			controller = VersionActivityFixedEnterController
+		else
+			local mainVersionEnum = VersionActivityMainFixedHelper.getVersionActivityEnum()
+
+			if mainVersionEnum and mainVersionEnum.ActivityId.EnterView == versionActId then
+				controller = VersionActivityMainFixedEnterController
+			end
+		end
+	end
 
 	if controller then
 		controller.instance:openVersionActivityEnterView(nil, nil, actId)
@@ -2029,6 +2064,13 @@ function JumpController:jumpToMainSwitchView(jumpParam)
 		jumpTabs = jumpTabs
 	}
 
+	if jumpArray[2] == MainEnum.SwitchType.Character then
+		local heroId = jumpArray[3]
+		local skinId = jumpArray[4]
+
+		CharacterSwitchListModel.instance:setJumpShowHeroSkin(heroId, skinId)
+	end
+
 	NavigateButtonsView.homeClick()
 	MainController.instance:openMainThumbnailView(param, true)
 
@@ -2108,7 +2150,9 @@ JumpController.JumpViewToHandleFunc = {
 	[JumpEnum.JumpView.Udimo] = JumpController.jumpToUdimoView,
 	[JumpEnum.JumpView.MainSwitchView] = JumpController.jumpToMainSwitchView,
 	[JumpEnum.JumpView.V3a9BossRush] = JumpController.jumpToV3a9BossRush,
-	[JumpEnum.JumpView.HeroGroupPreView] = JumpController.jumpToHeroGroupPreView
+	[JumpEnum.JumpView.HeroGroupPreView] = JumpController.jumpToHeroGroupPreView,
+	[JumpEnum.JumpView.College] = JumpController.jumpToCollege,
+	[JumpEnum.JumpView.V4a0CandyRoom] = JumpController.jumpToCandyRoom
 }
 JumpController.JumpActViewToHandleFunc = {
 	[JumpEnum.ActIdEnum.V2a4_WuErLiXi] = JumpController.V2a4_WuErLiXi,

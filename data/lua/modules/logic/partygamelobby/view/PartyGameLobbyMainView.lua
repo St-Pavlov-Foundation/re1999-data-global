@@ -88,10 +88,7 @@ end
 function PartyGameLobbyMainView:_editableInitView()
 	self._btntrialplay = gohelper.findChildButtonWithAudio(self.viewGO, "go_topleft/#btn_trialplay")
 
-	if self._btntrialplay then
-		self._btntrialplay:AddClickListener(self._btnTrialPlayerOnClick, self)
-		gohelper.setActive(self._btntrialplay, false)
-	end
+	self._btntrialplay:AddClickListener(self._btnTrialPlayerOnClick, self)
 
 	local itemRes = self.viewContainer:getSetting().otherRes.joystick
 	local go = self.viewContainer:getResInst(itemRes, self._gojoystick)
@@ -320,13 +317,20 @@ function PartyGameLobbyMainView:onClose()
 end
 
 function PartyGameLobbyMainView:_btnTrialPlayerOnClick()
-	return
+	local matchStatus = PartyGameRoomModel.instance:getMatchStatus()
+	local roomState = PartyGameLobbyController.instance:getRoomState()
+
+	if matchStatus ~= nil and matchStatus ~= PartyGameLobbyEnum.MatchStatus.NoMatch or roomState ~= PartyGameLobbyEnum.RoomState.None then
+		ToastController.instance:showToast(ExploreConstValue.Toast.ExploreCantTrigger)
+
+		return
+	end
+
+	PartyGameTrialController.instance:enterTrialView()
 end
 
 function PartyGameLobbyMainView:onDestroyView()
-	if self._btntrialplay then
-		self._btntrialplay:RemoveClickListener()
-	end
+	self._btntrialplay:RemoveClickListener()
 end
 
 return PartyGameLobbyMainView

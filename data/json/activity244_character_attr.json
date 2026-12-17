@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "language_10012689",
+    "icon": "icon_att_102",
+    "baseFieldName": "baseAtk",
+    "addFieldName": "atkAdd"
+  },
+  {
+    "id": 2,
+    "name": "language_10018036",
+    "icon": "icon_att_103",
+    "baseFieldName": "baseDef",
+    "addFieldName": "defAdd"
+  },
+  {
+    "id": 3,
+    "name": "language_10017996",
+    "icon": "icon_att_101",
+    "baseFieldName": "baseHp",
+    "addFieldName": "hpAdd"
+  },
+  {
+    "id": 4,
+    "name": "language_10138779",
+    "icon": "icon_att_212",
+    "baseFieldName": "baseHeal",
+    "addFieldName": "healAdd"
+  }
+]

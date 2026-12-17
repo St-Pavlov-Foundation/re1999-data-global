@@ -83,11 +83,11 @@ function AutoChessPvpSettleView:onOpen()
 
 		gohelper.setActive(self._goWin, self.settleData.round == maxRound)
 		gohelper.setActive(self._goLose, self.settleData.round ~= maxRound)
+		self:_createSnapshotMap()
 	end
 
 	gohelper.setActive(self._goSnapChess, false)
 	gohelper.setActive(self._goSnapLeaderMesh, false)
-	self:_createSnapshotMap()
 end
 
 function AutoChessPvpSettleView:onClose()
@@ -104,9 +104,7 @@ function AutoChessPvpSettleView:onSaveSnapshotResponse(_, resultCode)
 end
 
 function AutoChessPvpSettleView:_createSnapshotMap()
-	self.settleData = AutoChessModel.instance.settleData
-
-	local leaderCo = lua_auto_chess_master.configDict[self.settleData.masterId]
+	local leaderCo = AutoChessConfig.instance:getLeaderCfg(self.settleData.masterId)
 
 	if leaderCo then
 		local comp = MonoHelper.addNoUpdateLuaComOnceToGo(self._goSnapLeaderMesh, AutoChessMeshComp)
@@ -147,7 +145,7 @@ function AutoChessPvpSettleView:refreshMonsterInfoView(warZones)
 	local snapChessGo = self._goSnapChess
 
 	for _, chessData in ipairs(chessDatas) do
-		local config = AutoChessConfig.instance:getChessCfg(chessData.chessId)
+		local config = AutoChessConfig.instance:getChessCfgAnyway(chessData.chessId)
 
 		if config then
 			local go = gohelper.cloneInPlace(snapChessGo, chessData.chessId)
@@ -161,8 +159,12 @@ function AutoChessPvpSettleView:refreshMonsterInfoView(warZones)
 
 			comp1:setData(config.image)
 
-			local chessPosX = chessPlayerLinesPosX[chessData.zoneId] + chessData.idx * chessLinesPosOffsetX[chessData.zoneId]
-			local chessPosY = chessPlayerLinesPosY[chessData.zoneId]
+			local chessPosX = chessPlayerLinesPosX[chessData.zoneId] or 0
+			local offsetX = chessLinesPosOffsetX[chessData.zoneId] or 0
+
+			chessPosX = chessPosX + chessData.idx * offsetX
+
+			local chessPosY = chessPlayerLinesPosY[chessData.zoneId] or 0
 
 			recthelper.setAnchor(go.transform, chessPosX, chessPosY)
 

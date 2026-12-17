@@ -603,7 +603,7 @@
     "id": 351111,
     "heroId": 3139,
     "skinId": 0,
-    "location": 2
+    "location": 1
   },
   {
     "id": 351211,
@@ -680,6 +680,18 @@
   {
     "id": 391212,
     "heroId": 3157,
+    "skinId": 0,
+    "location": 1
+  },
+  {
+    "id": 401611,
+    "heroId": 3155,
+    "skinId": 0,
+    "location": 1
+  },
+  {
+    "id": 401711,
+    "heroId": 3158,
     "skinId": 0,
     "location": 1
   },

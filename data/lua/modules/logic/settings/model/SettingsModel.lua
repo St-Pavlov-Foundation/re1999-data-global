@@ -100,6 +100,10 @@ function SettingsModel:onInit()
 	if SDKMgr.instance:isEmulator() then
 		self._isUseUnityVideo = 1
 	end
+
+	if not PlayerPrefsHelper.hasKey(PlayerPrefsKey.SettingsVideoHDMode) and (BootNativeUtil.isWindows() or BootNativeUtil.isMuMu()) then
+		self:setVideoHDMode(true)
+	end
 end
 
 function SettingsModel:reInit()

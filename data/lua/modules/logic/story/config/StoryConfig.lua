@@ -122,61 +122,58 @@ function StoryConfig:_loadStoryConfig()
 end
 
 function StoryConfig:loadStoryConfig(storyId, callback, callbackObj)
+	local stepPath = string.format("configs/story/steps/json_story_step_%s.json", storyId)
+	local groupPath = string.format("configs/story/groups/json_story_group_%s.json", storyId)
+
 	if GameResMgr.IsFromEditorDir then
-		local stepPath = string.format("configs/story/steps/json_story_step_%s.json", storyId)
-		local isStepLoaded = false
-		local isGroupLoaded = false
+		local pending = {
+			{
+				setter = "setStepList",
+				jsonIndex = 3,
+				path = stepPath,
+				model = StoryStepModel.instance
+			},
+			{
+				setter = "setGroupList",
+				path = groupPath,
+				model = StoryGroupModel.instance
+			}
+		}
+		local loadedCount = 0
 
-		loadNonAbAsset(stepPath, SLFramework.AssetType.TEXT, function(assetItem)
-			if not assetItem.IsLoadSuccess then
-				logError("config load fail: " .. assetItem.ResPath)
+		for _, config in ipairs(pending) do
+			loadNonAbAsset(config.path, SLFramework.AssetType.TEXT, function(assetItem)
+				if not assetItem.IsLoadSuccess then
+					logError("config load fail: " .. assetItem.ResPath)
 
-				return
-			end
+					return
+				end
 
-			local json = cjson.decode(assetItem.TextAsset)
+				local fullPath = SLFramework.FrameworkSettings.GetAssetFullPathForWWW(getAssetCanonicalPath(config.path))
+				local json = cjson.decode(SLFramework.FileHelper.ReadText(fullPath))
 
-			StoryStepModel.instance:setStepList(json[3])
-			assetItem:Retain()
+				if config.jsonIndex then
+					json = json[config.jsonIndex]
+				end
 
-			isStepLoaded = true
+				config.model[config.setter](config.model, json)
+				assetItem:Retain()
 
-			if isGroupLoaded and callback then
-				callback(callbackObj)
-			end
-		end)
+				loadedCount = loadedCount + 1
 
-		local groupPath = string.format("configs/story/groups/json_story_group_%s.json", storyId)
-
-		loadNonAbAsset(groupPath, SLFramework.AssetType.TEXT, function(assetItem)
-			if not assetItem.IsLoadSuccess then
-				logError("config load fail: " .. assetItem.ResPath)
-
-				return
-			end
-
-			local json = cjson.decode(assetItem.TextAsset)
-
-			StoryGroupModel.instance:setGroupList(json)
-			assetItem:Retain()
-
-			isGroupLoaded = true
-
-			if isStepLoaded and callback then
-				callback(callbackObj)
-			end
-		end)
+				if loadedCount == #pending and callback then
+					callback(callbackObj)
+				end
+			end)
+		end
 	else
-		local storyStepPath = string.format("configs/story/steps/json_story_step_%s.json", storyId)
-		local storyGroupPath = string.format("configs/story/groups/json_story_group_%s.json", storyId)
-
 		loadAbAsset("configs/story", false, function(assetItem)
 			if assetItem.IsLoadSuccess then
-				local stepJson = cjson.decode(assetItem:GetResource(storyStepPath).text)
+				local stepJson = cjson.decode(assetItem:GetResource(stepPath).text)
 
 				StoryStepModel.instance:setStepList(stepJson[3])
 
-				local groupJson = cjson.decode(assetItem:GetResource(storyGroupPath).text)
+				local groupJson = cjson.decode(assetItem:GetResource(groupPath).text)
 
 				StoryGroupModel.instance:setGroupList(groupJson)
 

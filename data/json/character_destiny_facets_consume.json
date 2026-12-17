@@ -622,5 +622,53 @@
     "type": 0,
     "titleName": "",
     "tag": ""
+  },
+  {
+    "facetsId": 306601,
+    "name": "language_10137455",
+    "consume": "1#620103#12|1#620102#40|1#620101#200|1#111008#3",
+    "tend": 5,
+    "icon": "306601",
+    "facetsSort": 100,
+    "keyword": "language_10135407",
+    "type": 1,
+    "titleName": "",
+    "tag": "102#132#116#128"
+  },
+  {
+    "facetsId": 313401,
+    "name": "language_10137456",
+    "consume": "1#620103#12|1#620102#40|1#620101#200|1#111009#3",
+    "tend": 1,
+    "icon": "313401",
+    "facetsSort": 100,
+    "keyword": "language_10100054",
+    "type": 0,
+    "titleName": "",
+    "tag": ""
+  },
+  {
+    "facetsId": 303202,
+    "name": "language_10137457",
+    "consume": "1#620103#12|1#620102#40|1#620101#200|1#111005#3",
+    "tend": 5,
+    "icon": "303202",
+    "facetsSort": 100,
+    "keyword": "language_10047672",
+    "type": 0,
+    "titleName": "",
+    "tag": "101#117#115#108"
+  },
+  {
+    "facetsId": 304102,
+    "name": "language_10137458",
+    "consume": "1#620103#6|1#620102#20|1#620101#100|1#111006#2",
+    "tend": 4,
+    "icon": "304102",
+    "facetsSort": 100,
+    "keyword": "language_10100054",
+    "type": 0,
+    "titleName": "",
+    "tag": "101#117#114#110"
   }
 ]

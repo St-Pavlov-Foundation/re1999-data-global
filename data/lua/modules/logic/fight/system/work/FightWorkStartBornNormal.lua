@@ -25,17 +25,28 @@ function FightWorkStartBornNormal:onStart(context)
 		fightStepData.fromId = entityData.id
 		fightStepData.toId = entityData.id
 		fightStepData.isBornTimeline = true
+		fightStepData.stepUid = -10
 
 		self.entity:setAlpha(0)
 
 		local timelineWork = self.entity.skill:registTimelineWork(config.timeline, fightStepData)
+		local timelineFlow = self.fightClass:com_registFlowSequence()
 
-		bornWork = timelineWork
+		timelineFlow:addWork(timelineWork)
+		timelineFlow:registWork(FightWorkFunction, self.setNameUIActive, self)
+
+		bornWork = timelineFlow
 	end
 
 	flow:addWork(bornWork)
 	flow:registFinishCallback(self.onFlowFinish, self)
 	flow:start()
+end
+
+function FightWorkStartBornNormal:setNameUIActive()
+	if self.entity and self.entity.nameUI then
+		self.entity.nameUI:setActive(true)
+	end
 end
 
 function FightWorkStartBornNormal:onFlowFinish()

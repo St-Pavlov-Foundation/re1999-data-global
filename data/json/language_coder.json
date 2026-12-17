@@ -7665,7 +7665,7 @@
   },
   {
     "id": "versionsummon_txt_tips1",
-    "lang": "language_10125175"
+    "lang": "language_10137578"
   },
   {
     "id": "versionsummon_txt_tips2",
@@ -10024,6 +10024,362 @@
     "lang": "language_10133397"
   },
   {
+    "id": "college_toast_building_lvup",
+    "lang": "language_10137579"
+  },
+  {
+    "id": "college_toast_character_add",
+    "lang": "language_10137580"
+  },
+  {
+    "id": "college_toast_character_remove",
+    "lang": "language_10137581"
+  },
+  {
+    "id": "college_toast_area_begin",
+    "lang": "language_10137582"
+  },
+  {
+    "id": "college_toast_area_addstep",
+    "lang": "language_10137583"
+  },
+  {
+    "id": "college_toast_area_finish",
+    "lang": "language_10137584"
+  },
+  {
+    "id": "college_toast_status_add",
+    "lang": "language_10137585"
+  },
+  {
+    "id": "college_toast_status_remove",
+    "lang": "language_10137586"
+  },
+  {
+    "id": "college_toast_powerchange",
+    "lang": "language_10137587"
+  },
+  {
+    "id": "college_toast_area_pause",
+    "lang": "language_10137588"
+  },
+  {
+    "id": "college_toast_taskfinish",
+    "lang": "language_10137589"
+  },
+  {
+    "id": "college_toast_finishstory",
+    "lang": "language_10137590"
+  },
+  {
+    "id": "college_building_refinedpropdesc",
+    "lang": "language_10030040"
+  },
+  {
+    "id": "college_buildinginfoview_buildtitle",
+    "lang": "language_10137591"
+  },
+  {
+    "id": "college_buildinginfoview_upgradetitle",
+    "lang": "language_10137592"
+  },
+  {
+    "id": "college_producedesc_building",
+    "lang": "language_10137593"
+  },
+  {
+    "id": "college_producedesc_area",
+    "lang": "language_10137594"
+  },
+  {
+    "id": "college_producedesc_other",
+    "lang": "language_10137595"
+  },
+  {
+    "id": "college_roledispatch_tips",
+    "lang": "language_10137596"
+  },
+  {
+    "id": "college_roleentryitem_locked",
+    "lang": "language_10137597"
+  },
+  {
+    "id": "college_bottominfoview_arearule",
+    "lang": "language_10137598"
+  },
+  {
+    "id": "college_rolerefined_tips",
+    "lang": "language_10137599"
+  },
+  {
+    "id": "college_task_stage",
+    "lang": "language_90016134"
+  },
+  {
+    "id": "college_task_stagelocktips",
+    "lang": "language_10137600"
+  },
+  {
+    "id": "college_moredetail",
+    "lang": "language_10107207"
+  },
+  {
+    "id": "college_roledispatchview_tips",
+    "lang": "language_10137601"
+  },
+  {
+    "id": "college_explore_unexplore",
+    "lang": "language_10137602"
+  },
+  {
+    "id": "college_res_produce",
+    "lang": "language_10137603"
+  },
+  {
+    "id": "college_tasktipsview_progress",
+    "lang": "language_10137604"
+  },
+  {
+    "id": "college_bubble",
+    "lang": "language_10137605"
+  },
+  {
+    "id": "college_rolerefinedview_refresh",
+    "lang": "language_10137606"
+  },
+  {
+    "id": "matchgame_fight_wave",
+    "lang": "language_10137607"
+  },
+  {
+    "id": "matchgame_fight_chain",
+    "lang": "language_10137608"
+  },
+  {
+    "id": "matchgame_fight_damageChain",
+    "lang": "language_10137609"
+  },
+  {
+    "id": "matchgame_fight_damageRate",
+    "lang": "language_10137610"
+  },
+  {
+    "id": "matchgame_fight_goal_killAll",
+    "lang": "language_10137611"
+  },
+  {
+    "id": "matchgame_fight_goal_roundNum",
+    "lang": "language_10137612"
+  },
+  {
+    "id": "matchgame_fight_goal_match",
+    "lang": "language_10137613"
+  },
+  {
+    "id": "matchgame_skill_active",
+    "lang": "language_10137614"
+  },
+  {
+    "id": "matchgame_skill_passive",
+    "lang": "language_10041596"
+  },
+  {
+    "id": "matchgamedevelopview_level",
+    "lang": "language_10137615"
+  },
+  {
+    "id": "matchgamechallengemapview_rewarddesc",
+    "lang": "language_10137616"
+  },
+  {
+    "id": "matchgamechallengemapview_rewardname",
+    "lang": "language_10137617"
+  },
+  {
+    "id": "settingsgameview_deleteunuseres",
+    "lang": "language_10137618"
+  },
+  {
+    "id": "settingsgameview_deleteunuseres_desc",
+    "lang": "language_10137619"
+  },
+  {
+    "id": "matchgamechallengemapview_maxscore",
+    "lang": "language_10137620"
+  },
+  {
+    "id": "matchgameherogroupeditview_level",
+    "lang": "language_10137621"
+  },
+  {
+    "id": "matchgamechallengeresultview_nextscore",
+    "lang": "language_10137622"
+  },
+  {
+    "id": "matchgameresultview_failtips",
+    "lang": "language_10137623"
+  },
+  {
+    "id": "matchgamechallengeresultview_allget",
+    "lang": "language_10137624"
+  },
+  {
+    "id": "matchgamemapview_lastepisodeindex",
+    "lang": "language_10137625"
+  },
+  {
+    "id": "matchgamebossitem_end",
+    "lang": "language_10030140"
+  },
+  {
+    "id": "matchgameachievement_1",
+    "lang": "language_10137626"
+  },
+  {
+    "id": "matchgameachievement_2",
+    "lang": "language_10137627"
+  },
+  {
+    "id": "matchgameachievement_3",
+    "lang": "language_10137628"
+  },
+  {
+    "id": "matchgameachievement_4",
+    "lang": "language_10031000"
+  },
+  {
+    "id": "matchgameachievement_5",
+    "lang": "language_10137629"
+  },
+  {
+    "id": "matchgameachievement_6",
+    "lang": "language_10137630"
+  },
+  {
+    "id": "matchgameherogroupeditview_updateattrvalue",
+    "lang": "language_10137631"
+  },
+  {
+    "id": "matchgametalenttipview_index",
+    "lang": "language_10137632"
+  },
+  {
+    "id": "sonnet_task_progress",
+    "lang": "language_10137633"
+  },
+  {
+    "id": "sonnet_book_progress",
+    "lang": "language_10137634"
+  },
+  {
+    "id": "autochess_losingstreak_tip",
+    "lang": "language_10137635"
+  },
+  {
+    "id": "musicgame_dailymutiple_tip",
+    "lang": "language_10137636"
+  },
+  {
+    "id": "candyroom_limitgetcount",
+    "lang": "language_10137637"
+  },
+  {
+    "id": "main_switch_classify_title_5",
+    "lang": "language_10137638"
+  },
+  {
+    "id": "main_switch_classify_title_6",
+    "lang": "language_10137639"
+  },
+  {
+    "id": "main_switch_classify_title_7",
+    "lang": "language_10003318"
+  },
+  {
+    "id": "v4a0_sp_lilya_bullet_limit_tip",
+    "lang": "language_10137640"
+  },
+  {
+    "id": "v4a0_sp_lilya_wave_tip",
+    "lang": "language_10137607"
+  },
+  {
+    "id": "v4a0_sp_lilya_wave_wait_tip",
+    "lang": "language_10137641"
+  },
+  {
+    "id": "v4a0_sp_lilya_episode_title",
+    "lang": "language_10030412"
+  },
+  {
+    "id": "StoreSkinGoodsView2_total_discount",
+    "lang": "language_10137642"
+  },
+  {
+    "id": "concat_separator",
+    "lang": "language_10055712"
+  },
+  {
+    "id": "v4a0_abyss_assist_count_tip",
+    "lang": "language_10137643"
+  },
+  {
+    "id": "v4a0_actflip_rewardtip_title",
+    "lang": "language_10137644"
+  },
+  {
+    "id": "v4a0_actflip_tasktime_tip",
+    "lang": "language_10137645"
+  },
+  {
+    "id": "autochessadventureview_mine",
+    "lang": "language_90016131"
+  },
+  {
+    "id": "autochessadventureview_enemy",
+    "lang": "language_10137646"
+  },
+  {
+    "id": "concertlimit_mainview_actend",
+    "lang": "language_10137645"
+  },
+  {
+    "id": "concertlimit_mainview_actstart",
+    "lang": "language_10137647"
+  },
+  {
+    "id": "SettingsDelUnusedResView_1",
+    "lang": "language_10137648"
+  },
+  {
+    "id": "SettingsDelUnusedResView_2",
+    "lang": "language_10137649"
+  },
+  {
+    "id": "SettingsDelUnusedResView_1_tips",
+    "lang": "language_10137650"
+  },
+  {
+    "id": "SettingsDelUnusedResView_2_tips",
+    "lang": "language_10137651"
+  },
+  {
+    "id": "fight_common_double_param",
+    "lang": "language_10020408"
+  },
+  {
+    "id": "v4a0_rolestorygameview_txt_result",
+    "lang": "language_10135729"
+  },
+  {
+    "id": "v4a0_delete_role_logout_tip_txt",
+    "lang": "language_10137652"
+  },
+  {
+    "id": "v4a0_delete_role_rules_txt",
+    "lang": "language_10137653"
+  },
+  {
     "id": "FightDeviceLvView_goLvItem_txt",
     "lang": "language_10134424"
   },
@@ -10178,6 +10534,14 @@
   {
     "id": "SettingsGraphicsView_videoMode_tips",
     "lang": "language_10097066"
+  },
+  {
+    "id": "handbookskin_thesevenvirtues_hope",
+    "lang": "language_10137727"
+  },
+  {
+    "id": "handbookskin_thesevenvirtues_charity",
+    "lang": "language_10138965"
   },
   {
     "id": "SkillDescComp_replaceSkillTag_overseas",

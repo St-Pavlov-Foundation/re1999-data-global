@@ -199,7 +199,7 @@ function StoryDialogItem:playMagicText(txt, callback, callbackobj)
 		self._magicEff:init(self._gocontent)
 	end
 
-	self._magicEff:start(self._stepCo, txt, callback, callbackobj)
+	self._magicEff:start(self._stepCo, txt, self._magicConFinished, self)
 
 	local disableAudio = self._stepCo.conversation.disableAudio[GameLanguageMgr.instance:getVoiceTypeStoryIndex()] or false
 
@@ -363,13 +363,6 @@ function StoryDialogItem:playNormalText(txt, callback, callbackobj)
 		self._targetTxt.fontSharedMaterial = self._fontNormalMat
 
 		self._targetTxt.fontSharedMaterial:SetFloat("_BloomFactor", 0)
-
-		if self._softLightBloomOn then
-			PostProcessingMgr.instance:setUIPPValue("localBloomActive", false)
-			PostProcessingMgr.instance:setUIPPValue("bloomDiffusion", 7)
-
-			self._softLightBloomOn = false
-		end
 
 		local showContent = self._stepCo.conversation.type ~= StoryEnum.ConversationType.IrregularShake
 

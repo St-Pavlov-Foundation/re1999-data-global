@@ -1171,7 +1171,7 @@
   },
   {
     "id": 3149,
-    "teamRec": "3149#3145#3144#3156",
+    "teamRec": "3149#3145#3144#3146",
     "teamDisplay": 1,
     "equipRec": "1571|1572",
     "equipDisplay": 1,
@@ -1201,6 +1201,33 @@
     "teamRec": "3157#3092#3102#3121|3157#3114#3062#3121|3157#3111#3116#3121",
     "teamDisplay": 1,
     "equipRec": "1576",
+    "equipDisplay": 1,
+    "lvRec": "2#40|3#50|4#60",
+    "resonanceRec": "5|10|13|15"
+  },
+  {
+    "id": 3155,
+    "teamRec": "3155#3066#3146#3143",
+    "teamDisplay": 1,
+    "equipRec": "1577",
+    "equipDisplay": 1,
+    "lvRec": "2#40|3#50|4#60",
+    "resonanceRec": "5|10|13|15"
+  },
+  {
+    "id": 3158,
+    "teamRec": "3158#3134#3139#3127",
+    "teamDisplay": 1,
+    "equipRec": "1578",
+    "equipDisplay": 1,
+    "lvRec": "2#40|3#50|4#60",
+    "resonanceRec": "5|10|13|15"
+  },
+  {
+    "id": 3163,
+    "teamRec": "3163#3146#3128#3143",
+    "teamDisplay": 1,
+    "equipRec": "1447",
     "equipDisplay": 1,
     "lvRec": "2#40|3#50|4#60",
     "resonanceRec": "5|10|13|15"
